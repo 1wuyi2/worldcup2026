@@ -1,0 +1,1437 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head><base href="http://127.0.0.1:18080/">
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>世界杯新闻资讯</title>
+    <meta name="csrf-param" content="_csrf-frontend">
+
+
+<link href="/assets/d922a925/css/bootstrap.css?v=1795359079" rel="stylesheet">
+<link href="/css/site.css?v=1795963851" rel="stylesheet">
+<link href="/css/theme.css?v=1795963851" rel="stylesheet">
+<link href="/css/news.css?v=1795963851" rel="stylesheet"></head>
+<body class="midnight-pitch">
+
+<a class="skip-link" href="#main-content">跳到主要内容</a>
+
+<div class="site-shell">
+    <header class="site-header" data-site-header>
+        <div class="wc-container site-header__inner">
+            <a class="site-brand" href="/index.php?r=site%2Findex" aria-label="WorldCup2026 首页"><span class="site-brand__mark" aria-hidden="true">26</span><span class="site-brand__copy"><strong>WORLD CUP</strong><small>THE GLOBAL PITCH</small></span></a>
+            <button class="site-nav-toggle" type="button" aria-expanded="false"
+                    aria-controls="primary-navigation" data-nav-toggle>
+                <span class="sr-only">展开主导航</span>
+                <span class="site-nav-toggle__line"></span>
+                <span class="site-nav-toggle__line"></span>
+                <span class="site-nav-toggle__line"></span>
+            </button>
+
+            <nav class="site-nav" id="primary-navigation" aria-label="主导航" data-site-nav>
+                <ul class="site-nav__list">
+                    <li class="site-nav__item">
+                        <a class="site-nav__link" href="/index.php?r=site%2Findex">首页</a>                    </li>
+                    <li class="site-nav__item">
+                        <a class="site-nav__link" href="/index.php?r=match%2Findex">赛事中心</a>                    </li>
+                    <li class="site-nav__item site-nav__item--has-menu">
+                        <button class="site-nav__link site-nav__dropdown-toggle" type="button"
+                                aria-expanded="false" aria-controls="football-navigation" data-nav-dropdown>
+                            探索世界杯 <span aria-hidden="true">⌄</span>
+                        </button>
+                        <ul class="site-subnav" id="football-navigation">
+                            <li><a href="/index.php?r=football%2Fteams">国家队</a></li>
+                            <li><a href="/index.php?r=football%2Fplayers">球员</a></li>
+                            <li><a href="/index.php?r=football%2Fstadiums">场馆</a></li>
+                        </ul>
+                    </li>
+                    <li class="site-nav__item is-active">
+                        <a class="site-nav__link" href="/index.php?r=news%2Findex">新闻资讯</a>                    </li>
+                    <li class="site-nav__item site-nav__item--has-menu">
+                        <button class="site-nav__link site-nav__dropdown-toggle" type="button"
+                                aria-expanded="false" aria-controls="portal-navigation" data-nav-dropdown>
+                            关于我们 <span aria-hidden="true">⌄</span>
+                        </button>
+                        <ul class="site-subnav" id="portal-navigation">
+                            <li><a href="/index.php?r=team%2Findex">团队介绍</a></li>
+                            <li><a href="/index.php?r=assignment%2Findex">课程资料</a></li>
+                            <li><a href="/index.php?r=guestbook%2Findex">留言互动</a></li>
+                        </ul>
+                    </li>
+                </ul>
+
+                <div class="site-account" aria-label="账户导航">
+
+
+        <!-- 游客：保留原有登录及注册入口 -->
+
+        <a class="site-account__link" href="/index.php?r=site%2Flogin">登录</a>
+        <a class="btn btn-primary btn-sm site-account__signup" href="/index.php?r=site%2Fsignup">注册</a>
+
+</div>
+            </nav>
+        </div>
+    </header>
+
+    <main class="site-main site-main--flush"
+          id="main-content" tabindex="-1">
+                                <div class="wc-container site-main__feedback">
+                            </div>
+
+
+<div class="newsroom">
+
+
+    <!-- ======================================
+         新闻编辑部页头
+         ====================================== -->
+
+    <header class="nr-masthead">
+
+        <div class="wc-container nr-masthead__inner">
+
+            <div class="nr-masthead__identity">
+
+                <span class="nr-eyebrow">
+                    THE WORLD CUP NEWSROOM
+                </span>
+
+                <h1 class="nr-masthead__title">
+
+                    世界杯新闻<span>.</span>
+
+                </h1>
+
+                <p>
+                    赛场内外，记录足球世界的每一个瞬间。
+                </p>
+
+            </div>
+
+            <div class="nr-masthead__edition">
+
+                <strong>2026</strong>
+
+                <span>WORLD CUP EDITION</span>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- ======================================
+         新闻分类导航
+         ====================================== -->
+
+    <div class="nr-navigation">
+
+        <div class="wc-container">
+
+            <nav
+                class="nr-category-nav"
+                aria-label="新闻分类"
+            >
+
+                <a class="nr-category-nav__link" href="/index.php?r=news%2Findex&amp;q=&amp;tag_id=3">全部资讯</a>
+
+
+                    <a class="nr-category-nav__link" href="/index.php?r=news%2Findex&amp;category_id=1&amp;q=&amp;tag_id=3">赛事战报</a>
+
+                    <a class="nr-category-nav__link is-active" href="/index.php?r=news%2Findex&amp;category_id=2&amp;q=&amp;tag_id=3" aria-current="page">球队与人物</a>
+
+                    <a class="nr-category-nav__link" href="/index.php?r=news%2Findex&amp;category_id=3&amp;q=&amp;tag_id=3">赛事观察</a>
+
+            </nav>
+
+        </div>
+
+    </div>
+
+
+    <!-- ======================================
+         新闻搜索与标签筛选
+         ====================================== -->
+
+    <section
+        class="nr-search"
+        aria-label="新闻搜索"
+    >
+
+        <div class="wc-container">
+
+            <form class="nr-search__form" action="/index.php" method="get">
+<input type="hidden" name="r" value="news/index">
+
+                <input type="hidden" name="category_id" value="2">
+
+                <div class="nr-search__field">
+
+                    <label for="news-q">标题关键词</label>
+                    <input type="text" id="news-q" class="nr-search__input" name="q" value="" maxlength="200" placeholder="搜索你感兴趣的新闻...">
+                </div>
+
+
+                <div class="nr-search__field">
+
+                    <label for="news-tag">新闻标签</label>
+                    <select id="news-tag" class="nr-search__select" name="tag_id">
+<option value="">全部标签</option>
+<option value="1">2026世界杯</option>
+<option value="10">世界排名</option>
+<option value="8">个人荣誉</option>
+<option value="12">中国品牌</option>
+<option value="11">体育科技</option>
+<option value="7">佛得角</option>
+<option value="6">法国</option>
+<option value="2">淘汰赛</option>
+<option value="16">球迷体验</option>
+<option value="9">纪录盘点</option>
+<option value="5">英格兰</option>
+<option value="3" selected>西班牙</option>
+<option value="13">赛后动态</option>
+<option value="15">足球文化</option>
+<option value="4">阿根廷</option>
+<option value="14">青年球员</option>
+</select>
+                </div>
+
+
+                <div class="nr-search__actions">
+
+                    <button type="submit" class="nr-search__submit">搜索资讯</button>
+                    <a class="nr-search__reset" href="/index.php?r=news%2Findex">重置</a>
+                </div>
+
+
+            </form>
+        </div>
+
+    </section>
+
+
+    <!-- ======================================
+         当前筛选条件
+         ====================================== -->
+
+
+        <section class="nr-filter-context">
+
+            <div class="wc-container">
+
+                <div class="nr-filter-context__inner">
+
+                    <span>当前筛选</span>
+
+
+
+
+
+                        <span class="nr-filter-context__item">
+
+                            球队与人物
+                            <a href="/index.php?r=news%2Findex&amp;q=&amp;tag_id=3" aria-label="取消分类筛选">×</a>
+                        </span>
+
+
+
+
+                        <span class="nr-filter-context__item">
+
+                            #西班牙
+                            <a href="/index.php?r=news%2Findex&amp;q=&amp;category_id=2" aria-label="取消标签筛选">×</a>
+                        </span>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+    <!-- ======================================
+         焦点报道与最新动态
+         ====================================== -->
+
+
+
+    <!-- ======================================
+         完整新闻列表
+         ====================================== -->
+
+    <section
+        class="nr-directory"
+        id="nr-directory"
+        aria-labelledby="nr-directory-title"
+    >
+
+        <div class="wc-container">
+
+            <header class="nr-directory__header">
+
+                <div>
+
+                    <span class="nr-eyebrow">
+                        ALL STORIES / NEWS ARCHIVE
+                    </span>
+
+                    <h2 id="nr-directory-title">
+
+                        球队与人物
+                    </h2>
+
+                </div>
+
+                <div class="nr-directory__count">
+
+                    <strong>
+
+                        6
+                    </strong>
+
+                    <span>篇报道</span>
+
+                </div>
+
+            </header>
+
+
+
+                <div class="nr-article-list">
+
+
+
+
+<article class="nr-article">
+
+
+    <!-- 左侧新闻日期 -->
+
+    <div class="nr-article__date">
+
+
+            <time datetime="2026-11-29T23:10:54+08:00">
+
+                <strong>
+
+                    29
+                </strong>
+
+                <span>
+
+                    11月
+
+                    /
+
+                    2026
+                </span>
+
+            </time>
+
+
+    </div>
+
+
+    <!-- 中间新闻内容 -->
+
+    <div class="nr-article__content">
+
+
+        <!-- 新闻分类及时间 -->
+
+        <div class="nr-article__meta">
+
+
+                <a class="nr-article__category" href="/index.php?r=news%2Findex&amp;category_id=2&amp;q=&amp;tag_id=3">球队与人物</a>
+
+
+
+                <span class="nr-article__time">
+
+                    23:10
+                </span>
+
+
+
+
+                <span class="nr-article__source">
+
+                    新华社（新华网）
+                </span>
+
+
+        </div>
+
+
+        <!-- 新闻标题 -->
+
+        <h3 class="nr-article__title">
+
+            <a href="/index.php?r=news%2Fview&amp;id=16">从亚马尔到贝林厄姆，00后球员成为世界杯重要力量</a>
+        </h3>
+
+
+        <!-- 新闻摘要 -->
+
+
+            <p class="nr-article__summary">
+
+                新华社观察指出，2000年及以后出生的球员约占本届世界杯参赛人数四成，年轻球员正在承担更多核心职责。
+            </p>
+
+
+
+        <!-- 新闻标签 -->
+
+
+            <div class="nr-article__tags">
+
+
+                    <a class="nr-article__tag" href="/index.php?r=news%2Findex&amp;tag_id=1&amp;q=&amp;category_id=2">#2026世界杯</a>
+
+                    <a class="nr-article__tag" href="/index.php?r=news%2Findex&amp;tag_id=5&amp;q=&amp;category_id=2">#英格兰</a>
+
+                    <a class="nr-article__tag" href="/index.php?r=news%2Findex&amp;tag_id=3&amp;q=&amp;category_id=2">#西班牙</a>
+
+                    <a class="nr-article__tag" href="/index.php?r=news%2Findex&amp;tag_id=14&amp;q=&amp;category_id=2">#青年球员</a>
+
+            </div>
+
+
+    </div>
+
+
+    <!-- 右侧阅读入口 -->
+
+    <a class="nr-article__arrow" href="/index.php?r=news%2Fview&amp;id=16" aria-label="阅读完整报道：从亚马尔到贝林厄姆，00后球员成为世界杯重要力量">↗</a>
+
+</article>
+
+
+
+<article class="nr-article">
+
+
+    <!-- 左侧新闻日期 -->
+
+    <div class="nr-article__date">
+
+
+            <time datetime="2026-11-29T23:10:54+08:00">
+
+                <strong>
+
+                    29
+                </strong>
+
+                <span>
+
+                    11月
+
+                    /
+
+                    2026
+                </span>
+
+            </time>
+
+
+    </div>
+
+
+    <!-- 中间新闻内容 -->
+
+    <div class="nr-article__content">
+
+
+        <!-- 新闻分类及时间 -->
+
+        <div class="nr-article__meta">
+
+
+                <a class="nr-article__category" href="/index.php?r=news%2Findex&amp;category_id=2&amp;q=&amp;tag_id=3">球队与人物</a>
+
+
+
+                <span class="nr-article__time">
+
+                    23:10
+                </span>
+
+
+
+
+                <span class="nr-article__source">
+
+                    新华社（新华网）
+                </span>
+
+
+        </div>
+
+
+        <!-- 新闻标题 -->
+
+        <h3 class="nr-article__title">
+
+            <a href="/index.php?r=news%2Fview&amp;id=14">乌奈·西蒙七场零封获金手套，将防守成绩归功于全队</a>
+        </h3>
+
+
+        <!-- 新闻摘要 -->
+
+
+            <p class="nr-article__summary">
+
+                西班牙八场比赛仅失一球，乌奈·西蒙完成七场零封。他在夺冠后表示，个人奖项离不开队友的防守配合。
+            </p>
+
+
+
+        <!-- 新闻标签 -->
+
+
+            <div class="nr-article__tags">
+
+
+                    <a class="nr-article__tag" href="/index.php?r=news%2Findex&amp;tag_id=1&amp;q=&amp;category_id=2">#2026世界杯</a>
+
+                    <a class="nr-article__tag" href="/index.php?r=news%2Findex&amp;tag_id=8&amp;q=&amp;category_id=2">#个人荣誉</a>
+
+                    <a class="nr-article__tag" href="/index.php?r=news%2Findex&amp;tag_id=3&amp;q=&amp;category_id=2">#西班牙</a>
+
+                    <a class="nr-article__tag" href="/index.php?r=news%2Findex&amp;tag_id=13&amp;q=&amp;category_id=2">#赛后动态</a>
+
+            </div>
+
+
+    </div>
+
+
+    <!-- 右侧阅读入口 -->
+
+    <a class="nr-article__arrow" href="/index.php?r=news%2Fview&amp;id=14" aria-label="阅读完整报道：乌奈·西蒙七场零封获金手套，将防守成绩归功于全队">↗</a>
+
+</article>
+
+
+
+<article class="nr-article">
+
+
+    <!-- 左侧新闻日期 -->
+
+    <div class="nr-article__date">
+
+
+            <time datetime="2026-11-29T23:10:54+08:00">
+
+                <strong>
+
+                    29
+                </strong>
+
+                <span>
+
+                    11月
+
+                    /
+
+                    2026
+                </span>
+
+            </time>
+
+
+    </div>
+
+
+    <!-- 中间新闻内容 -->
+
+    <div class="nr-article__content">
+
+
+        <!-- 新闻分类及时间 -->
+
+        <div class="nr-article__meta">
+
+
+                <a class="nr-article__category" href="/index.php?r=news%2Findex&amp;category_id=2&amp;q=&amp;tag_id=3">球队与人物</a>
+
+
+
+                <span class="nr-article__time">
+
+                    23:10
+                </span>
+
+
+
+
+                <span class="nr-article__source">
+
+                    新华社（新华网）
+                </span>
+
+
+        </div>
+
+
+        <!-- 新闻标题 -->
+
+        <h3 class="nr-article__title">
+
+            <a href="/index.php?r=news%2Fview&amp;id=13">斯卡洛尼赛后肯定西班牙表现，感谢阿根廷球员坚持到底</a>
+        </h3>
+
+
+        <!-- 新闻摘要 -->
+
+
+            <p class="nr-article__summary">
+
+                阿根廷决赛失利后，主帅斯卡洛尼承认对手配得上胜利，并在赛后发布会上谈及伤病、球队努力和未来安排。
+            </p>
+
+
+
+        <!-- 新闻标签 -->
+
+
+            <div class="nr-article__tags">
+
+
+                    <a class="nr-article__tag" href="/index.php?r=news%2Findex&amp;tag_id=1&amp;q=&amp;category_id=2">#2026世界杯</a>
+
+                    <a class="nr-article__tag" href="/index.php?r=news%2Findex&amp;tag_id=3&amp;q=&amp;category_id=2">#西班牙</a>
+
+                    <a class="nr-article__tag" href="/index.php?r=news%2Findex&amp;tag_id=13&amp;q=&amp;category_id=2">#赛后动态</a>
+
+                    <a class="nr-article__tag" href="/index.php?r=news%2Findex&amp;tag_id=4&amp;q=&amp;category_id=2">#阿根廷</a>
+
+            </div>
+
+
+    </div>
+
+
+    <!-- 右侧阅读入口 -->
+
+    <a class="nr-article__arrow" href="/index.php?r=news%2Fview&amp;id=13" aria-label="阅读完整报道：斯卡洛尼赛后肯定西班牙表现，感谢阿根廷球员坚持到底">↗</a>
+
+</article>
+
+
+
+<article class="nr-article">
+
+
+    <!-- 左侧新闻日期 -->
+
+    <div class="nr-article__date">
+
+
+            <time datetime="2026-11-29T23:10:54+08:00">
+
+                <strong>
+
+                    29
+                </strong>
+
+                <span>
+
+                    11月
+
+                    /
+
+                    2026
+                </span>
+
+            </time>
+
+
+    </div>
+
+
+    <!-- 中间新闻内容 -->
+
+    <div class="nr-article__content">
+
+
+        <!-- 新闻分类及时间 -->
+
+        <div class="nr-article__meta">
+
+
+                <a class="nr-article__category" href="/index.php?r=news%2Findex&amp;category_id=2&amp;q=&amp;tag_id=3">球队与人物</a>
+
+
+
+                <span class="nr-article__time">
+
+                    23:10
+                </span>
+
+
+
+
+                <span class="nr-article__source">
+
+                    新华社（新华网）
+                </span>
+
+
+        </div>
+
+
+        <!-- 新闻标题 -->
+
+        <h3 class="nr-article__title">
+
+            <a href="/index.php?r=news%2Fview&amp;id=8">世界杯后FIFA男足排名更新：西班牙第一，中国第91</a>
+        </h3>
+
+
+        <!-- 新闻摘要 -->
+
+
+            <p class="nr-article__summary">
+
+                世界杯后的男足排名中，西班牙升至榜首，阿根廷第二，法国和英格兰分列第三、第四；中国队仍为第91位。
+            </p>
+
+
+
+        <!-- 新闻标签 -->
+
+
+            <div class="nr-article__tags">
+
+
+                    <a class="nr-article__tag" href="/index.php?r=news%2Findex&amp;tag_id=1&amp;q=&amp;category_id=2">#2026世界杯</a>
+
+                    <a class="nr-article__tag" href="/index.php?r=news%2Findex&amp;tag_id=10&amp;q=&amp;category_id=2">#世界排名</a>
+
+                    <a class="nr-article__tag" href="/index.php?r=news%2Findex&amp;tag_id=6&amp;q=&amp;category_id=2">#法国</a>
+
+                    <a class="nr-article__tag" href="/index.php?r=news%2Findex&amp;tag_id=5&amp;q=&amp;category_id=2">#英格兰</a>
+
+                    <a class="nr-article__tag" href="/index.php?r=news%2Findex&amp;tag_id=3&amp;q=&amp;category_id=2">#西班牙</a>
+
+                    <a class="nr-article__tag" href="/index.php?r=news%2Findex&amp;tag_id=4&amp;q=&amp;category_id=2">#阿根廷</a>
+
+            </div>
+
+
+    </div>
+
+
+    <!-- 右侧阅读入口 -->
+
+    <a class="nr-article__arrow" href="/index.php?r=news%2Fview&amp;id=8" aria-label="阅读完整报道：世界杯后FIFA男足排名更新：西班牙第一，中国第91">↗</a>
+
+</article>
+
+
+
+<article class="nr-article">
+
+
+    <!-- 左侧新闻日期 -->
+
+    <div class="nr-article__date">
+
+
+            <time datetime="2026-11-29T23:10:54+08:00">
+
+                <strong>
+
+                    29
+                </strong>
+
+                <span>
+
+                    11月
+
+                    /
+
+                    2026
+                </span>
+
+            </time>
+
+
+    </div>
+
+
+    <!-- 中间新闻内容 -->
+
+    <div class="nr-article__content">
+
+
+        <!-- 新闻分类及时间 -->
+
+        <div class="nr-article__meta">
+
+
+                <a class="nr-article__category" href="/index.php?r=news%2Findex&amp;category_id=2&amp;q=&amp;tag_id=3">球队与人物</a>
+
+
+
+                <span class="nr-article__time">
+
+                    23:10
+                </span>
+
+
+
+
+                <span class="nr-article__source">
+
+                    新华社（新华网）
+                </span>
+
+
+        </div>
+
+
+        <!-- 新闻标题 -->
+
+        <h3 class="nr-article__title">
+
+            <a href="/index.php?r=news%2Fview&amp;id=7">世界杯球迷票选最佳阵容公布，沃津尼亚入选门将位置</a>
+        </h3>
+
+
+        <!-- 新闻摘要 -->
+
+
+            <p class="nr-article__summary">
+
+                FIFA公布由全球球迷投票产生的“梦幻十一人”，沃津尼亚担任门将，梅西、哈兰德和姆巴佩组成前锋线。
+            </p>
+
+
+
+        <!-- 新闻标签 -->
+
+
+            <div class="nr-article__tags">
+
+
+                    <a class="nr-article__tag" href="/index.php?r=news%2Findex&amp;tag_id=1&amp;q=&amp;category_id=2">#2026世界杯</a>
+
+                    <a class="nr-article__tag" href="/index.php?r=news%2Findex&amp;tag_id=8&amp;q=&amp;category_id=2">#个人荣誉</a>
+
+                    <a class="nr-article__tag" href="/index.php?r=news%2Findex&amp;tag_id=7&amp;q=&amp;category_id=2">#佛得角</a>
+
+                    <a class="nr-article__tag" href="/index.php?r=news%2Findex&amp;tag_id=6&amp;q=&amp;category_id=2">#法国</a>
+
+                    <a class="nr-article__tag" href="/index.php?r=news%2Findex&amp;tag_id=5&amp;q=&amp;category_id=2">#英格兰</a>
+
+                    <a class="nr-article__tag" href="/index.php?r=news%2Findex&amp;tag_id=3&amp;q=&amp;category_id=2">#西班牙</a>
+
+                    <a class="nr-article__tag" href="/index.php?r=news%2Findex&amp;tag_id=4&amp;q=&amp;category_id=2">#阿根廷</a>
+
+            </div>
+
+
+    </div>
+
+
+    <!-- 右侧阅读入口 -->
+
+    <a class="nr-article__arrow" href="/index.php?r=news%2Fview&amp;id=7" aria-label="阅读完整报道：世界杯球迷票选最佳阵容公布，沃津尼亚入选门将位置">↗</a>
+
+</article>
+
+
+
+<article class="nr-article">
+
+
+    <!-- 左侧新闻日期 -->
+
+    <div class="nr-article__date">
+
+
+            <time datetime="2026-11-29T23:10:54+08:00">
+
+                <strong>
+
+                    29
+                </strong>
+
+                <span>
+
+                    11月
+
+                    /
+
+                    2026
+                </span>
+
+            </time>
+
+
+    </div>
+
+
+    <!-- 中间新闻内容 -->
+
+    <div class="nr-article__content">
+
+
+        <!-- 新闻分类及时间 -->
+
+        <div class="nr-article__meta">
+
+
+                <a class="nr-article__category" href="/index.php?r=news%2Findex&amp;category_id=2&amp;q=&amp;tag_id=3">球队与人物</a>
+
+
+
+                <span class="nr-article__time">
+
+                    23:10
+                </span>
+
+
+
+
+                <span class="nr-article__source">
+
+                    新华社（新华网）
+                </span>
+
+
+        </div>
+
+
+        <!-- 新闻标题 -->
+
+        <h3 class="nr-article__title">
+
+            <a href="/index.php?r=news%2Fview&amp;id=5">世界杯单项奖揭晓：罗德里获金球，姆巴佩获金靴</a>
+        </h3>
+
+
+        <!-- 新闻摘要 -->
+
+
+            <p class="nr-article__summary">
+
+                罗德里、姆巴佩、乌奈·西蒙和库巴西分别获得金球、金靴、金手套及最佳年轻球员奖。
+            </p>
+
+
+
+        <!-- 新闻标签 -->
+
+
+            <div class="nr-article__tags">
+
+
+                    <a class="nr-article__tag" href="/index.php?r=news%2Findex&amp;tag_id=1&amp;q=&amp;category_id=2">#2026世界杯</a>
+
+                    <a class="nr-article__tag" href="/index.php?r=news%2Findex&amp;tag_id=8&amp;q=&amp;category_id=2">#个人荣誉</a>
+
+                    <a class="nr-article__tag" href="/index.php?r=news%2Findex&amp;tag_id=6&amp;q=&amp;category_id=2">#法国</a>
+
+                    <a class="nr-article__tag" href="/index.php?r=news%2Findex&amp;tag_id=3&amp;q=&amp;category_id=2">#西班牙</a>
+
+            </div>
+
+
+    </div>
+
+
+    <!-- 右侧阅读入口 -->
+
+    <a class="nr-article__arrow" href="/index.php?r=news%2Fview&amp;id=5" aria-label="阅读完整报道：世界杯单项奖揭晓：罗德里获金球，姆巴佩获金靴">↗</a>
+
+</article>
+
+                </div>
+
+
+                <!-- 分页 -->
+
+                <div class="nr-pagination">
+
+                    <p>
+
+                        第
+                        1
+                        –
+
+                        6
+                        篇，共
+
+                        6
+                        篇报道
+
+                    </p>
+
+
+
+                </div>
+
+
+
+        </div>
+
+    </section>
+
+</div>            </main>
+</div>
+
+<footer class="site-footer">
+    <div class="wc-container">
+        <div class="site-footer__grid">
+            <section class="site-footer__brand" aria-label="WorldCup2026 品牌介绍">
+                <p class="site-footer__eyebrow">MIDNIGHT PITCH</p>
+                <h2>WORLD CUP <span>2026</span></h2>
+                <p>聚焦赛事、球队与场外故事的世界杯主题课程门户。</p>
+            </section>
+            <nav class="site-footer__links" aria-label="赛事内容">
+                <h3>赛事内容</h3>
+                <a href="/index.php?r=match%2Findex">赛程与比分</a>                <a href="/index.php?r=football%2Fteams">国家队</a>                <a href="/index.php?r=news%2Findex">新闻资讯</a>            </nav>
+            <nav class="site-footer__links" aria-label="团队项目">
+                <h3>团队项目</h3>
+                <a href="/index.php?r=team%2Findex">团队介绍</a>                <a href="/index.php?r=assignment%2Findex">课程资料</a>                <a href="/index.php?r=guestbook%2Findex">留言互动</a>            </nav>
+            <section class="site-footer__about">
+                <h3>课程说明</h3>
+                <p>大学《互联网数据库开发》三人团队课程设计，内容由团队独立整理与维护。</p>
+            </section>
+        </div>
+        <div class="site-footer__bottom">
+            <span>&copy; 2026 WorldCup2026 Team</span>
+            <span>Built with Yii2 &amp; Bootstrap</span>
+        </div>
+    </div>
+</footer>
+
+<div id="yii-debug-toolbar" data-url="/index.php?r=debug%2Fdefault%2Ftoolbar&amp;tag=6b0c41e945557" data-skip-urls="[]" style="display:none" class="yii-debug-toolbar-bottom"></div><style>#yii-debug-toolbar-logo{position:fixed;right:31px;bottom:4px}@media print{.yii-debug-toolbar{display:none !important}}.yii-debug-toolbar{font:11px Verdana, Arial, sans-serif;text-align:left;width:96px;transition:width .3s ease;z-index:1000000}.yii-debug-toolbar.yii-debug-toolbar_active:not(.yii-debug-toolbar_animating) .yii-debug-toolbar__bar{overflow:visible;-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none}.yii-debug-toolbar.yii-debug-toolbar_iframe_active:not(.yii-debug-toolbar_animating) .yii-debug-toolbar__resize-handle{display:block;height:4px;cursor:ns-resize;margin-bottom:0;z-index:1000001;position:absolute;left:0;right:0}.yii-debug-toolbar:not(.yii-debug-toolbar_active) .yii-debug-toolbar__bar,.yii-debug-toolbar.yii-debug-toolbar_animating .yii-debug-toolbar__bar{height:40px}.yii-debug-toolbar_active{width:100%}.yii-debug-toolbar_active .yii-debug-toolbar__toggle-icon{-webkit-transform:rotate(0);transform:rotate(0)}.yii-debug-toolbar_position_top{margin:0 0 20px 0;width:100%}.yii-debug-toolbar_position_bottom{position:fixed;right:0;bottom:0;margin:0}.yii-debug-toolbar_position_upper{position:fixed;right:0;top:0;margin:0}.yii-debug-toolbar_position_upper.yii-debug-toolbar_iframe_active{border-bottom:1px solid rgba(0,0,0,.11)}.yii-debug-toolbar_position_upper.yii-debug-toolbar_iframe_active .yii-debug-toolbar__toggle-icon{-webkit-transform:rotate(-90deg);transform:rotate(-90deg)}.yii-debug-toolbar__bar{position:relative;padding:0;font:11px Verdana, Arial, sans-serif;text-align:left;overflow:hidden;box-sizing:content-box;display:flex;flex-wrap:wrap;background:#fff;background:-moz-linear-gradient(top, #fff 0%, #f7f7f7 100%);background:-webkit-linear-gradient(top, #fff 0%, #f7f7f7 100%);background:linear-gradient(to bottom, #fff 0%, #f7f7f7 100%);filter:progid:DXImageTransform.Microsoft.gradient(startColorstr='#ffffff', endColorstr='#f7f7f7', GradientType=0);border:1px solid rgba(0,0,0,0.11);direction:ltr}.yii-debug-toolbar__bar::after{content:'';display:table;clear:both}.yii-debug-toolbar__view{height:0;overflow:hidden;background:white}.yii-debug-toolbar__view iframe{margin:0;padding:10px 0 0;height:100%;width:100%;border:0}.yii-debug-toolbar_iframe_active .yii-debug-toolbar__view{height:100%}.yii-debug-toolbar_iframe_active .yii-debug-toolbar__toggle-icon{-webkit-transform:rotate(90deg);transform:rotate(90deg)}.yii-debug-toolbar_iframe_active .yii-debug-toolbar__external{display:block}.yii-debug-toolbar_iframe_animating .yii-debug-toolbar__view{transition:height .3s ease}.yii-debug-toolbar__block{margin:0;border-right:1px solid rgba(0,0,0,0.11);border-bottom:1px solid rgba(0,0,0,0.11);padding:4px 8px;line-height:32px;white-space:nowrap}@media (max-width: 767.98px){.yii-debug-toolbar__block{flex-grow:1;text-align:center}}.yii-debug-toolbar__block a{display:inline-block;text-decoration:none;color:black}.yii-debug-toolbar__block img{vertical-align:middle;width:30px;height:30px}.yii-debug-toolbar__block_active,.yii-debug-toolbar__ajax:hover{background:#f7f7f7;background:-moz-linear-gradient(top, #f7f7f7 0%, #e0e0e0 100%);background:-webkit-linear-gradient(top, #f7f7f7 0%, #e0e0e0 100%);background:linear-gradient(to bottom, #f7f7f7 0%, #e0e0e0 100%);filter:progid:DXImageTransform.Microsoft.gradient(startColorstr='#f7f7f7', endColorstr='#e0e0e0', GradientType=0)}.yii-debug-toolbar__label{display:inline-block;padding:2px 4px;font-size:12px;font-weight:normal;line-height:14px;white-space:nowrap;vertical-align:middle;max-width:100px;overflow-x:hidden;text-overflow:ellipsis;color:#ffffff;text-shadow:0 -1px 0 rgba(0,0,0,0.25);background-color:#737373;-webkit-border-radius:3px;-moz-border-radius:3px;border-radius:3px}.yii-debug-toolbar__label:empty{display:none}a.yii-debug-toolbar__label:hover,a.yii-debug-toolbar__label:focus{color:#ffffff;text-decoration:none;cursor:pointer}.yii-debug-toolbar__label_important,.yii-debug-toolbar__label_error{background-color:#b94a48}.yii-debug-toolbar__label_important[href]{background-color:#953b39}.yii-debug-toolbar__label_warning,.yii-debug-toolbar__badge_warning{background-color:#f89406}.yii-debug-toolbar__label_warning[href]{background-color:#c67605}.yii-debug-toolbar__label_success{background-color:#217822}.yii-debug-toolbar__label_success[href]{background-color:#356635}.yii-debug-toolbar__label_info{background-color:#0b72b8}.yii-debug-toolbar__label_info[href]{background-color:#2d6987}.yii-debug-toolbar__label_inverse,.yii-debug-toolbar__badge_inverse{background-color:#333333}.yii-debug-toolbar__label_inverse[href],.yii-debug-toolbar__badge_inverse[href]{background-color:#1a1a1a}.yii-debug-toolbar__title{background:#f7f7f7;background:-moz-linear-gradient(top, #f7f7f7 0%, #e0e0e0 100%);background:-webkit-linear-gradient(top, #f7f7f7 0%, #e0e0e0 100%);background:linear-gradient(to bottom, #f7f7f7 0%, #e0e0e0 100%);filter:progid:DXImageTransform.Microsoft.gradient(startColorstr='#f7f7f7', endColorstr='#e0e0e0', GradientType=0)}.yii-debug-toolbar__block_last{width:80px;height:40px;float:left}.yii-debug-toolbar__toggle,.yii-debug-toolbar__external{cursor:pointer;position:absolute;width:30px;height:30px;font-size:25px;font-weight:100;line-height:28px;color:#ffffff;text-align:center;opacity:0.5;filter:alpha(opacity=50);transition:opacity .3s ease}.yii-debug-toolbar__toggle:hover,.yii-debug-toolbar__toggle:focus,.yii-debug-toolbar__external:hover,.yii-debug-toolbar__external:focus{color:#ffffff;text-decoration:none;opacity:0.9;filter:alpha(opacity=90)}.yii-debug-toolbar__toggle-icon,.yii-debug-toolbar__external-icon{display:inline-block;background-position:50% 50%;background-repeat:no-repeat}.yii-debug-toolbar__toggle{right:10px;bottom:4px}.yii-debug-toolbar__toggle-icon{padding:7px 0;width:10px;height:16px;background-image:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNSIgaGVpZ2h0PSIxNSIgdmlld0JveD0iMCAwIDUwIDUwIj48cGF0aCBmaWxsPSIjNDQ0IiBkPSJNMTUuNTYzIDQwLjgzNmEuOTk3Ljk5NyAwIDAgMCAxLjQxNCAwbDE1LTE1YTEgMSAwIDAgMCAwLTEuNDE0bC0xNS0xNWExIDEgMCAwIDAtMS40MTQgMS40MTRMMjkuODU2IDI1LjEzIDE1LjU2MyAzOS40MmExIDEgMCAwIDAgMCAxLjQxNHoiLz48L3N2Zz4=");transition:-webkit-transform .3s ease-out;transition:transform .3s ease-out;-webkit-transform:rotate(180deg);transform:rotate(180deg)}.yii-debug-toolbar__external{display:none;right:50px;bottom:4px}.yii-debug-toolbar__external-icon{padding:8px 0;width:14px;height:14px;background-image:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNSIgaGVpZ2h0PSIxNSIgdmlld0JveD0iMCAwIDUwIDUwIj48cGF0aCBmaWxsPSIjNDQ0IiBkPSJNMzkuNjQyIDkuNzIyYTEuMDEgMS4wMSAwIDAgMC0uMzgyLS4wNzdIMjguMTAzYTEgMSAwIDAgMCAwIDJoOC43NDNMMjEuNyAyNi43OWExIDEgMCAwIDAgMS40MTQgMS40MTVMMzguMjYgMTMuMDZ2OC43NDNhMSAxIDAgMCAwIDIgMFYxMC42NDZhMS4wMDUgMS4wMDUgMCAwIDAtLjYxOC0uOTI0eiIvPjxwYXRoIGQ9Ik0zOS4yNiAyNy45ODVhMSAxIDAgMCAwLTEgMXYxMC42NmgtMjh2LTI4aDEwLjY4M2ExIDEgMCAwIDAgMC0ySDkuMjZhMSAxIDAgMCAwLTEgMXYzMGExIDEgMCAwIDAgMSAxaDMwYTEgMSAwIDAgMCAxLTF2LTExLjY2YTEgMSAwIDAgMC0xLTF6Ii8+PC9zdmc+")}.yii-debug-toolbar__switch-icon{margin-left:10px;padding:5px 10px;width:18px;height:18px;background-image:url("data:image/svg+xml;base64,PHN2ZyB4bWxuczpzdmc9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDUwIDUwIiB2ZXJzaW9uPSIxLjEiPjxwYXRoIGQ9Im00MS4xIDIzYy0wLjYgMC0xIDAuNC0xIDF2MTAuN2wtMjUuNi0wLjFjMCAwIDAtMiAwLTIuOCAwLTAuOC0wLjctMS0xLTAuNmwtMy41IDMuNWMtMC42IDAuNi0wLjYgMS4zIDAgMmwzLjQgMy40YzAuNCAwLjQgMS4xIDAuMiAxLTAuNmwwLTIuOWMwIDAgMjAuOCAwLjEgMjYuNiAwIDAuNiAwIDEtMC40IDEtMXYtMTEuN2MwLTAuNi0wLjQtMS0xLTF6TTkgMjYuOSA5IDI2LjkgOSAyNi45IDkgMjYuOSIvPjxwYXRoIGQ9Im05IDI2LjljMC42IDAgMS0wLjQgMS0xdi0xMC43bDI1LjYgMC4xYzAgMCAwIDIgMCAyLjggMCAwLjggMC43IDEgMSAwLjZsMy41LTMuNWMwLjYtMC42IDAuNi0xLjMgMC0ybC0zLjQtMy40Yy0wLjQtMC40LTEuMS0wLjItMSAwLjZsMCAyLjljMCAwLTIwLjgtMC4xLTI2LjYgMC0wLjYgMC0xIDAuNC0xIDF2MTEuN2MwIDAuNiAwLjQgMSAxIDF6Ii8+PC9zdmc+")}.yii-debug-toolbar__ajax{position:relative}.yii-debug-toolbar__ajax:hover .yii-debug-toolbar__ajax_info,.yii-debug-toolbar__ajax:focus .yii-debug-toolbar__ajax_info{visibility:visible}.yii-debug-toolbar__ajax a{color:#337ab7}.yii-debug-toolbar__ajax table{width:100%;table-layout:auto;border-spacing:0;border-collapse:collapse}.yii-debug-toolbar__ajax table td{padding:4px;font-size:12px;line-height:normal;vertical-align:top;border-top:1px solid #ddd}.yii-debug-toolbar__ajax table th{padding:4px;font-size:11px;line-height:normal;vertical-align:bottom;border-bottom:2px solid #ddd}.yii-debug-toolbar__ajax_info{visibility:hidden;transition:visibility .2s linear;background-color:white;box-shadow:inset 0 -10px 10px -10px #e1e1e1;position:absolute;bottom:40px;left:-1px;padding:10px;max-width:480px;max-height:480px;word-wrap:break-word;overflow:hidden;overflow-y:auto;box-sizing:border-box;border:1px solid rgba(0,0,0,0.11);z-index:1000001}.yii-debug-toolbar__ajax_request_status{color:white;padding:2px 5px}.yii-debug-toolbar__ajax_request_url{max-width:170px;overflow:hidden;text-overflow:ellipsis}
+</style><script>(function () {
+    'use strict';
+
+    var findToolbar = function () {
+            return document.querySelector('#yii-debug-toolbar');
+        },
+        ajax = function (url, settings) {
+            var xhr = window.XMLHttpRequest ? new XMLHttpRequest() : new ActiveXObject('Microsoft.XMLHTTP');
+            settings = settings || {};
+            xhr.open(settings.method || 'GET', url, true);
+            xhr.setRequestHeader('X-Requested-With', 'XMLHttpRequest');
+            xhr.setRequestHeader('Accept', 'text/html');
+            xhr.onreadystatechange = function () {
+                if (xhr.readyState === 4) {
+                    if (xhr.status === 200 && settings.success) {
+                        settings.success(xhr);
+                    } else if (xhr.status !== 200 && settings.error) {
+                        settings.error(xhr);
+                    }
+                }
+            };
+            xhr.send(settings.data || '');
+        },
+        url,
+        div,
+        toolbarEl = findToolbar(),
+        toolbarAnimatingClass = 'yii-debug-toolbar_animating',
+        barSelector = '.yii-debug-toolbar__bar',
+        viewSelector = '.yii-debug-toolbar__view',
+        blockSelector = '.yii-debug-toolbar__block',
+        toggleSelector = '.yii-debug-toolbar__toggle',
+        externalSelector = '.yii-debug-toolbar__external',
+
+        CACHE_KEY = 'yii-debug-toolbar',
+        ACTIVE_STATE = 'active',
+
+        animationTime = 300,
+
+        activeClass = 'yii-debug-toolbar_active',
+        iframeActiveClass = 'yii-debug-toolbar_iframe_active',
+        iframeAnimatingClass = 'yii-debug-toolbar_iframe_animating',
+        titleClass = 'yii-debug-toolbar__title',
+        blockClass = 'yii-debug-toolbar__block',
+        ignoreClickClass = 'yii-debug-toolbar__ignore_click',
+        blockActiveClass = 'yii-debug-toolbar__block_active',
+        requestStack = [];
+
+    if (toolbarEl) {
+        url = toolbarEl.getAttribute('data-url');
+
+        ajax(url, {
+            success: function (xhr) {
+                div = document.createElement('div');
+                div.innerHTML = xhr.responseText;
+
+                toolbarEl.parentNode && toolbarEl.parentNode.replaceChild(div, toolbarEl);
+
+                showToolbar(findToolbar());
+
+                var event;
+                if (typeof(Event) === 'function') {
+                    event = new Event('yii.debug.toolbar_attached', {'bubbles': true});
+                } else {
+                    event = document.createEvent('Event');
+                    event.initEvent('yii.debug.toolbar_attached', true, true);
+                }
+
+                div.dispatchEvent(event);
+            },
+            error: function (xhr) {
+                toolbarEl.innerText = xhr.responseText;
+            }
+        });
+    }
+
+    function showToolbar(toolbarEl) {
+        var barEl = toolbarEl.querySelector(barSelector),
+            viewEl = toolbarEl.querySelector(viewSelector),
+            toggleEl = toolbarEl.querySelector(toggleSelector),
+            externalEl = toolbarEl.querySelector(externalSelector),
+            blockEls = barEl.querySelectorAll(blockSelector),
+            blockLinksEls = document.querySelectorAll(blockSelector + ':not(.' + titleClass + ') a'),
+            iframeEl = viewEl.querySelector('iframe'),
+            iframeHeight = function () {
+                return (window.innerHeight * (toolbarEl.dataset.height / 100) - barEl.clientHeight) + 'px';
+            },
+            isIframeActive = function () {
+                return toolbarEl.classList.contains(iframeActiveClass);
+            },
+            resizeIframe = function(mouse) {
+                var availableHeight = window.innerHeight - barEl.clientHeight;
+                viewEl.style.height = Math.min(availableHeight, availableHeight - mouse.y) + "px";
+            },
+            showIframe = function (href) {
+                toolbarEl.classList.add(iframeAnimatingClass);
+                toolbarEl.classList.add(iframeActiveClass);
+
+                iframeEl.src = externalEl.href = href;
+                iframeEl.removeAttribute('tabindex');
+
+                viewEl.style.height = iframeHeight();
+                setTimeout(function () {
+                    toolbarEl.classList.remove(iframeAnimatingClass);
+                }, animationTime);
+            },
+            hideIframe = function () {
+                toolbarEl.classList.add(iframeAnimatingClass);
+                toolbarEl.classList.remove(iframeActiveClass);
+                iframeEl.setAttribute("tabindex", "-1");
+                removeActiveBlocksCls();
+
+                externalEl.href = '#';
+                viewEl.style.height = '';
+                setTimeout(function () {
+                    toolbarEl.classList.remove(iframeAnimatingClass);
+                }, animationTime);
+            },
+            removeActiveBlocksCls = function () {
+                [].forEach.call(blockEls, function (el) {
+                    el.classList.remove(blockActiveClass);
+                });
+            },
+            toggleToolbarClass = function (className) {
+                toolbarEl.classList.add(toolbarAnimatingClass);
+                if (toolbarEl.classList.contains(className)) {
+                    toolbarEl.classList.remove(className);
+                    [].forEach.call(blockLinksEls, function (el) {
+                        el.setAttribute('tabindex', "-1");
+                    });
+                } else {
+                    [].forEach.call(blockLinksEls, function (el) {
+                        el.removeAttribute('tabindex');
+                    });
+                    toolbarEl.classList.add(className);
+                }
+                setTimeout(function () {
+                    toolbarEl.classList.remove(toolbarAnimatingClass);
+                }, animationTime);
+            },
+            toggleStorageState = function (key, value) {
+                if (window.localStorage) {
+                    var item = localStorage.getItem(key);
+
+                    if (item) {
+                        localStorage.removeItem(key);
+                    } else {
+                        localStorage.setItem(key, value);
+                    }
+                }
+            },
+            restoreStorageState = function (key) {
+                if (window.localStorage) {
+                    return localStorage.getItem(key);
+                }
+            },
+            togglePosition = function () {
+                if (isIframeActive()) {
+                    hideIframe();
+                } else {
+                    toggleToolbarClass(activeClass);
+                    toggleStorageState(CACHE_KEY, ACTIVE_STATE);
+                }
+            };
+
+        if (restoreStorageState(CACHE_KEY) === ACTIVE_STATE) {
+            var transition = toolbarEl.style.transition;
+            toolbarEl.style.transition = 'none';
+            toolbarEl.classList.add(activeClass);
+            setTimeout(function () {
+                toolbarEl.style.transition = transition;
+            }, animationTime);
+        } else {
+            [].forEach.call(blockLinksEls, function (el) {
+                el.setAttribute('tabindex', "-1");
+            });
+        }
+
+        toolbarEl.style.display = 'block';
+
+        window.onresize = function () {
+            if (toolbarEl.classList.contains(iframeActiveClass)) {
+                viewEl.style.height = iframeHeight();
+            }
+        };
+
+        toolbarEl.addEventListener("mousedown", function(e) {
+            if (isIframeActive() && (e.y - toolbarEl.offsetTop < 4 /* 4px click zone */)) {
+                document.addEventListener("mousemove", resizeIframe, false);
+            }
+        }, false);
+
+        document.addEventListener("mouseup", function(){
+            if (isIframeActive()) {
+                document.removeEventListener("mousemove", resizeIframe, false);
+            }
+        }, false);
+
+        barEl.onclick = function (e) {
+            var target = e.target,
+                block = findAncestor(target, blockClass);
+
+            if (block
+                && !block.classList.contains(titleClass)
+                && !block.classList.contains(ignoreClickClass)
+                && e.which !== 2 && !e.ctrlKey // not mouse wheel and not ctrl+click
+            ) {
+                while (target !== this) {
+                    if (target.href) {
+                        removeActiveBlocksCls();
+                        block.classList.add(blockActiveClass);
+                        showIframe(target.href);
+                    }
+                    target = target.parentNode;
+                }
+
+                e.preventDefault();
+            }
+        };
+
+        toggleEl.onclick = togglePosition;
+    }
+
+    function findAncestor(el, cls) {
+        while ((el = el.parentElement) && !el.classList.contains(cls)) ;
+        return el;
+    }
+
+    function renderAjaxRequests() {
+        var requestCounter = document.getElementsByClassName('yii-debug-toolbar__ajax_counter');
+        if (!requestCounter.length) {
+            return;
+        }
+        var ajaxToolbarPanel = document.querySelector('.yii-debug-toolbar__ajax');
+        var tbodies = document.getElementsByClassName('yii-debug-toolbar__ajax_requests');
+        var state = 'ok';
+        if (tbodies.length) {
+            var tbody = tbodies[0];
+            var rows = document.createDocumentFragment();
+            if (requestStack.length) {
+                var firstItem = requestStack.length > 20 ? requestStack.length - 20 : 0;
+                for (var i = firstItem; i < requestStack.length; i++) {
+                    var request = requestStack[i];
+                    var row = document.createElement('tr');
+                    rows.appendChild(row);
+
+                    var methodCell = document.createElement('td');
+                    methodCell.innerHTML = request.method;
+                    row.appendChild(methodCell);
+
+                    var statusCodeCell = document.createElement('td');
+                    var statusCode = document.createElement('span');
+                    if (request.statusCode < 300) {
+                        statusCode.setAttribute('class', 'yii-debug-toolbar__ajax_request_status yii-debug-toolbar__label_success');
+                    } else if (request.statusCode < 400) {
+                        statusCode.setAttribute('class', 'yii-debug-toolbar__ajax_request_status yii-debug-toolbar__label_warning');
+                    } else {
+                        statusCode.setAttribute('class', 'yii-debug-toolbar__ajax_request_status yii-debug-toolbar__label_error');
+                    }
+                    statusCode.textContent = request.statusCode || '-';
+                    statusCodeCell.appendChild(statusCode);
+                    row.appendChild(statusCodeCell);
+
+                    var pathCell = document.createElement('td');
+                    pathCell.className = 'yii-debug-toolbar__ajax_request_url';
+                    pathCell.innerHTML = request.url;
+                    pathCell.setAttribute('title', request.url);
+                    row.appendChild(pathCell);
+
+                    var durationCell = document.createElement('td');
+                    durationCell.className = 'yii-debug-toolbar__ajax_request_duration';
+                    if (request.duration) {
+                        durationCell.innerText = request.duration + " ms";
+                    } else {
+                        durationCell.innerText = '-';
+                    }
+                    row.appendChild(durationCell);
+                    row.appendChild(document.createTextNode(' '));
+
+                    var profilerCell = document.createElement('td');
+                    if (request.profilerUrl) {
+                        var profilerLink = document.createElement('a');
+                        profilerLink.setAttribute('href', request.profilerUrl);
+                        profilerLink.innerText = request.profile;
+                        profilerCell.appendChild(profilerLink);
+                    } else {
+                        profilerCell.innerText = 'n/a';
+                    }
+                    row.appendChild(profilerCell);
+
+                    if (request.error) {
+                        if (state !== "loading" && i > requestStack.length - 4) {
+                            state = 'error';
+                        }
+                    } else if (request.loading) {
+                        state = 'loading'
+                    }
+                    row.className = 'yii-debug-toolbar__ajax_request';
+                }
+                while (tbody.firstChild) {
+                    tbody.removeChild(tbody.firstChild);
+                }
+                tbody.appendChild(rows);
+            }
+            ajaxToolbarPanel.style.display = 'block';
+        }
+        requestCounter[0].innerText = requestStack.length;
+        var className = 'yii-debug-toolbar__label yii-debug-toolbar__ajax_counter';
+        if (state === 'ok') {
+            className += ' yii-debug-toolbar__label_success';
+        } else if (state === 'error') {
+            className += ' yii-debug-toolbar__label_error';
+        }
+        requestCounter[0].className = className;
+    }
+
+    /**
+     * Should AJAX request to be logged in debug panel
+     *
+     * @param requestUrl
+     * @returns {boolean}
+     */
+    function shouldTrackRequest(requestUrl) {
+        if (!toolbarEl) {
+            return false;
+        }
+        var a = document.createElement('a');
+        a.href = requestUrl;
+        var skipAjaxRequestUrls = JSON.parse(toolbarEl.getAttribute('data-skip-urls'));
+        if (Array.isArray(skipAjaxRequestUrls) && skipAjaxRequestUrls.length && skipAjaxRequestUrls.includes(requestUrl)) {
+            return false;
+        }
+        return a.host === location.host;
+    }
+
+    var proxied = XMLHttpRequest.prototype.open;
+
+    XMLHttpRequest.prototype.open = function (method, url, async, user, pass) {
+        var self = this;
+
+        if (shouldTrackRequest(url)) {
+            var stackElement = {
+                loading: true,
+                error: false,
+                url: url,
+                method: method,
+                start: new Date()
+            };
+            requestStack.push(stackElement);
+            this.addEventListener('readystatechange', function () {
+                if (self.readyState === 4) {
+                    stackElement.duration = self.getResponseHeader('X-Debug-Duration') || new Date() - stackElement.start;
+                    stackElement.loading = false;
+                    stackElement.statusCode = self.status;
+                    stackElement.error = self.status < 200 || self.status >= 400;
+                    stackElement.profile = self.getResponseHeader('X-Debug-Tag');
+                    stackElement.profilerUrl = self.getResponseHeader('X-Debug-Link');
+                    renderAjaxRequests();
+                }
+            }, false);
+            renderAjaxRequests();
+        }
+        proxied.apply(this, Array.prototype.slice.call(arguments));
+    };
+
+    // catch fetch AJAX requests
+    if (window.fetch) {
+        var originalFetch = window.fetch;
+
+        window.fetch = function (input, init) {
+            var method;
+            var url;
+            if (typeof input === 'string') {
+                method = (init && init.method) || 'GET';
+                url = input;
+            } else if (window.URL && input instanceof URL) { // fix https://github.com/yiisoft/yii2-debug/issues/296
+                method = (init && init.method) || 'GET';
+                url = input.href;
+            } else if (window.Request && input instanceof Request) {
+                method = input.method;
+                url = input.url;
+            }
+            var promise = originalFetch(input, init);
+
+            if (shouldTrackRequest(url)) {
+                var stackElement = {
+                    loading: true,
+                    error: false,
+                    url: url,
+                    method: method,
+                    start: new Date()
+                };
+                requestStack.push(stackElement);
+                promise.then(function (response) {
+                    stackElement.duration = response.headers.get('X-Debug-Duration') || new Date() - stackElement.start;
+                    stackElement.loading = false;
+                    stackElement.statusCode = response.status;
+                    stackElement.error = response.status < 200 || response.status >= 400;
+                    stackElement.profile = response.headers.get('X-Debug-Tag');
+                    stackElement.profilerUrl = response.headers.get('X-Debug-Link');
+                    renderAjaxRequests();
+
+                    return response;
+                }).catch(function (error) {
+                    stackElement.loading = false;
+                    stackElement.error = true;
+                    renderAjaxRequests();
+                });
+                renderAjaxRequests();
+            }
+
+            return promise;
+        };
+    }
+
+})();
+</script><script src="/assets/cc64459/jquery.js?v=1795359079"></script>
+<script src="/assets/c2722841/yii.js?v=1795359079"></script>
+<script src="/js/site.js?v=1795963852"></script></body>
+</html>

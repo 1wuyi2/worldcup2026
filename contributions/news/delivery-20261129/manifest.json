@@ -1,0 +1,96 @@
+{
+    "category_ids": {
+        "match-reports": "1",
+        "teams-players": "2",
+        "tournament-insights": "3"
+    },
+    "tag_ids": {
+        "world-cup-2026": "1",
+        "knockout-stage": "2",
+        "spain": "3",
+        "argentina": "4",
+        "england": "5",
+        "france": "6",
+        "cape-verde": "7",
+        "individual-awards": "8",
+        "tournament-records": "9",
+        "fifa-ranking": "10",
+        "sports-technology": "11",
+        "chinese-brands": "12",
+        "post-match": "13",
+        "young-players": "14",
+        "football-culture": "15",
+        "fan-experience": "16"
+    },
+    "article_ids": {
+        "news-01": "2",
+        "news-02": "3",
+        "news-03": "4",
+        "news-04": "5",
+        "news-05": "6",
+        "news-06": "7",
+        "news-07": "8",
+        "news-08": "9",
+        "news-09": "10",
+        "news-10": "11",
+        "news-11": "12",
+        "news-12": "13",
+        "news-13": "14",
+        "news-14": "15",
+        "news-15": "16",
+        "news-16": "17",
+        "news-17": "18",
+        "news-18": "19"
+    },
+    "withdrawn_demo_ids": [
+        "1"
+    ],
+    "database": "worldcup2026_db",
+    "imported_at_beijing": "2026-11-29 23:10:54",
+    "backup_path": "D:\\Files\\作业\\互联网数据库开发\\worldcup2026\\console\\runtime/news-backup-20261129-161054-82c623",
+    "other_business_tables_unchanged": true,
+    "export_counts": {
+        "wc_news_category": 3,
+        "wc_news_tag": 16,
+        "wc_news_article": 18,
+        "wc_news_article_tag": 76
+    },
+    "sql_sha256": "e05b2eb9255297db374aa9e28468783354d953a19083c25ee9e48accb8b7e9a6",
+    "php_version": "8.0.30",
+    "yii_version": "2.0.55",
+    "database_version": "10.4.32-MariaDB",
+    "schema": {
+        "wc_news_category": {
+            "id": "bigint(20) unsigned",
+            "name": "varchar(60)",
+            "sort_order": "int(11)",
+            "status": "tinyint(3) unsigned",
+            "created_at": "int(11) unsigned",
+            "updated_at": "int(11) unsigned"
+        },
+        "wc_news_tag": {
+            "id": "bigint(20) unsigned",
+            "name": "varchar(60)",
+            "slug": "varchar(80)",
+            "created_at": "int(11) unsigned",
+            "updated_at": "int(11) unsigned"
+        },
+        "wc_news_article": {
+            "id": "bigint(20) unsigned",
+            "category_id": "bigint(20) unsigned",
+            "title": "varchar(200)",
+            "summary": "text",
+            "body": "mediumtext",
+            "source_name": "varchar(100)",
+            "source_url": "varchar(500)",
+            "published_at": "int(11) unsigned",
+            "status": "tinyint(3) unsigned",
+            "created_at": "int(11) unsigned",
+            "updated_at": "int(11) unsigned"
+        },
+        "wc_news_article_tag": {
+            "article_id": "bigint(20) unsigned",
+            "tag_id": "bigint(20) unsigned"
+        }
+    }
+}

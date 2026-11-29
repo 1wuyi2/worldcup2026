@@ -1,0 +1,24 @@
+{
+    "test_database": "worldcup2026_news_delivery_verify",
+    "tables": {
+        "wc_news_category": {
+            "count": 3,
+            "exact_row_comparison": true
+        },
+        "wc_news_tag": {
+            "count": 16,
+            "exact_row_comparison": true
+        },
+        "wc_news_article": {
+            "count": 18,
+            "exact_row_comparison": true
+        },
+        "wc_news_article_tag": {
+            "count": 76,
+            "exact_row_comparison": true
+        }
+    },
+    "orphan_links": 0,
+    "foreign_keys_kept_enabled": true,
+    "sql_sha256": "e05b2eb9255297db374aa9e28468783354d953a19083c25ee9e48accb8b7e9a6"
+}

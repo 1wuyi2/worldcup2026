@@ -1,0 +1,427 @@
+{
+  "checks": [
+    {
+      "check": "live public listing renders two pages",
+      "result": "PASS"
+    },
+    {
+      "check": "live pagination is 10 plus 8",
+      "result": "PASS"
+    },
+    {
+      "check": "live pages contain no duplicate articles",
+      "result": "PASS"
+    },
+    {
+      "check": "live pages contain exactly the 18 delivered articles",
+      "result": "PASS"
+    },
+    {
+      "check": "news-01 public title",
+      "result": "PASS"
+    },
+    {
+      "check": "news-01 complete body and source date",
+      "result": "PASS"
+    },
+    {
+      "check": "news-01 original source link",
+      "result": "PASS"
+    },
+    {
+      "check": "news-02 public title",
+      "result": "PASS"
+    },
+    {
+      "check": "news-02 complete body and source date",
+      "result": "PASS"
+    },
+    {
+      "check": "news-02 original source link",
+      "result": "PASS"
+    },
+    {
+      "check": "news-03 public title",
+      "result": "PASS"
+    },
+    {
+      "check": "news-03 complete body and source date",
+      "result": "PASS"
+    },
+    {
+      "check": "news-03 original source link",
+      "result": "PASS"
+    },
+    {
+      "check": "news-04 public title",
+      "result": "PASS"
+    },
+    {
+      "check": "news-04 complete body and source date",
+      "result": "PASS"
+    },
+    {
+      "check": "news-04 original source link",
+      "result": "PASS"
+    },
+    {
+      "check": "news-05 public title",
+      "result": "PASS"
+    },
+    {
+      "check": "news-05 complete body and source date",
+      "result": "PASS"
+    },
+    {
+      "check": "news-05 original source link",
+      "result": "PASS"
+    },
+    {
+      "check": "news-06 public title",
+      "result": "PASS"
+    },
+    {
+      "check": "news-06 complete body and source date",
+      "result": "PASS"
+    },
+    {
+      "check": "news-06 original source link",
+      "result": "PASS"
+    },
+    {
+      "check": "news-07 public title",
+      "result": "PASS"
+    },
+    {
+      "check": "news-07 complete body and source date",
+      "result": "PASS"
+    },
+    {
+      "check": "news-07 original source link",
+      "result": "PASS"
+    },
+    {
+      "check": "news-08 public title",
+      "result": "PASS"
+    },
+    {
+      "check": "news-08 complete body and source date",
+      "result": "PASS"
+    },
+    {
+      "check": "news-08 original source link",
+      "result": "PASS"
+    },
+    {
+      "check": "news-09 public title",
+      "result": "PASS"
+    },
+    {
+      "check": "news-09 complete body and source date",
+      "result": "PASS"
+    },
+    {
+      "check": "news-09 original source link",
+      "result": "PASS"
+    },
+    {
+      "check": "news-10 public title",
+      "result": "PASS"
+    },
+    {
+      "check": "news-10 complete body and source date",
+      "result": "PASS"
+    },
+    {
+      "check": "news-10 original source link",
+      "result": "PASS"
+    },
+    {
+      "check": "news-11 public title",
+      "result": "PASS"
+    },
+    {
+      "check": "news-11 complete body and source date",
+      "result": "PASS"
+    },
+    {
+      "check": "news-11 original source link",
+      "result": "PASS"
+    },
+    {
+      "check": "news-12 public title",
+      "result": "PASS"
+    },
+    {
+      "check": "news-12 complete body and source date",
+      "result": "PASS"
+    },
+    {
+      "check": "news-12 original source link",
+      "result": "PASS"
+    },
+    {
+      "check": "news-13 public title",
+      "result": "PASS"
+    },
+    {
+      "check": "news-13 complete body and source date",
+      "result": "PASS"
+    },
+    {
+      "check": "news-13 original source link",
+      "result": "PASS"
+    },
+    {
+      "check": "news-14 public title",
+      "result": "PASS"
+    },
+    {
+      "check": "news-14 complete body and source date",
+      "result": "PASS"
+    },
+    {
+      "check": "news-14 original source link",
+      "result": "PASS"
+    },
+    {
+      "check": "news-15 public title",
+      "result": "PASS"
+    },
+    {
+      "check": "news-15 complete body and source date",
+      "result": "PASS"
+    },
+    {
+      "check": "news-15 original source link",
+      "result": "PASS"
+    },
+    {
+      "check": "news-16 public title",
+      "result": "PASS"
+    },
+    {
+      "check": "news-16 complete body and source date",
+      "result": "PASS"
+    },
+    {
+      "check": "news-16 original source link",
+      "result": "PASS"
+    },
+    {
+      "check": "news-17 public title",
+      "result": "PASS"
+    },
+    {
+      "check": "news-17 complete body and source date",
+      "result": "PASS"
+    },
+    {
+      "check": "news-17 original source link",
+      "result": "PASS"
+    },
+    {
+      "check": "news-18 public title",
+      "result": "PASS"
+    },
+    {
+      "check": "news-18 complete body and source date",
+      "result": "PASS"
+    },
+    {
+      "check": "news-18 original source link",
+      "result": "PASS"
+    },
+    {
+      "check": "live category match-reports",
+      "result": "PASS"
+    },
+    {
+      "check": "live category teams-players",
+      "result": "PASS"
+    },
+    {
+      "check": "live category tournament-insights",
+      "result": "PASS"
+    },
+    {
+      "check": "live tag world-cup-2026",
+      "result": "PASS"
+    },
+    {
+      "check": "live tag knockout-stage",
+      "result": "PASS"
+    },
+    {
+      "check": "live tag spain",
+      "result": "PASS"
+    },
+    {
+      "check": "live tag argentina",
+      "result": "PASS"
+    },
+    {
+      "check": "live tag england",
+      "result": "PASS"
+    },
+    {
+      "check": "live tag france",
+      "result": "PASS"
+    },
+    {
+      "check": "live tag cape-verde",
+      "result": "PASS"
+    },
+    {
+      "check": "live tag individual-awards",
+      "result": "PASS"
+    },
+    {
+      "check": "live tag tournament-records",
+      "result": "PASS"
+    },
+    {
+      "check": "live tag fifa-ranking",
+      "result": "PASS"
+    },
+    {
+      "check": "live tag sports-technology",
+      "result": "PASS"
+    },
+    {
+      "check": "live tag chinese-brands",
+      "result": "PASS"
+    },
+    {
+      "check": "live tag post-match",
+      "result": "PASS"
+    },
+    {
+      "check": "live tag young-players",
+      "result": "PASS"
+    },
+    {
+      "check": "live tag football-culture",
+      "result": "PASS"
+    },
+    {
+      "check": "live tag fan-experience",
+      "result": "PASS"
+    },
+    {
+      "check": "live title keyword finds expected two articles",
+      "result": "PASS"
+    },
+    {
+      "check": "live combined category and tag returns six articles",
+      "result": "PASS"
+    },
+    {
+      "check": "old demonstration article remains private",
+      "result": "PASS"
+    },
+    {
+      "check": "malformed search rejected",
+      "result": "PASS"
+    },
+    {
+      "check": "missing category rejected",
+      "result": "PASS"
+    },
+    {
+      "check": "local stylesheet /assets/d922a925/css/bootstrap.css",
+      "result": "PASS"
+    },
+    {
+      "check": "local stylesheet /css/site.css",
+      "result": "PASS"
+    },
+    {
+      "check": "local stylesheet /css/theme.css",
+      "result": "PASS"
+    },
+    {
+      "check": "local stylesheet /css/news.css",
+      "result": "PASS"
+    },
+    {
+      "check": "live anonymous backend redirects to login",
+      "result": "PASS"
+    },
+    {
+      "check": "isolated integrated frontend renders",
+      "result": "PASS"
+    },
+    {
+      "check": "isolated administrator can log in and read news",
+      "result": "PASS"
+    },
+    {
+      "check": "ordinary account cannot obtain backend session",
+      "result": "PASS"
+    },
+    {
+      "check": "isolated admin page site/index",
+      "result": "PASS"
+    },
+    {
+      "check": "isolated admin page news/index",
+      "result": "PASS"
+    },
+    {
+      "check": "isolated admin page news/create",
+      "result": "PASS"
+    },
+    {
+      "check": "isolated admin page news-category/index",
+      "result": "PASS"
+    },
+    {
+      "check": "isolated admin page news-tag/index",
+      "result": "PASS"
+    },
+    {
+      "check": "isolated admin article detail",
+      "result": "PASS"
+    },
+    {
+      "check": "isolated admin edit form",
+      "result": "PASS"
+    },
+    {
+      "check": "GET forbidden news/delete",
+      "result": "PASS"
+    },
+    {
+      "check": "GET forbidden news/publish",
+      "result": "PASS"
+    },
+    {
+      "check": "GET forbidden news/withdraw",
+      "result": "PASS"
+    },
+    {
+      "check": "CSRF required for status changes",
+      "result": "PASS"
+    },
+    {
+      "check": "isolated withdrawal hides public detail",
+      "result": "PASS"
+    },
+    {
+      "check": "isolated publication restores public detail",
+      "result": "PASS"
+    },
+    {
+      "check": "isolated disabled category hides published article",
+      "result": "PASS"
+    },
+    {
+      "check": "isolated re-enabled category restores article",
+      "result": "PASS"
+    }
+  ],
+  "passed": 105,
+  "scope": "live public read checks plus isolated integrated administrator workflow",
+  "snapshots_are_actual_http_html_not_screenshots": true
+}

@@ -1,0 +1,70 @@
+{
+    "database": "worldcup2026_db",
+    "live_table_counts_including_archived_demo": {
+        "wc_news_category": 3,
+        "wc_news_tag": 16,
+        "wc_news_article": 19,
+        "wc_news_article_tag": 77
+    },
+    "export_counts_excluding_demo": {
+        "wc_news_category": 3,
+        "wc_news_tag": 16,
+        "wc_news_article": 18,
+        "wc_news_article_tag": 76
+    },
+    "published_count": 18,
+    "reviewed_content_exact_match": true,
+    "orphan_links": 0,
+    "other_business_data_unchanged": true,
+    "other_business_fingerprints": {
+        "wc_football_match": {
+            "count": 0,
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "wc_football_match_goal": {
+            "count": 0,
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "wc_football_player": {
+            "count": 0,
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "wc_football_stadium": {
+            "count": 0,
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "wc_football_team": {
+            "count": 0,
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "wc_portal_assignment": {
+            "count": 0,
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "wc_portal_member": {
+            "count": 0,
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "wc_portal_message": {
+            "count": 0,
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "wc_portal_reply": {
+            "count": 0,
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "wc_portal_team": {
+            "count": 0,
+            "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        }
+    },
+    "sql_matches_live_formal_data_exactly": true,
+    "xpc_manageNews": true,
+    "model_tests": {
+        "tests": 6,
+        "assertions": 56,
+        "result": "PASS"
+    },
+    "http_checks_passed": 105,
+    "screenshots": "Not captured: Computer Use stopped because current browser URL allowlist could not be verified. Actual HTTP response snapshots saved separately."
+}

@@ -1,0 +1,51 @@
+{
+    "isolated_database": "worldcup2026_news_integrated_check",
+    "team_install_sql_sha256": "179e7efffa0af3b2077209d72ce4a898333aef47d4a1eb0afcb55d122e225019",
+    "news_sql_sha256": "e05b2eb9255297db374aa9e28468783354d953a19083c25ee9e48accb8b7e9a6",
+    "counts": {
+        "wc_football_team": 48,
+        "wc_football_player": 1248,
+        "wc_football_stadium": 16,
+        "wc_football_match": 104,
+        "wc_football_match_goal": 308,
+        "wc_news_article": 18
+    },
+    "late_round_matches": [
+        {
+            "id": "101",
+            "stage": "半决赛",
+            "match_time": "2026-07-14 19:00:00",
+            "home_team": "法国",
+            "away_team": "西班牙",
+            "home_score": "0",
+            "away_score": "2"
+        },
+        {
+            "id": "102",
+            "stage": "半决赛",
+            "match_time": "2026-07-15 19:00:00",
+            "home_team": "英格兰",
+            "away_team": "阿根廷",
+            "home_score": "1",
+            "away_score": "2"
+        },
+        {
+            "id": "103",
+            "stage": "季军赛",
+            "match_time": "2026-07-18 21:00:00",
+            "home_team": "法国",
+            "away_team": "英格兰",
+            "home_score": "4",
+            "away_score": "6"
+        },
+        {
+            "id": "104",
+            "stage": "决赛",
+            "match_time": "2026-07-19 19:00:00",
+            "home_team": "西班牙",
+            "away_team": "阿根廷",
+            "home_score": "1",
+            "away_score": "0"
+        }
+    ]
+}
