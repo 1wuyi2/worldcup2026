@@ -240,10 +240,6 @@ function main(array $arguments)
     echo '安装方式：' . $dependencyMode . PHP_EOL;
     echo '============================================================' . PHP_EOL;
 
-    if (!isset($options['no-open']) && confirm('是否现在打开前台网站？', false)) {
-        openBrowserNonFatal($frontendUrl);
-    }
-
     return 0;
 }
 
@@ -269,7 +265,7 @@ function parseOptions(array $arguments)
         'admin-username',
         'admin-email',
     ];
-    $flagOptions = ['help', 'check', 'no-pause', 'offline', 'no-open'];
+    $flagOptions = ['help', 'check', 'no-pause', 'offline'];
 
     foreach (array_slice($arguments, 1) as $argument) {
         if (substr($argument, 0, 2) !== '--') {
@@ -321,7 +317,6 @@ WorldCup2026 Windows 部署程序
   --admin-username=NAME 初始管理员用户名（非敏感）
   --admin-email=EMAIL   初始管理员邮箱（非敏感）
   --offline        仅使用已有且经校验的 vendor，不尝试联网安装
-  --no-open        安装完成后不询问打开前台
   --check          只执行非破坏性的环境和资源检查
   --no-pause       deploy.bat 结束时不暂停
   --help           显示本帮助
@@ -1755,27 +1750,6 @@ function assertFilesExist($root, array $relativePaths, $message)
     }
     if ($missing !== []) {
         throw new DeploymentException($message . '：' . implode(', ', $missing));
-    }
-}
-
-/**
- * 尝试打开浏览器；失败不改变已经成功的部署结果。
- *
- * @param string $url
- */
-function openBrowserNonFatal($url)
-{
-    if (DIRECTORY_SEPARATOR !== '\\') {
-        say('当前系统不支持自动打开浏览器，请手动访问：' . $url);
-        return;
-    }
-    $result = runProcess(
-        ['cmd.exe', '/D', '/S', '/C', 'start', '', $url],
-        dirname(__DIR__),
-        true
-    );
-    if ($result['code'] !== 0) {
-        say('浏览器未能自动打开，请手动访问：' . $url);
     }
 }
 
