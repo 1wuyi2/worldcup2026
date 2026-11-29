@@ -1,5 +1,12 @@
 <?php
 
+/**
+ * WorldCup2026 后台访问资格判断。
+ *
+ * @author 谭锦睿 2412771
+ * @date 2026-11-27
+ */
+
 namespace common\components;
 
 use Yii;
@@ -9,9 +16,6 @@ use Yii;
  *
  * 前后台共享同一套判断规则，
  * 但分别维护各自的认证状态。
- *
- * @author wuyi
- * @date 2026-11-27
  */
 final class BackendAccess
 {

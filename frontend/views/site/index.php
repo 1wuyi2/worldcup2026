@@ -1,5 +1,12 @@
 <?php
 
+/**
+ * 世界杯网站首页。
+ *
+ * @author 谭锦睿 2412771
+ * @date 2026-11-26
+ */
+
 /* @var $this yii\web\View */
 
 use frontend\assets\AppAsset;

@@ -1,5 +1,12 @@
 <?php
 
+/**
+ * 后台系统首页及认证控制器。
+ *
+ * @author 谭锦睿 2412771
+ * @date 2026-11-27
+ */
+
 namespace backend\controllers;
 
 use Yii;
@@ -25,9 +32,6 @@ use common\models\FootballMatchGoal;
 
 /**
  * 后台系统首页及认证控制器。
- *
- * @author wuyi
- * @date 2026-11-27
  */
 class SiteController extends Controller
 {

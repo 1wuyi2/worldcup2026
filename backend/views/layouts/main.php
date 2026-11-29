@@ -1,5 +1,12 @@
 <?php
 
+/**
+ * 后台管理站点公共布局与导航。
+ *
+ * @author 谭锦睿 2412771
+ * @date 2026-11-27
+ */
+
 use backend\assets\AppAsset;
 use yii\helpers\Html;
 use yii\widgets\Breadcrumbs;

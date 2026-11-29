@@ -2,6 +2,10 @@
 
 /**
  * 世界杯场馆摄影名录。
+ *
+ * @author 林泽森 2413576
+ * @author 谭锦睿 2412771
+ * @date 2026-11-20
  */
 
 use frontend\assets\AppAsset;

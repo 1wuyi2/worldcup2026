@@ -1,5 +1,12 @@
 <?php
 
+/**
+ * 前台站点公共布局、导航与页脚。
+ *
+ * @author 谭锦睿 2412771
+ * @date 2026-11-26
+ */
+
 /* @var $this \yii\web\View */
 /* @var $content string */
 

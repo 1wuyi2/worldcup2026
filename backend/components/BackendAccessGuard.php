@@ -1,5 +1,12 @@
 <?php
 
+/**
+ * 后台全局访问守卫。
+ *
+ * @author 谭锦睿 2412771
+ * @date 2026-11-27
+ */
+
 namespace backend\components;
 
 use common\components\BackendAccess;
@@ -12,9 +19,6 @@ use yii\web\ForbiddenHttpException;
  *
  * 每次执行后台 Action 前检查登录状态及后台访问资格。
  * 不替代各业务模块已有的细粒度 RBAC 检查。
- *
- * @author wuyi
- * @date 2026-11-27
  */
 class BackendAccessGuard implements BootstrapInterface
 {

@@ -3,7 +3,7 @@
 /**
  * WorldCup2026 前台登录页面。
  *
- * @author wuyi
+ * @author 谭锦睿 2412771
  * @date 2026-11-27
  */
 

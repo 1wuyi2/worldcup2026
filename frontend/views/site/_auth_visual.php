@@ -3,7 +3,7 @@
 /**
  * WorldCup2026 用户认证页面共享视觉组件。
  *
- * @author wuyi
+ * @author 谭锦睿 2412771
  * @date 2026-11-27
  */
 

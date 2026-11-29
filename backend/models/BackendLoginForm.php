@@ -1,5 +1,12 @@
 <?php
 
+/**
+ * 后台专用登录表单。
+ *
+ * @author 谭锦睿 2412771
+ * @date 2026-11-27
+ */
+
 namespace backend\models;
 
 use Yii;
@@ -11,9 +18,6 @@ use common\components\BackendAccess;
  *
  * 继承公共 LoginForm 的账号密码验证规则，
  * 在建立后台登录状态之前额外验证管理权限。
- *
- * @author wuyi
- * @date 2026-11-27
  */
 class BackendLoginForm extends LoginForm
 {

@@ -1,4 +1,12 @@
 <?php
+
+/**
+ * 前后台共用的用户登录表单模型。
+ *
+ * @author 谭锦睿 2412771
+ * @date 2026-11-27
+ */
+
 namespace common\models;
 
 use Yii;

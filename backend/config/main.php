@@ -1,4 +1,12 @@
 <?php
+
+/**
+ * 后台应用主配置与组件注册。
+ *
+ * @author 谭锦睿 2412771
+ * @date 2026-11-27
+ */
+
 $params = array_merge(
     require __DIR__ . '/../../common/config/params.php',
     require __DIR__ . '/../../common/config/params-local.php',

@@ -1,5 +1,12 @@
 <?php
 
+/**
+ * 前台公共 CSS 与 JavaScript 资源包。
+ *
+ * @author 谭锦睿 2412771
+ * @date 2026-11-26
+ */
+
 namespace frontend\assets;
 
 use yii\web\AssetBundle;

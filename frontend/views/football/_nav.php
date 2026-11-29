@@ -1,5 +1,13 @@
 <?php
 
+/**
+ * 世界杯球队、球员与场馆子导航。
+ *
+ * @author 林泽森 2413576
+ * @author 谭锦睿 2412771
+ * @date 2026-11-20
+ */
+
 use yii\helpers\Html;
 
 $currentAction = Yii::$app->controller->action->id;

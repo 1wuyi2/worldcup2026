@@ -1,4 +1,12 @@
 <?php
+
+/**
+ * 前台应用主配置与路由组件。
+ *
+ * @author 谭锦睿 2412771
+ * @date 2026-11-26
+ */
+
 $params = array_merge(
     require __DIR__ . '/../../common/config/params.php',
     require __DIR__ . '/../../common/config/params-local.php',

@@ -1,5 +1,12 @@
 <?php
 
+/**
+ * 前台用户注册表单。
+ *
+ * @author 谭锦睿 2412771
+ * @date 2026-11-27
+ */
+
 namespace frontend\models;
 
 use Yii;
@@ -12,9 +19,6 @@ use common\models\User;
  *
  * 注册成功后直接激活账号，不依赖邮件验证服务。
  * 新注册用户不自动获得任何后台管理权限。
- *
- * @author wuyi
- * @date 2026-11-27
  */
 class SignupForm extends Model
 {

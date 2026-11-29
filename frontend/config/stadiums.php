@@ -11,6 +11,9 @@
  *
  * 经纬度参考：
  * https://www.latlong.net/location/2026-fifa-world-cup-locations-2252
+ *
+ * @author 谭锦睿 2412771
+ * @date 2026-11-27
  */
 
 return [

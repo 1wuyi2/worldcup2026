@@ -3,7 +3,7 @@
 /**
  * WorldCup2026 后台独立认证布局。
  *
- * @author wuyi
+ * @author 谭锦睿 2412771
  * @date 2026-11-27
  */
 

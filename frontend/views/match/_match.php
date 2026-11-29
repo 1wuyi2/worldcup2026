@@ -1,5 +1,12 @@
 <?php
 
+/**
+ * 赛事列表的比赛摘要局部视图。
+ *
+ * @author 谭锦睿 2412771
+ * @date 2026-11-27
+ */
+
 use yii\helpers\Html;
 use yii\helpers\Url;
 

@@ -1,4 +1,12 @@
 <?php
+
+/**
+ * 前台首页、认证及基础页面控制器。
+ *
+ * @author 谭锦睿 2412771
+ * @date 2026-11-26
+ */
+
 namespace frontend\controllers;
 
 use Yii;

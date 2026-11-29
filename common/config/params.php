@@ -1,5 +1,12 @@
 <?php
 
+/**
+ * 前后台公共参数及应用入口地址。
+ *
+ * @author 谭锦睿 2412771
+ * @date 2026-11-27
+ */
+
 return [
     'adminEmail' => 'admin@example.com',
     'supportEmail' => 'support@example.com',

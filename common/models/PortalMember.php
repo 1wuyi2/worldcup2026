@@ -3,7 +3,7 @@
 /**
  * 模块 A 团队成员 ActiveRecord 模型。
  *
- * @author wuyi
+ * @author 谭锦睿 2412771
  * @date 2026-11-19
  */
 

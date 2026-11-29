@@ -1,5 +1,12 @@
 <?php
 
+/**
+ * 世界杯淘汰赛晋级图页面。
+ *
+ * @author 谭锦睿 2412771
+ * @date 2026-11-27
+ */
+
 use frontend\assets\AppAsset;
 use yii\helpers\Html;
 use yii\helpers\Url;

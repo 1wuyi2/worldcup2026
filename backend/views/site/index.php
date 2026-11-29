@@ -1,5 +1,12 @@
 <?php
 
+/**
+ * 后台管理工作台概览页面。
+ *
+ * @author 谭锦睿 2412771
+ * @date 2026-11-27
+ */
+
 use yii\helpers\Html;
 
 /* @var $this yii\web\View */
