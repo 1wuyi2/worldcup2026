@@ -284,6 +284,7 @@ worldcup2026/
 │
 ├── docs/                    项目设计、协作及测试文档
 ├── environments/            Yii 环境初始化模板
+├── tools/                   经官方校验的内置 Composer 及许可证
 ├── vendor/                  Composer 依赖（本地生成）
 ├── composer.json            项目依赖配置
 ├── composer.lock            依赖版本锁定文件
@@ -337,11 +338,11 @@ cd worldcup2026
 
 - Windows。
 - 已安装 XAMPP，并已由用户启动 Apache 和 MariaDB。
-- 可用的 PHP 8.0.x、Composer 2 和 MariaDB/MySQL 客户端。
+- 可用的 PHP 8.0.x 和 MariaDB/MySQL 客户端。项目已内置经官方校验的 Composer 2.10.3，无需另行安装 Composer 或配置 PATH。
 - 数据库账号能够连接 MariaDB；目标数据库不存在时，该账号还需要创建数据库的权限。
-- 首次下载 Composer 依赖时需要网络，或者本机 Composer 缓存中已经存在锁定依赖。
+- GitHub 源码首次安装且缺少 `vendor` 时，需要网络或已有 Composer 缓存来下载锁定依赖。
 
-一键部署不会安装 Windows、XAMPP、Apache、MariaDB、PHP 或 Composer，也不会自动启动或修改这些软件。
+一键部署不会安装 Windows、XAMPP、Apache、MariaDB 或 PHP，也不会自动启动或修改这些软件。内置 Composer 只用于安装锁定依赖，不会自动下载或自我升级。
 
 先执行非破坏性的环境检查：
 
@@ -355,18 +356,53 @@ deploy.bat --check
 deploy.bat
 ```
 
-如果工具没有加入 PATH，可显式指定实际位置。路径包含空格时，应将整个参数放在双引号中：
+程序提供两种安装方式：
+
+- **快速安装（默认）**：自动推导项目 HTTP 路径、MariaDB 端口和 Apache 访问源，使用 `127.0.0.1`、数据库 `worldcup2026`、用户 `root`、管理员 `admin <admin@example.com>`，集中显示后确认。普通参数不再逐项询问；数据库密码和管理员密码仍隐藏输入，管理员密码没有默认值。
+- **自定义安装**：逐项设置数据库连接、目标数据库、网站访问源、管理员用户名和邮箱。显式命令行参数优先于自动检测值。
+
+如果默认数据库已经存在且包含表，程序不会覆盖或清空，而是允许最多三次改用其他数据库名。数据库连接失败时也可以修正配置或退出。
+
+### 8.2.1 GitHub 源码快速安装
+
+仓库不提交 `vendor`。首次部署通常选择快速安装，程序使用 `tools/composer.phar` 执行：
+
+```cmd
+composer install --no-dev --prefer-dist --no-interaction
+```
+
+安装严格使用 `composer.lock`，不会执行 `composer update`，也不会忽略平台要求。
+
+### 8.2.2 完整课程交付包离线安装
+
+最终课程交付包可预先包含完整生产 `vendor`。部署程序会核对：
+
+- `vendor/autoload.php` 与 Yii2 必要框架文件；
+- `vendor/composer/installed.json`；
+- `composer.lock` 中每个生产包的名称及精确版本；
+- 当前 PHP 的平台要求。
+
+校验全部通过时直接复用现有依赖，不发起网络下载。可用以下方式强制离线：
+
+```cmd
+deploy.bat --offline
+```
+
+若 `vendor` 缺失、损坏或版本不一致，离线模式会明确报错并退出；普通模式会改用内置 Composer 安装。这里的“离线”仅指 Yii2/PHP 依赖安装，Leaflet 在线地图瓦片等外部页面资源仍可能需要网络。
+
+如果 PHP 或数据库客户端没有加入 PATH，可显式指定实际位置。也可覆盖内置 Composer；路径包含空格时，应将整个参数放在双引号中：
 
 ```cmd
 deploy.bat "--php=C:\xampp\php\php.exe" "--composer=C:\tools\composer\composer.phar" "--mysql=C:\xampp\mysql\bin\mysql.exe"
 ```
 
-部署程序将交互询问：
+完整参数调用可跳过模式选择和普通参数确认，只保留敏感密码输入：
 
-- 数据库主机、端口、数据库名和用户名。
-- 隐藏输入的数据库密码。
-- 项目 HTTP 路径和访问源。
-- 初始管理员用户名、邮箱和隐藏输入的密码。
+```cmd
+deploy.bat --mode=custom --db-host=127.0.0.1 --db-port=3307 --db-name=worldcup2026 ^
+  --db-user=root --base-path=/worldcup2026 --base-url=http://localhost ^
+  --admin-username=admin --admin-email=admin@example.com
+```
 
 完整安装具有以下安全边界：
 
@@ -377,7 +413,7 @@ deploy.bat "--php=C:\xampp\php\php.exe" "--composer=C:\tools\composer\composer.p
 - 不重复执行全量 Migration，也不重新初始化 RBAC 定义。
 - 前后台使用独立的 Cookie 验证密钥、Session 名称、身份 Cookie 名称和 Cookie 路径。
 
-部署成功后，程序会输出根据实际项目目录生成的前后台访问地址。
+部署成功后，程序会输出根据实际项目目录生成的前后台地址、管理员用户名和依赖安装方式，并可选择打开前台。自动打开失败不会影响安装成功状态。
 
 更多参数：
 
@@ -396,7 +432,7 @@ composer install --no-dev --prefer-dist --no-interaction
 例如：
 
 ```cmd
-D:\xampp\php\php.exe D:\tools\composer\composer.phar install
+D:\xampp\php\php.exe tools\composer.phar install --no-dev --prefer-dist --no-interaction
 ```
 
 安装完成后检查生产依赖的平台要求：
@@ -480,7 +516,7 @@ D:\xampp\php\php.exe yii migrate
 导入最终数据库后，交互创建初始管理员：
 
 ```cmd
-D:\xampp\php\php.exe yii install/admin
+D:\xampp\php\php.exe yii install/admin --username=admin --email=admin@example.com
 ```
 
 该命令使用现有注册表单规则验证用户名、邮箱和密码，在同一数据库事务中创建激活账号、分配 `admin` 角色，并检查 `managePortal`、`manageNews`、`manageFootball` 三项实际权限。密码隐藏输入，不会显示或写入命令行参数。

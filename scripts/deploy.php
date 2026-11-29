@@ -13,6 +13,8 @@ const DEPLOY_REQUIRED_PERMISSIONS = [
     'manageFootball',
 ];
 
+const DEPLOY_BUNDLED_COMPOSER_SHA256 = '7a2d379d5b8ffdaa028580ef26494c36d2feef4b178d3dd1473a4dbc5e17c8d6';
+
 const DEPLOY_REQUIRED_TABLES = [
     'user',
     'auth_assignment',
@@ -40,26 +42,28 @@ class DeploymentException extends RuntimeException
 {
 }
 
-$temporaryCredentialFile = null;
-$deploymentExitCode = 1;
+if (!defined('DEPLOY_LIBRARY_ONLY')) {
+    $temporaryCredentialFile = null;
+    $deploymentExitCode = 1;
 
-try {
-    $deploymentExitCode = main($argv);
-} catch (DeploymentException $exception) {
-    fwrite(STDERR, PHP_EOL . '[失败] ' . $exception->getMessage() . PHP_EOL);
-} catch (Throwable $exception) {
-    fwrite(STDERR, PHP_EOL . '[失败] 部署程序发生未预期错误（' . get_class($exception) . '）。' . PHP_EOL);
-} finally {
-    if (is_string($temporaryCredentialFile) && is_file($temporaryCredentialFile)) {
-        $size = filesize($temporaryCredentialFile);
-        if (is_int($size) && $size > 0) {
-            @file_put_contents($temporaryCredentialFile, str_repeat("\0", $size), LOCK_EX);
+    try {
+        $deploymentExitCode = main($argv);
+    } catch (DeploymentException $exception) {
+        fwrite(STDERR, PHP_EOL . '[失败] ' . $exception->getMessage() . PHP_EOL);
+    } catch (Throwable $exception) {
+        fwrite(STDERR, PHP_EOL . '[失败] 部署程序发生未预期错误（' . get_class($exception) . '）。' . PHP_EOL);
+    } finally {
+        if (is_string($temporaryCredentialFile) && is_file($temporaryCredentialFile)) {
+            $size = filesize($temporaryCredentialFile);
+            if (is_int($size) && $size > 0) {
+                @file_put_contents($temporaryCredentialFile, str_repeat("\0", $size), LOCK_EX);
+            }
+            @unlink($temporaryCredentialFile);
         }
-        @unlink($temporaryCredentialFile);
     }
-}
 
-exit($deploymentExitCode);
+    exit($deploymentExitCode);
+}
 
 /**
  * @param array $arguments
@@ -120,48 +124,31 @@ function main(array $arguments)
     say('Composer：' . $composer);
     say('数据库客户端：' . $mysql);
 
-    $database = collectDatabaseSettings($options);
-    $site = collectSiteSettings($root, $options);
+    $mode = selectInstallMode($options);
+    $detectedPort = detectMariaDbPort($xamppPath);
+    $detectedOrigin = detectApacheOrigin($xamppPath);
+    $database = collectDatabaseSettings($options, $mode, $detectedPort);
+    $site = collectSiteSettings($root, $options, $mode, $detectedOrigin);
+    $admin = collectAdminSettings($options, $mode);
 
-    $temporaryCredentialFile = createMysqlClientConfig($database);
-
-    say('检查数据库服务和目标数据库状态……');
-    $databaseExists = (int) mysqlScalar(
-        $mysql,
-        $temporaryCredentialFile,
-        "SELECT COUNT(*) FROM information_schema.SCHEMATA WHERE SCHEMA_NAME = '"
-        . $database['name']
-        . "'"
-    ) === 1;
-
-    if ($databaseExists) {
-        $tableCount = (int) mysqlScalar(
-            $mysql,
-            $temporaryCredentialFile,
-            "SELECT COUNT(*) FROM information_schema.TABLES WHERE TABLE_SCHEMA = '"
-            . $database['name']
-            . "'"
-        );
-        if ($tableCount !== 0) {
-            throw new DeploymentException(
-                '目标数据库不是空库（检测到 ' . $tableCount
-                . ' 张表）。部署程序不会删除或覆盖现有数据。'
-            );
-        }
+    printInstallConfiguration($mode, $database, $site, $admin, $detectedPort, $detectedOrigin);
+    if (!hasCompleteNonSecretOptions($options) && !confirm('按以上配置继续安装？', true)) {
+        throw new DeploymentException('用户取消了部署。');
     }
 
-    say('安装 composer.lock 中锁定的生产依赖……');
-    runRequiredCommand(
-        array_merge(
-            composerCommand($composer),
-            ['install', '--no-dev', '--prefer-dist', '--no-interaction']
-        ),
-        $root
+    $database['password'] = readDatabasePassword();
+    $databaseExists = prepareDatabaseTarget(
+        $mysql,
+        $database,
+        $temporaryCredentialFile,
+        $detectedPort
     );
-    assertFilesExist($root, [
-        'vendor/autoload.php',
-        'vendor/yiisoft/yii2/Yii.php',
-    ], 'Composer 安装完成后仍缺少必要依赖');
+
+    $dependencyMode = prepareProductionDependencies(
+        $root,
+        $composer,
+        isset($options['offline'])
+    );
 
     say('检查生产依赖的平台要求……');
     runRequiredCommand(
@@ -212,7 +199,13 @@ function main(array $arguments)
 
     say('交互创建初始管理员……');
     runRequiredCommand(
-        [PHP_BINARY, $root . DIRECTORY_SEPARATOR . 'yii', 'install/admin'],
+        [
+            PHP_BINARY,
+            $root . DIRECTORY_SEPARATOR . 'yii',
+            'install/admin',
+            '--username=' . $admin['username'],
+            '--email=' . $admin['email'],
+        ],
         $root
     );
 
@@ -243,8 +236,13 @@ function main(array $arguments)
     echo '部署成功。' . PHP_EOL;
     echo '前台：' . $frontendUrl . PHP_EOL;
     echo '后台：' . $backendUrl . PHP_EOL;
-    echo '请使用刚创建的管理员账号分别登录前台和后台。' . PHP_EOL;
+    echo '管理员用户名：' . $admin['username'] . PHP_EOL;
+    echo '安装方式：' . $dependencyMode . PHP_EOL;
     echo '============================================================' . PHP_EOL;
+
+    if (!isset($options['no-open']) && confirm('是否现在打开前台网站？', false)) {
+        openBrowserNonFatal($frontendUrl);
+    }
 
     return 0;
 }
@@ -267,8 +265,11 @@ function parseOptions(array $arguments)
         'db-user',
         'base-path',
         'base-url',
+        'mode',
+        'admin-username',
+        'admin-email',
     ];
-    $flagOptions = ['help', 'check', 'no-pause'];
+    $flagOptions = ['help', 'check', 'no-pause', 'offline', 'no-open'];
 
     foreach (array_slice($arguments, 1) as $argument) {
         if (substr($argument, 0, 2) !== '--') {
@@ -316,6 +317,11 @@ WorldCup2026 Windows 部署程序
   --db-user=USER   数据库用户名
   --base-path=PATH 项目 HTTP 路径，例如 /worldcup2026
   --base-url=URL   访问源，例如 http://127.0.0.1
+  --mode=MODE      安装模式：quick 或 custom
+  --admin-username=NAME 初始管理员用户名（非敏感）
+  --admin-email=EMAIL   初始管理员邮箱（非敏感）
+  --offline        仅使用已有且经校验的 vendor，不尝试联网安装
+  --no-open        安装完成后不询问打开前台
   --check          只执行非破坏性的环境和资源检查
   --no-pause       deploy.bat 结束时不暂停
   --help           显示本帮助
@@ -352,6 +358,8 @@ function assertEnvironment($root)
     assertFilesExist($root, [
         'composer.json',
         'composer.lock',
+        'tools/composer.phar',
+        'tools/COMPOSER-LICENSE.txt',
         'init',
         'environments/index.php',
         'environments/prod/common/config/main-local.php',
@@ -443,6 +451,13 @@ function printStaticCheck($root, $composer, $mysql)
     say('Composer：' . ($composer === null ? '未找到' : $composer));
     say('数据库客户端：' . ($mysql === null ? '未找到' : $mysql));
 
+    $vendorCheck = inspectProductionVendor($root);
+    say(
+        '生产依赖：' . ($vendorCheck['valid']
+            ? '已有 vendor 完整，可离线复用'
+            : '需要 Composer 安装（' . implode('；', $vendorCheck['problems']) . '）')
+    );
+
     $initialized = file_exists($root . DIRECTORY_SEPARATOR . 'common/config/main-local.php')
         || file_exists($root . DIRECTORY_SEPARATOR . 'frontend/web/index.php');
     say(
@@ -456,20 +471,196 @@ function printStaticCheck($root, $composer, $mysql)
 
 /**
  * @param array $options
+ * @return string
+ */
+function selectInstallMode(array $options)
+{
+    if (isset($options['mode'])) {
+        $mode = strtolower($options['mode']);
+        if (!in_array($mode, ['quick', 'custom'], true)) {
+            throw new DeploymentException('--mode 只能是 quick 或 custom。');
+        }
+        return $mode;
+    }
+
+    if (hasCompleteNonSecretOptions($options)) {
+        return 'custom';
+    }
+
+    echo PHP_EOL;
+    echo '[1] 快速安装（默认）' . PHP_EOL;
+    echo '[2] 自定义安装' . PHP_EOL;
+    echo '[0] 退出安装' . PHP_EOL;
+    $choice = promptValue('请选择安装模式', '1');
+    if ($choice === '0') {
+        throw new DeploymentException('用户退出安装。');
+    }
+    if ($choice === '1') {
+        return 'quick';
+    }
+    if ($choice === '2') {
+        return 'custom';
+    }
+    throw new DeploymentException('安装模式选择无效。');
+}
+
+/**
+ * @param array $options
+ * @return bool
+ */
+function hasCompleteNonSecretOptions(array $options)
+{
+    foreach ([
+        'db-host', 'db-port', 'db-name', 'db-user',
+        'base-path', 'base-url', 'admin-username', 'admin-email',
+    ] as $name) {
+        if (!isset($options[$name])) {
+            return false;
+        }
+    }
+    return true;
+}
+
+/**
+ * @param array $options
+ * @param string $mode
  * @return array
  */
-function collectDatabaseSettings(array $options)
+function collectAdminSettings(array $options, $mode)
+{
+    $username = isset($options['admin-username'])
+        ? trim($options['admin-username'])
+        : ($mode === 'quick' ? 'admin' : promptValue('管理员用户名', 'admin'));
+    $email = isset($options['admin-email'])
+        ? trim($options['admin-email'])
+        : ($mode === 'quick' ? 'admin@example.com' : promptValue('管理员邮箱', 'admin@example.com'));
+
+    if (preg_match('/[\x00-\x1F\x7F]/', $username)
+        || mb_strlen($username, 'UTF-8') < 2
+        || mb_strlen($username, 'UTF-8') > 255
+    ) {
+        throw new DeploymentException('管理员用户名须为 2 到 255 个字符且不能包含控制字符。');
+    }
+    if (strlen($email) > 255 || !filter_var($email, FILTER_VALIDATE_EMAIL)) {
+        throw new DeploymentException('管理员邮箱格式无效。');
+    }
+
+    return ['username' => $username, 'email' => $email];
+}
+
+/**
+ * @param string $mode
+ * @param array $database
+ * @param array $site
+ * @param array $admin
+ * @param int $detectedPort
+ * @param string $detectedOrigin
+ */
+function printInstallConfiguration($mode, array $database, array $site, array $admin, $detectedPort, $detectedOrigin)
+{
+    echo PHP_EOL . '安装配置确认' . PHP_EOL;
+    echo '  模式：' . ($mode === 'quick' ? '快速安装' : '自定义安装') . PHP_EOL;
+    echo '  数据库：' . $database['username'] . '@' . $database['host'] . ':' . $database['port']
+        . '/' . $database['name'] . PHP_EOL;
+    echo '  数据库密码：下一步隐藏输入（允许为空）' . PHP_EOL;
+    echo '  项目 HTTP 路径：' . ($site['basePath'] === '' ? '/' : $site['basePath']) . PHP_EOL;
+    echo '  网站访问源：' . $site['origin'] . PHP_EOL;
+    echo '  管理员：' . $admin['username'] . ' <' . $admin['email'] . '>' . PHP_EOL;
+    say('MariaDB 端口默认值：' . $detectedPort . '；网站访问源默认值：' . $detectedOrigin . '。');
+}
+
+/**
+ * @return string
+ */
+function readDatabasePassword()
+{
+    $password = readHiddenValue('数据库密码（输入隐藏，可为空；直接回车即明确使用空密码）：');
+    if ($password === null) {
+        throw new DeploymentException('无法安全读取数据库密码。');
+    }
+    if (preg_match('/[\r\n\x00]/', $password)) {
+        throw new DeploymentException('数据库密码不能包含换行或空字节。');
+    }
+    if ($password === '') {
+        say('已明确选择使用空数据库密码。');
+    }
+    return $password;
+}
+
+/**
+ * @param string $mysql
+ * @param array $database
+ * @param string|null $credentialFile
+ * @param int $defaultPort
+ * @return bool
+ */
+function prepareDatabaseTarget($mysql, array &$database, &$credentialFile, $defaultPort)
+{
+    for ($attempt = 1; $attempt <= 3; $attempt++) {
+        removeCredentialFile($credentialFile);
+        $credentialFile = createMysqlClientConfig($database);
+
+        try {
+            say('检查数据库服务和目标数据库状态……');
+            $databaseExists = (int) mysqlScalar(
+                $mysql,
+                $credentialFile,
+                "SELECT COUNT(*) FROM information_schema.SCHEMATA WHERE SCHEMA_NAME = '"
+                . $database['name'] . "'"
+            ) === 1;
+        } catch (DeploymentException $exception) {
+            if ($attempt >= 3 || !confirm('数据库连接失败，是否修正连接配置后重试？', true)) {
+                throw $exception;
+            }
+            $database = collectDatabaseSettings([], 'custom', $defaultPort);
+            $database['password'] = readDatabasePassword();
+            continue;
+        }
+
+        if (!$databaseExists) {
+            return false;
+        }
+
+        $tableCount = (int) mysqlScalar(
+            $mysql,
+            $credentialFile,
+            "SELECT COUNT(*) FROM information_schema.TABLES WHERE TABLE_SCHEMA = '"
+            . $database['name'] . "'"
+        );
+        if ($tableCount === 0) {
+            return true;
+        }
+
+        say('数据库 ' . $database['name'] . ' 已包含 ' . $tableCount . ' 张表，不会覆盖。');
+        if ($attempt >= 3 || !confirm('是否改用新的空数据库名称？', true)) {
+            throw new DeploymentException('目标数据库非空，安装已安全停止。');
+        }
+        $newName = promptValue('新的目标数据库名');
+        if (!preg_match('/^[A-Za-z0-9_]{1,64}$/', $newName)) {
+            throw new DeploymentException('数据库名只能包含英文字母、数字和下划线，最长 64 字符。');
+        }
+        $database['name'] = $newName;
+    }
+
+    throw new DeploymentException('数据库配置重试次数已用尽。');
+}
+
+/**
+ * @param array $options
+ * @return array
+ */
+function collectDatabaseSettings(array $options, $mode, $defaultPort)
 {
     $host = isset($options['db-host'])
         ? $options['db-host']
-        : promptValue('数据库主机', '127.0.0.1');
+        : ($mode === 'quick' ? '127.0.0.1' : promptValue('数据库主机', '127.0.0.1'));
     if (!preg_match('/^(?:[A-Za-z0-9](?:[A-Za-z0-9.-]{0,252}[A-Za-z0-9])?|\[[0-9A-Fa-f:]+\])$/', $host)) {
         throw new DeploymentException('数据库主机格式无效。');
     }
 
     $portValue = isset($options['db-port'])
         ? $options['db-port']
-        : promptValue('数据库端口', '3306');
+        : ($mode === 'quick' ? (string) $defaultPort : promptValue('数据库端口', (string) $defaultPort));
     if (!ctype_digit((string) $portValue)) {
         throw new DeploymentException('数据库端口必须是整数。');
     }
@@ -480,28 +671,16 @@ function collectDatabaseSettings(array $options)
 
     $name = isset($options['db-name'])
         ? $options['db-name']
-        : promptValue('目标数据库名', 'worldcup2026');
+        : ($mode === 'quick' ? 'worldcup2026' : promptValue('目标数据库名', 'worldcup2026'));
     if (!preg_match('/^[A-Za-z0-9_]{1,64}$/', $name)) {
         throw new DeploymentException('数据库名只能包含英文字母、数字和下划线，最长 64 字符。');
     }
 
     $username = isset($options['db-user'])
         ? $options['db-user']
-        : promptValue('数据库用户名');
+        : ($mode === 'quick' ? 'root' : promptValue('数据库用户名', 'root'));
     if ($username === '' || preg_match('/[\x00-\x1F\x7F]/', $username)) {
         throw new DeploymentException('数据库用户名为空或包含控制字符。');
-    }
-
-    $password = readHiddenValue('数据库密码（输入隐藏，可为空）：');
-    if ($password === null) {
-        throw new DeploymentException('无法安全读取数据库密码。');
-    }
-    if (preg_match('/[\r\n\x00]/', $password)) {
-        throw new DeploymentException('数据库密码不能包含换行或空字节。');
-    }
-
-    if ($password === '' && !confirm('数据库密码为空，是否确认继续？', false)) {
-        throw new DeploymentException('用户取消了部署。');
     }
 
     return [
@@ -509,7 +688,6 @@ function collectDatabaseSettings(array $options)
         'port' => $port,
         'name' => $name,
         'username' => $username,
-        'password' => $password,
     ];
 }
 
@@ -518,16 +696,18 @@ function collectDatabaseSettings(array $options)
  * @param array $options
  * @return array
  */
-function collectSiteSettings($root, array $options)
+function collectSiteSettings($root, array $options, $mode, $defaultOrigin)
 {
     $basePath = isset($options['base-path'])
         ? $options['base-path']
-        : promptValue('项目 HTTP 路径', inferHttpBasePath($root));
+        : ($mode === 'quick'
+            ? inferHttpBasePath($root)
+            : promptValue('项目 HTTP 路径', inferHttpBasePath($root)));
     $basePath = normalizeHttpBasePath($basePath);
 
     $origin = isset($options['base-url'])
         ? $options['base-url']
-        : promptValue('网站访问源', 'http://127.0.0.1');
+        : ($mode === 'quick' ? $defaultOrigin : promptValue('网站访问源', $defaultOrigin));
     $origin = rtrim($origin, '/');
     $parts = parse_url($origin);
     if (
@@ -1046,6 +1226,123 @@ function composerCommand($composer)
 }
 
 /**
+ * 核对现有 vendor 是否与 composer.lock 的生产依赖完全一致。
+ *
+ * @param string $root
+ * @return array
+ */
+function inspectProductionVendor($root)
+{
+    $problems = [];
+    foreach ([
+        'vendor/autoload.php',
+        'vendor/composer/installed.json',
+        'vendor/yiisoft/yii2/Yii.php',
+        'vendor/yiisoft/yii2/web/Application.php',
+        'vendor/yiisoft/yii2-bootstrap/src/BootstrapAsset.php',
+    ] as $relativePath) {
+        if (!is_file($root . DIRECTORY_SEPARATOR . str_replace('/', DIRECTORY_SEPARATOR, $relativePath))) {
+            $problems[] = '缺少 ' . $relativePath;
+        }
+    }
+
+    $lock = readJsonFile($root . DIRECTORY_SEPARATOR . 'composer.lock', 'composer.lock');
+    $installedPath = $root . DIRECTORY_SEPARATOR . 'vendor' . DIRECTORY_SEPARATOR
+        . 'composer' . DIRECTORY_SEPARATOR . 'installed.json';
+    if (!is_file($installedPath)) {
+        return ['valid' => false, 'problems' => array_values(array_unique($problems))];
+    }
+    $installedContent = @file_get_contents($installedPath);
+    $installed = is_string($installedContent) ? json_decode($installedContent, true) : null;
+    if (!is_array($installed)) {
+        $problems[] = 'vendor/composer/installed.json 无效';
+        return ['valid' => false, 'problems' => array_values(array_unique($problems))];
+    }
+    $installedPackages = isset($installed['packages']) && is_array($installed['packages'])
+        ? $installed['packages']
+        : $installed;
+
+    $installedVersions = [];
+    foreach ($installedPackages as $package) {
+        if (isset($package['name'], $package['version'])) {
+            $installedVersions[$package['name']] = $package['version'];
+        }
+    }
+
+    foreach (isset($lock['packages']) && is_array($lock['packages']) ? $lock['packages'] : [] as $package) {
+        if (!isset($package['name'], $package['version'])) {
+            $problems[] = 'composer.lock 生产包记录不完整';
+            continue;
+        }
+        if (!isset($installedVersions[$package['name']])) {
+            $problems[] = '缺少生产包 ' . $package['name'];
+        } elseif ($installedVersions[$package['name']] !== $package['version']) {
+            $problems[] = $package['name'] . ' 版本应为 ' . $package['version']
+                . '，实际为 ' . $installedVersions[$package['name']];
+        }
+    }
+
+    return [
+        'valid' => $problems === [],
+        'problems' => array_values(array_unique($problems)),
+    ];
+}
+
+/**
+ * @param string $root
+ * @param string $composer
+ * @param bool $offline
+ * @return string
+ */
+function prepareProductionDependencies($root, $composer, $offline)
+{
+    $vendorCheck = inspectProductionVendor($root);
+    if ($vendorCheck['valid']) {
+        say('现有 vendor 与 composer.lock 的生产依赖一致，跳过 Composer 下载。');
+        return '已有依赖离线安装';
+    }
+    if ($offline) {
+        throw new DeploymentException(
+            '离线模式下生产依赖不完整：' . implode('；', $vendorCheck['problems'])
+        );
+    }
+
+    say('现有 vendor 不完整，安装 composer.lock 中锁定的生产依赖……');
+    runRequiredCommand(
+        array_merge(
+            composerCommand($composer),
+            ['install', '--no-dev', '--prefer-dist', '--no-interaction']
+        ),
+        $root
+    );
+    $vendorCheck = inspectProductionVendor($root);
+    if (!$vendorCheck['valid']) {
+        throw new DeploymentException(
+            'Composer 安装后生产依赖仍不完整：' . implode('；', $vendorCheck['problems'])
+        );
+    }
+    return 'Composer 联网/缓存安装';
+}
+
+/**
+ * @param string $path
+ * @param string $label
+ * @return array
+ */
+function readJsonFile($path, $label)
+{
+    $content = @file_get_contents($path);
+    if ($content === false) {
+        throw new DeploymentException('无法读取 ' . $label . '。');
+    }
+    $value = json_decode($content, true);
+    if (!is_array($value)) {
+        throw new DeploymentException($label . ' 不是有效的 JSON。');
+    }
+    return $value;
+}
+
+/**
  * @param string|null $requested
  * @return string|null
  */
@@ -1058,12 +1355,44 @@ function resolveComposer($requested)
             : null;
     }
 
-    $projectPhar = dirname(__DIR__) . DIRECTORY_SEPARATOR . 'composer.phar';
+    $root = dirname(__DIR__);
+    $bundledPhar = $root . DIRECTORY_SEPARATOR . 'tools' . DIRECTORY_SEPARATOR . 'composer.phar';
+    if (is_file($bundledPhar)) {
+        $actualHash = hash_file('sha256', $bundledPhar);
+        if (!is_string($actualHash) || !hash_equals(DEPLOY_BUNDLED_COMPOSER_SHA256, strtolower($actualHash))) {
+            throw new DeploymentException('项目内置 Composer 校验失败，不会执行该 PHAR。');
+        }
+        return realpath($bundledPhar);
+    }
+
+    $projectPhar = $root . DIRECTORY_SEPARATOR . 'composer.phar';
     if (is_file($projectPhar)) {
         return realpath($projectPhar);
     }
 
-    return findOnPath(['composer.bat', 'composer.cmd', 'composer.exe', 'composer']);
+    $pathComposer = findOnPath(['composer.bat', 'composer.cmd', 'composer.exe', 'composer']);
+    if ($pathComposer !== null) {
+        return $pathComposer;
+    }
+
+    $candidates = [];
+    foreach (['ProgramData', 'APPDATA', 'LOCALAPPDATA'] as $variable) {
+        $base = getenv($variable);
+        if (!is_string($base) || $base === '') {
+            continue;
+        }
+        $candidates[] = $base . '/ComposerSetup/bin/composer.phar';
+        $candidates[] = $base . '/ComposerSetup/bin/composer.bat';
+        $candidates[] = $base . '/Composer/vendor/bin/composer.bat';
+    }
+    foreach ($candidates as $candidate) {
+        $resolved = resolveExistingFile($candidate);
+        if ($resolved !== null) {
+            return $resolved;
+        }
+    }
+
+    return null;
 }
 
 /**
@@ -1111,6 +1440,99 @@ function inferXamppPath($root)
         && is_dir($candidate . DIRECTORY_SEPARATOR . 'mysql')
         ? realpath($candidate)
         : null;
+}
+
+/**
+ * 从 XAMPP 的 mysqld 配置读取端口；无法明确识别时使用 3306。
+ *
+ * @param string|null $xamppPath
+ * @return int
+ */
+function detectMariaDbPort($xamppPath)
+{
+    if ($xamppPath === null) {
+        return 3306;
+    }
+
+    foreach (['mysql/bin/my.ini', 'mysql/my.ini'] as $relativePath) {
+        $path = $xamppPath . DIRECTORY_SEPARATOR . str_replace('/', DIRECTORY_SEPARATOR, $relativePath);
+        $port = readIniSectionInteger($path, 'mysqld', 'port');
+        if ($port !== null && $port >= 1 && $port <= 65535) {
+            return $port;
+        }
+    }
+    return 3306;
+}
+
+/**
+ * 从简单的 Apache Listen 配置推导访问源；复杂配置保持 localhost 默认值。
+ *
+ * @param string|null $xamppPath
+ * @return string
+ */
+function detectApacheOrigin($xamppPath)
+{
+    if ($xamppPath === null) {
+        return 'http://localhost';
+    }
+    $path = $xamppPath . DIRECTORY_SEPARATOR . 'apache' . DIRECTORY_SEPARATOR . 'conf'
+        . DIRECTORY_SEPARATOR . 'httpd.conf';
+    $lines = @file($path, FILE_IGNORE_NEW_LINES);
+    if (!is_array($lines)) {
+        return 'http://localhost';
+    }
+
+    $ports = [];
+    foreach ($lines as $line) {
+        $line = trim($line);
+        if ($line === '' || $line[0] === '#') {
+            continue;
+        }
+        if (preg_match('/^Listen\s+(?:(?:\[[^]]+\]|[^:\s]+):)?([0-9]{1,5})\s*$/i', $line, $matches)) {
+            $port = (int) $matches[1];
+            if ($port >= 1 && $port <= 65535) {
+                $ports[$port] = true;
+            }
+        }
+    }
+
+    $portNumbers = array_keys($ports);
+    if (count($portNumbers) !== 1) {
+        return 'http://localhost';
+    }
+    return $portNumbers[0] === 80 ? 'http://localhost' : 'http://localhost:' . $portNumbers[0];
+}
+
+/**
+ * @param string $path
+ * @param string $sectionName
+ * @param string $keyName
+ * @return int|null
+ */
+function readIniSectionInteger($path, $sectionName, $keyName)
+{
+    $lines = @file($path, FILE_IGNORE_NEW_LINES);
+    if (!is_array($lines)) {
+        return null;
+    }
+    $currentSection = '';
+    $values = [];
+    foreach ($lines as $line) {
+        $line = trim($line);
+        if ($line === '' || $line[0] === '#' || $line[0] === ';') {
+            continue;
+        }
+        if (preg_match('/^\[([^]]+)\]$/', $line, $matches)) {
+            $currentSection = strtolower(trim($matches[1]));
+            continue;
+        }
+        if ($currentSection === strtolower($sectionName)
+            && preg_match('/^' . preg_quote($keyName, '/') . '\s*=\s*([0-9]+)\s*$/i', $line, $matches)
+        ) {
+            $values[(int) $matches[1]] = true;
+        }
+    }
+    return count($values) === 1 ? (int) array_key_first($values) : null;
 }
 
 /**
@@ -1333,6 +1755,27 @@ function assertFilesExist($root, array $relativePaths, $message)
     }
     if ($missing !== []) {
         throw new DeploymentException($message . '：' . implode(', ', $missing));
+    }
+}
+
+/**
+ * 尝试打开浏览器；失败不改变已经成功的部署结果。
+ *
+ * @param string $url
+ */
+function openBrowserNonFatal($url)
+{
+    if (DIRECTORY_SEPARATOR !== '\\') {
+        say('当前系统不支持自动打开浏览器，请手动访问：' . $url);
+        return;
+    }
+    $result = runProcess(
+        ['cmd.exe', '/D', '/S', '/C', 'start', '', $url],
+        dirname(__DIR__),
+        true
+    );
+    if ($result['code'] !== 0) {
+        say('浏览器未能自动打开，请手动访问：' . $url);
     }
 }
 

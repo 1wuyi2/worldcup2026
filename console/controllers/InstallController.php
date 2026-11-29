@@ -18,6 +18,12 @@ use yii\rbac\DbManager;
 
 class InstallController extends Controller
 {
+    /** @var string|null */
+    public $username;
+
+    /** @var string|null */
+    public $email;
+
     const ROLE_ADMIN = 'admin';
 
     const REQUIRED_PERMISSIONS = [
@@ -25,6 +31,17 @@ class InstallController extends Controller
         'manageNews',
         'manageFootball',
     ];
+
+    /**
+     * 允许部署程序通过非敏感命令行选项提供账号资料。
+     *
+     * @param string $actionID
+     * @return array
+     */
+    public function options($actionID)
+    {
+        return array_merge(parent::options($actionID), ['username', 'email']);
+    }
 
     /**
      * 交互创建初始管理员，并在同一事务内分配 admin 角色。
@@ -58,32 +75,61 @@ class InstallController extends Controller
             }
         }
 
-        $username = trim($this->prompt('管理员用户名：', ['required' => true]));
-        $email = trim($this->prompt('管理员邮箱：', ['required' => true]));
-        $password = $this->readHiddenValue('管理员密码：');
-        $confirmation = $this->readHiddenValue('再次输入管理员密码：');
-
-        if ($password === null || $confirmation === null) {
-            $this->stderr('无法安全读取密码，管理员创建已取消。' . PHP_EOL);
-            return ExitCode::UNAVAILABLE;
-        }
-        if (!hash_equals($password, $confirmation)) {
-            $this->stderr('两次输入的密码不一致。' . PHP_EOL);
-            return ExitCode::DATAERR;
-        }
-
+        $username = $this->username !== null
+            ? trim($this->username)
+            : trim($this->prompt('管理员用户名：', ['required' => true]));
+        $email = $this->email !== null
+            ? trim($this->email)
+            : trim($this->prompt('管理员邮箱：', ['required' => true]));
         $form = new SignupForm();
         $form->username = $username;
         $form->email = $email;
-        $form->password = $password;
-
-        if (!$form->validate()) {
+        $form->password = 'temporary-password-for-account-validation';
+        if (!$form->validate(['username', 'email'])) {
             foreach ($form->getFirstErrors() as $attribute => $message) {
                 $this->stderr($form->getAttributeLabel($attribute) . '：' . $message . PHP_EOL);
+            }
+            return ExitCode::DATAERR;
+        }
+
+        $password = null;
+        $confirmation = null;
+        $passwordAccepted = false;
+        for ($attempt = 1; $attempt <= 3; $attempt++) {
+            $password = $this->readHiddenValue('管理员密码：');
+            $confirmation = $this->readHiddenValue('再次输入管理员密码：');
+            if ($password === null || $confirmation === null) {
+                $form->password = '';
+                $this->clearSecret($password);
+                $this->clearSecret($confirmation);
+                $this->stderr('无法安全读取密码，管理员创建已取消。' . PHP_EOL);
+                return ExitCode::UNAVAILABLE;
+            }
+            if (!hash_equals($password, $confirmation)) {
+                $this->stderr('两次输入的密码不一致，请重试（剩余 ' . (3 - $attempt) . ' 次）。' . PHP_EOL);
+                $this->clearSecret($password);
+                $this->clearSecret($confirmation);
+                continue;
+            }
+
+            $form->clearErrors('password');
+            $form->password = $password;
+            if ($form->validate(['password'])) {
+                $passwordAccepted = true;
+                break;
+            }
+            foreach ($form->getErrors('password') as $message) {
+                $this->stderr('密码：' . $message . PHP_EOL);
             }
             $form->password = '';
             $this->clearSecret($password);
             $this->clearSecret($confirmation);
+            if ($attempt < 3) {
+                $this->stderr('请重新设置管理员密码（剩余 ' . (3 - $attempt) . ' 次）。' . PHP_EOL);
+            }
+        }
+        if (!$passwordAccepted) {
+            $this->stderr('管理员密码重试次数已用尽，未创建账号。' . PHP_EOL);
             return ExitCode::DATAERR;
         }
 

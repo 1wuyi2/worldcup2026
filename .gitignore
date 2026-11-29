@@ -24,8 +24,9 @@ Desktop.ini
 # composer vendor dir
 /vendor
 
-# composer itself is not needed
+# Composer is ignored by default; only the verified bundled release is tracked.
 composer.phar
+!/tools/composer.phar
 
 # Mac DS_Store Files
 .DS_Store
