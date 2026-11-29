@@ -536,17 +536,13 @@ $activeCategory = $currentMemberId !== ''
             ): ?>
 
                 <?= Html::beginForm(
-                    [
-                        '/assignment/index',
-                        '#' => 'tp-archive-library',
-                    ],
-                    'get',
-                    [
-                        'id' => 'tp-archive-filter-form',
-                        'class' => 'tp-archive-filters',
-                    ]
-                ) ?>
-
+    ['/assignment/index'],
+    'get',
+    [
+        'id' => 'tp-archive-filter-form',
+        'class' => 'tp-archive-filters',
+    ]
+) ?>
                     <!-- 成员筛选始终针对个人作业 -->
 
                     <?= Html::hiddenInput(

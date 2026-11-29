@@ -348,16 +348,13 @@ $messageOffset = $pagination !== false
             <?php if ($currentIdentity !== 'team'): ?>
 
                 <?= Html::beginForm(
-                    [
-                        '/guestbook/index',
-                        '#' => 'tp-voices-archive',
-                    ],
-                    'get',
-                    [
-                        'id' => 'tp-voices-filter-form',
-                        'class' => 'tp-voices-filters',
-                    ]
-                ) ?>
+    ['/guestbook/index'],
+    'get',
+    [
+        'id' => 'tp-voices-filter-form',
+        'class' => 'tp-voices-filters',
+    ]
+) ?>
 
                     <?= Html::hiddenInput(
                         'identity',
