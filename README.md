@@ -73,7 +73,7 @@ WorldCup2026 是南开大学《互联网数据库开发》课程的三人团队�
 - 新闻草稿、发布及撤稿管理。
 - 新闻文章与标签的多对多关联。
 
-新闻模块的基础业务功能及前台展示结构已经实现，正式新闻数据正在整理，完整展示效果将在真实数据集成后进行验收。
+新闻模块的业务功能、前台展示及正式数据集成均已完成，最终数据已经纳入统一的 `data/install.sql`。
 
 ### 2.3 模块 C：足球数据
 
@@ -327,12 +327,68 @@ git clone https://github.com/1wuyi2/worldcup2026.git
 cd worldcup2026
 ```
 
-协作开发时，按实际开发任务切换至对应分支。
+协作开发时，按实际开发任务切换至对应分支。课程最终部署使用 `main`。
 
-### 8.2 安装 Composer 依赖
+### 8.2 Windows + XAMPP 一键部署
+
+项目提供 `deploy.bat`，用于在**全新克隆或全新解压目录**中完成生产依赖安装、Yii2 Production 初始化、本地配置生成、空数据库恢复及初始管理员创建。
+
+前置条件：
+
+- Windows。
+- 已安装 XAMPP，并已由用户启动 Apache 和 MariaDB。
+- 可用的 PHP 8.0.x、Composer 2 和 MariaDB/MySQL 客户端。
+- 数据库账号能够连接 MariaDB；目标数据库不存在时，该账号还需要创建数据库的权限。
+- 首次下载 Composer 依赖时需要网络，或者本机 Composer 缓存中已经存在锁定依赖。
+
+一键部署不会安装 Windows、XAMPP、Apache、MariaDB、PHP 或 Composer，也不会自动启动或修改这些软件。
+
+先执行非破坏性的环境检查：
 
 ```cmd
-composer install
+deploy.bat --check
+```
+
+确认无误后执行完整安装：
+
+```cmd
+deploy.bat
+```
+
+如果工具没有加入 PATH，可显式指定实际位置。路径包含空格时，应将整个参数放在双引号中：
+
+```cmd
+deploy.bat "--php=C:\xampp\php\php.exe" "--composer=C:\tools\composer\composer.phar" "--mysql=C:\xampp\mysql\bin\mysql.exe"
+```
+
+部署程序将交互询问：
+
+- 数据库主机、端口、数据库名和用户名。
+- 隐藏输入的数据库密码。
+- 项目 HTTP 路径和访问源。
+- 初始管理员用户名、邮箱和隐藏输入的密码。
+
+完整安装具有以下安全边界：
+
+- 检测到现有本地配置或应用入口时立即停止，不覆盖已经初始化的开发环境。
+- 只允许向不存在或没有任何表的空数据库导入 `data/install.sql`。
+- 不删除、不清空、不覆盖已有数据库。
+- 数据库密码通过临时客户端配置传递，不进入命令行参数；配置使用后立即删除。
+- 不重复执行全量 Migration，也不重新初始化 RBAC 定义。
+- 前后台使用独立的 Cookie 验证密钥、Session 名称、身份 Cookie 名称和 Cookie 路径。
+
+部署成功后，程序会输出根据实际项目目录生成的前后台访问地址。
+
+更多参数：
+
+```cmd
+deploy.bat --help
+```
+
+### 8.3 手动安装 Composer 依赖
+
+```cmd
+composer install --no-dev --prefer-dist --no-interaction
 ```
 
 如果 PHP 或 Composer 未配置到 PATH，可以通过本机实际安装路径执行。
@@ -343,27 +399,27 @@ composer install
 D:\xampp\php\php.exe D:\tools\composer\composer.phar install
 ```
 
-生产环境不需要测试及代码生成工具时，可执行：
+安装完成后检查生产依赖的平台要求：
 
 ```cmd
-composer install --no-dev
+composer check-platform-reqs --no-dev
 ```
 
-### 8.3 初始化 Yii 环境
+不得执行 `composer update`，也不得通过忽略平台要求强行安装。
+
+### 8.4 初始化 Yii 环境
 
 Windows 环境执行：
 
 ```cmd
-init.bat
+D:\xampp\php\php.exe init --env=Production --overwrite=n
 ```
 
-选择 Development 环境。
-
-初始化会根据 `environments/dev/` 中的配置模板生成本地配置文件，并生成应用所需的 cookieValidationKey。
+初始化会根据 `environments/prod/` 中的配置模板生成本地配置文件，并分别生成前后台应用所需的 `cookieValidationKey`。
 
 如果项目已经完成初始化，不应随意覆盖现有本地配置。
 
-### 8.4 配置数据库
+### 8.5 配置数据库
 
 启动 XAMPP 中的 Apache 和 MariaDB 服务。
 
@@ -389,7 +445,7 @@ common/config/main-local.php
 
 不要将真实数据库凭据提交到 Git 仓库。
 
-### 8.5 初始化数据库
+### 8.6 初始化数据库
 
 项目使用 Migration 记录数据库结构演进，最终交付统一使用 `data/install.sql` 初始化数据库。
 
@@ -417,15 +473,21 @@ D:\xampp\php\php.exe yii migrate
 
 [数据目录说明](data/README.md)
 
-### 8.6 初始化后台权限
+### 8.7 创建初始管理员
 
 后台管理功能依赖 RBAC 权限配置。
 
-完成数据库初始化后，需要按照项目控制台权限管理命令及相关文档，为管理账号配置对应业务权限。
+导入最终数据库后，交互创建初始管理员：
+
+```cmd
+D:\xampp\php\php.exe yii install/admin
+```
+
+该命令使用现有注册表单规则验证用户名、邮箱和密码，在同一数据库事务中创建激活账号、分配 `admin` 角色，并检查 `managePortal`、`manageNews`、`manageFootball` 三项实际权限。密码隐藏输入，不会显示或写入命令行参数。
 
 普通注册账号不会自动获得后台管理权限。
 
-### 8.7 访问网站
+### 8.8 访问网站
 
 使用 XAMPP 默认目录映射时，将项目放置于：
 
