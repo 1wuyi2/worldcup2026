@@ -1,6 +1,6 @@
 -- MariaDB dump 10.19  Distrib 10.4.32-MariaDB, for Win64 (AMD64)
 --
--- Host: 127.0.0.1    Database: worldcup2026_release
+-- Host: 127.0.0.1    Database: worldcup2026_release_final
 -- ------------------------------------------------------
 -- Server version	10.4.32-MariaDB
 
@@ -480,7 +480,7 @@ CREATE TABLE `wc_portal_assignment` (
   KEY `idx-wc_portal_assignment-status-category` (`status`,`category`),
   KEY `idx-wc_portal_assignment-member_id` (`member_id`),
   CONSTRAINT `fk-wc_portal_assignment-member_id` FOREIGN KEY (`member_id`) REFERENCES `wc_portal_member` (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=14 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=17 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -489,7 +489,7 @@ CREATE TABLE `wc_portal_assignment` (
 
 LOCK TABLES `wc_portal_assignment` WRITE;
 /*!40000 ALTER TABLE `wc_portal_assignment` DISABLE KEYS */;
-INSERT INTO `wc_portal_assignment` VALUES (2,'作业2(2412771_谭锦睿)','personal',1,'谭锦睿','data/personal/作业2(2412771_谭锦睿).zip','',1,1795711386,1795772402),(4,'作业3(2412771_谭锦睿)','personal',1,'谭锦睿','data/personal/作业3(2412771_谭锦睿).zip','',1,1795711429,1795772403),(5,'404队_设计文档(2411567_2413576_2412771)','team',NULL,'团队','data/team/404队_设计文档(2411567_2413576_2412771).pdf','',1,1795771334,1795975308),(6,'404队_需求文档(2411567_2413576_2412771)','team',NULL,'团队','data/team/404队_需求文档(2411567_2413576_2412771).pdf','',1,1795771387,1795975199),(7,'作业1(2411567_陈涵)','personal',3,'陈涵','data/personal/作业1(2411567_陈涵).zip','',1,1795970445,1795970445),(8,'作业2(2411567_陈涵)','personal',3,'陈涵','data/personal/作业2(2411567_陈涵).zip','',1,1795970496,1795970496),(9,'作业3(2411567_陈涵)','personal',3,'陈涵','data/personal/作业3(2411567_陈涵).zip','',1,1795970523,1795970523),(10,'作业1(2412771_谭锦睿)','personal',1,'谭锦睿','data/personal/作业1(2412771_谭锦睿).zip','',1,1795973130,1795973130),(11,'作业1(2413576_林泽森)','personal',2,'林泽森','data/personal/作业1(2413576_林泽森).zip','',1,1795980272,1795980272),(12,'作业2(2413576_林泽森)','personal',2,'林泽森','data/personal/作业2(2413576_林泽森).zip','',1,1795980293,1795980293),(13,'作业3(2413576_林泽森)','personal',2,'林泽森','data/personal/作业3(2413576_林泽森).zip','',1,1795980310,1795980310);
+INSERT INTO `wc_portal_assignment` VALUES (2,'作业2(2412771_谭锦睿)','personal',1,'谭锦睿','data/personal/作业2(2412771_谭锦睿).zip','',1,1795711386,1795772402),(4,'作业3(2412771_谭锦睿)','personal',1,'谭锦睿','data/personal/作业3(2412771_谭锦睿).zip','',1,1795711429,1795772403),(5,'404队_设计文档(2411567_2413576_2412771)','team',NULL,'团队','data/team/404队_设计文档(2411567_2413576_2412771).pdf','',1,1795771334,1795975308),(6,'404队_需求文档(2411567_2413576_2412771)','team',NULL,'团队','data/team/404队_需求文档(2411567_2413576_2412771).pdf','',1,1795771387,1795975199),(7,'作业1(2411567_陈涵)','personal',3,'陈涵','data/personal/作业1(2411567_陈涵).zip','',1,1795970445,1795970445),(8,'作业2(2411567_陈涵)','personal',3,'陈涵','data/personal/作业2(2411567_陈涵).zip','',1,1795970496,1795970496),(9,'作业3(2411567_陈涵)','personal',3,'陈涵','data/personal/作业3(2411567_陈涵).zip','',1,1795970523,1795970523),(10,'作业1(2412771_谭锦睿)','personal',1,'谭锦睿','data/personal/作业1(2412771_谭锦睿).zip','',1,1795973130,1795973130),(11,'作业1(2413576_林泽森)','personal',2,'林泽森','data/personal/作业1(2413576_林泽森).zip','',1,1795980272,1795980272),(12,'作业2(2413576_林泽森)','personal',2,'林泽森','data/personal/作业2(2413576_林泽森).zip','',1,1795980293,1795980293),(13,'作业3(2413576_林泽森)','personal',2,'林泽森','data/personal/作业3(2413576_林泽森).zip','',1,1795980310,1795980310),(14,'404队_实现文档(2411567_2413576_2412771)','team',NULL,'团队','data/team/404队_实现文档(2411567_2413576_2412771).pdf','',1,1795990243,1795990243),(15,'404队_部署文档(2411567_2413576_2412771)','team',NULL,'团队','data/team/404队_部署文档(2411567_2413576_2412771).pdf','',1,1795990273,1795990273),(16,'404队_用户手册(2411567_2413576_2412771)','team',NULL,'团队','data/team/404队_用户手册(2411567_2413576_2412771).pdf','',1,1795991448,1795991448);
 /*!40000 ALTER TABLE `wc_portal_assignment` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -625,4 +625,4 @@ UNLOCK TABLES;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-11-30  4:01:40
+-- Dump completed on 2026-11-30  6:35:31
