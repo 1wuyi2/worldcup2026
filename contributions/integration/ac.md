@@ -8,6 +8,8 @@
 - 仅额外修改 `frontend/views/layouts/main.php` 与 `backend/views/layouts/main.php`，增加 A/C 路由导航；原业务模型、控制器、Migration 不改写。
 - 此整合包仅用于 A+C 功能验收。模块 B、最终全站布局与正式 `data/install.sql` 后续由小组合并。
 
+> 最终交付更新：上述内容描述的是当时的 A+C 阶段性整合包。当前 main 已完成 A、B、C 集成，正式数据库安装入口为 `data/install.sql`，无需再导入各模块历史数据 SQL。
+
 ## 2. 运行前须知
 
 该 ZIP 是 **源码快照，不是开箱即用的 XAMPP 安装包**：Git 导出的源码不包含 `vendor/`、本地 `*-local.php`、运行时生成的 `frontend/web/index.php` 与 `backend/web/index.php`。必须按照项目现有 Yii2 Advanced 部署说明进行 Composer 安装、`init`、数据库与本地配置初始化。**不要解压覆盖现有正在运行的项目目录**。优先用新的项目副本和独立测试数据库检验，或在已有项目及数据库完成备份后按 Git 集成流程操作。
@@ -44,7 +46,7 @@ A、C 合计 10 张业务表；按设计文档最终加上 B 的 4 张，总计 
 
 ### 全新环境
 
-依据 `contributions/portal/deployment.md` 配置 Yii2 Advanced、数据库和 RBAC。对空库执行普通 Migration、官方 RBAC Migration，随后初始化模块权限。注意 `data/install.sql` 仍未生成；未来最终 SQL 和全套建表 Migration 属于二选一的恢复路径，不得盲目叠加执行。
+依据 `contributions/portal/deployment.md` 配置 Yii2 Advanced、数据库和 RBAC。当前最终交付应向新建空数据库导入 `data/install.sql`；该文件已包含 ABC 三个模块的结构、正式数据、Migration 历史和 RBAC 定义。不要再叠加执行全套建表 Migration 或历史模块数据 SQL。
 
 ## 4. RBAC 集成
 

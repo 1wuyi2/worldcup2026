@@ -23,4 +23,4 @@ php vendor/bin/codecept run -c common unit models/FootballMatchTest.php
 - 用共享集成分支验证所有业务迁移和 Yii2 官方 RBAC 迁移。官方 RBAC 迁移沿用模块 A 的命令及迁移历史，新环境执行一次即可。
 - 依次初始化各模块权限，验证同一个测试管理员进入每个后台模块，以及普通账号受限。
 - 提交模块路由给公共导航负责人。赛事公开入口为 `football/teams` 与 `match/index`，后台入口为 `football-team/index`。
-- 集成验收通过后，从干净的集成库统一生成 `data/install.sql`，并在另一套空库验证导入及角色配置。
+- 集成验收后已经统一生成最终 `data/install.sql`。该文件包含 ABC 三个模块的完整结构、正式数据、Migration 历史和 RBAC 定义，是新建空数据库的唯一正式安装入口；无需再导入模块 C 的历史数据脚本。
