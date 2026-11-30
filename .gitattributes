@@ -1,0 +1,3 @@
+# Preserve Windows batch scripts in GitHub ZIP archives
+*.bat -text
+*.cmd -text
