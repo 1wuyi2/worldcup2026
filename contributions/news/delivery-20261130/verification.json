@@ -1,0 +1,707 @@
+{
+    "reviewed_on": "2026-11-30",
+    "updated_articles": 18,
+    "article_ids": {
+        "news-01": "2",
+        "news-02": "3",
+        "news-03": "4",
+        "news-04": "5",
+        "news-05": "6",
+        "news-06": "7",
+        "news-07": "8",
+        "news-08": "9",
+        "news-09": "10",
+        "news-10": "11",
+        "news-11": "12",
+        "news-12": "13",
+        "news-13": "14",
+        "news-14": "15",
+        "news-15": "16",
+        "news-16": "17",
+        "news-17": "18",
+        "news-18": "19"
+    },
+    "changed_columns": [
+        "title",
+        "summary",
+        "body",
+        "updated_at"
+    ],
+    "preserved_columns": [
+        "id",
+        "category_id",
+        "source_name",
+        "source_url",
+        "published_at",
+        "status",
+        "created_at"
+    ],
+    "category_count": 3,
+    "tag_count": 16,
+    "tag_link_count": 76,
+    "all_body_lengths_under_800": true,
+    "source_pages_refetched": 18,
+    "source_content_and_captions_matched": true,
+    "source_refetch_records": [
+        {
+            "key": "news-01",
+            "source_url": "https:\/\/www.news.cn\/sports\/20260720\/3492d84f2eb247a1aa112406a4afd02f\/c.html",
+            "ok": true,
+            "characters": 1575,
+            "sha256": "7256fc08978342a386d01f5ba8728b7cbc05bd1500bc941c214b0b3face91e56",
+            "same_as_previous_original": true,
+            "error": null
+        },
+        {
+            "key": "news-02",
+            "source_url": "https:\/\/www.news.cn\/sports\/20260719\/96cb97bd32b84541a70d2a510a31a2dc\/c.html",
+            "ok": true,
+            "characters": 18876,
+            "sha256": "d2af8ea5fe38e05cf1674b2c79c41f9741b31acb8353d6cc6fe322ea55c1f621",
+            "same_as_previous_original": true,
+            "error": null
+        },
+        {
+            "key": "news-03",
+            "source_url": "https:\/\/www.news.cn\/sports\/20260720\/b68be55afbec439dacc21d54942244fa\/c.html",
+            "ok": true,
+            "characters": 5628,
+            "sha256": "34ac4a88f83ca8ed9d91d90dd0f03d46873a0bde5e9475b1541a08c56119ae89",
+            "same_as_previous_original": true,
+            "error": null
+        },
+        {
+            "key": "news-04",
+            "source_url": "https:\/\/www.news.cn\/sports\/20260720\/835c14c5c83e41009b951e6517c22056\/c.html",
+            "ok": true,
+            "characters": 20022,
+            "sha256": "84c8d1e16166ac317095ea103198d9f14a878b16226ce3792271cb7375b69272",
+            "same_as_previous_original": false,
+            "error": null
+        },
+        {
+            "key": "news-05",
+            "source_url": "https:\/\/www.news.cn\/sports\/20260728\/c619e34116a84da28ce384064fab866d\/c.html",
+            "ok": true,
+            "characters": 19855,
+            "sha256": "009d6af4a59da16a2dd9201445742cb17380c8a1c5b8bb731a6944061c967e80",
+            "same_as_previous_original": false,
+            "error": null
+        },
+        {
+            "key": "news-06",
+            "source_url": "https:\/\/www.news.cn\/sports\/20260723\/a5770adfd133454181df9ae8a265a243\/c.html",
+            "ok": true,
+            "characters": 19958,
+            "sha256": "da84fdb2684234eb4990ddcc8722f0fed704fdcef6f034e0719d1639c2b7842c",
+            "same_as_previous_original": false,
+            "error": null
+        },
+        {
+            "key": "news-07",
+            "source_url": "https:\/\/www.news.cn\/sports\/20260722\/6574005ff1e5441dbd9b5ed66118790c\/c.html",
+            "ok": true,
+            "characters": 19912,
+            "sha256": "6f16522ca595167bd781dceb909c4f960de79351f9f377f9f17af2748022b186",
+            "same_as_previous_original": false,
+            "error": null
+        },
+        {
+            "key": "news-08",
+            "source_url": "https:\/\/www.news.cn\/sports\/20260721\/da9db6df1dd04d7ebe039b2df446283a\/c.html",
+            "ok": true,
+            "characters": 3007,
+            "sha256": "4e889161dc194b9d10e9c5c4e70c02b83f1693e48b5f0e2352787bb463095e5b",
+            "same_as_previous_original": true,
+            "error": null
+        },
+        {
+            "key": "news-09",
+            "source_url": "https:\/\/www.news.cn\/sports\/20260716\/0d21815fcfb4402fa92a65fa87998920\/c.html",
+            "ok": true,
+            "characters": 39014,
+            "sha256": "e288f5a956316f0c4936f807acf7028de0bee7a212c527f58af55bea23d35627",
+            "same_as_previous_original": true,
+            "error": null
+        },
+        {
+            "key": "news-10",
+            "source_url": "https:\/\/www.news.cn\/sports\/20260715\/bf2048e955c44285ac0dafd8beefeba3\/c.html",
+            "ok": true,
+            "characters": 19578,
+            "sha256": "2ce0a9492fe9f69e9986b053889efaaa91084d65f381c9013f427177696d3c4a",
+            "same_as_previous_original": true,
+            "error": null
+        },
+        {
+            "key": "news-11",
+            "source_url": "https:\/\/www.news.cn\/sports\/20260721\/2c36b6215cbd49c49bce5fb0d37ac6f2\/c.html",
+            "ok": true,
+            "characters": 19651,
+            "sha256": "a5093f6e1632e5dbfb5be52eecd13812c91c8e42d018d8dfdb0572e2738e2224",
+            "same_as_previous_original": false,
+            "error": null
+        },
+        {
+            "key": "news-12",
+            "source_url": "https:\/\/www.news.cn\/sports\/20260720\/6ebc69266a9d41cda7f1fb05a05a5ebe\/c.html",
+            "ok": true,
+            "characters": 20323,
+            "sha256": "180c423f0e6d1788ee257520aff836c56cd614eb213304065eaca65336505224",
+            "same_as_previous_original": false,
+            "error": null
+        },
+        {
+            "key": "news-13",
+            "source_url": "https:\/\/www.news.cn\/sports\/20260720\/db46cfc78264496c864386bda303c6b6\/c.html",
+            "ok": true,
+            "characters": 20802,
+            "sha256": "c6e55bd232d3e26e1ec2e89daa9cf70a1100ad26e1c1b8743798844b86f371d0",
+            "same_as_previous_original": false,
+            "error": null
+        },
+        {
+            "key": "news-14",
+            "source_url": "https:\/\/www.news.cn\/sports\/20260720\/4a6069b438c240de8a6f1161b9af36e4\/c.html",
+            "ok": true,
+            "characters": 2007,
+            "sha256": "fa8a8295e9f805b9f2491ed97a51bfc433bae341e47d7aceb199232b10dc943e",
+            "same_as_previous_original": true,
+            "error": null
+        },
+        {
+            "key": "news-15",
+            "source_url": "https:\/\/www.news.cn\/sports\/20260719\/246f8fc88d604321ae17f2a1ee4a3425\/c.html",
+            "ok": true,
+            "characters": 2452,
+            "sha256": "b051f4da7df10d421a4bdb50f0a5aec179010725a27cb39adea0cf479f807555",
+            "same_as_previous_original": true,
+            "error": null
+        },
+        {
+            "key": "news-16",
+            "source_url": "https:\/\/www.news.cn\/sports\/20260719\/f2a38a86a59a4b2c8aabba98b1a81bb9\/c.html",
+            "ok": true,
+            "characters": 2542,
+            "sha256": "f9aaa45bb43fc45ae48fea2948aac4a1616dbb8f46606a2d913abf5afa534b58",
+            "same_as_previous_original": true,
+            "error": null
+        },
+        {
+            "key": "news-17",
+            "source_url": "https:\/\/www.news.cn\/sports\/20260719\/ff2490b4593049c2b37c1ce6b7de6044\/c.html",
+            "ok": true,
+            "characters": 21347,
+            "sha256": "7ba0a1cecf213fde6d1f2d5731705ac9e5a73935fa76a9b5d018eb8be6ccf88c",
+            "same_as_previous_original": false,
+            "error": null
+        },
+        {
+            "key": "news-18",
+            "source_url": "https:\/\/www.news.cn\/sports\/20260720\/707963ee357648e1ab2c82c757be6c10\/c.html",
+            "ok": true,
+            "characters": 21037,
+            "sha256": "0d6498d22e1e1bd5cc038b40c9968162f61bcaa04d32a565b818606c0721ee93",
+            "same_as_previous_original": false,
+            "error": null
+        }
+    ],
+    "source_review_records": [
+        {
+            "key": "news-01",
+            "reviewed_on": "2026-11-30",
+            "method": "2026-11-30重新在线读取18个具体来源，逐篇核对正文与图注，并与原保存副本比对。",
+            "sources": [
+                {
+                    "key": "news-01",
+                    "title": "世界杯 | 西班牙队二次捧杯 姆巴佩夺“金靴”-新华网",
+                    "url": "https:\/\/www.news.cn\/sports\/20260720\/3492d84f2eb247a1aa112406a4afd02f\/c.html",
+                    "published_date": "2026-07-20",
+                    "local_original_sha256": "7256fc08978342a386d01f5ba8728b7cbc05bd1500bc941c214b0b3face91e56",
+                    "local_clean_sha256": "6bdd62f938391680b2fcdd44ba404f6c791a4f51cc91998a04e4c38211d47823",
+                    "cached_on": "2026-11-30",
+                    "online_refetched_on": "2026-11-30",
+                    "online_refetch_sha256": "7256fc08978342a386d01f5ba8728b7cbc05bd1500bc941c214b0b3face91e56",
+                    "saved_source_prose_present_in_online_page": true
+                }
+            ],
+            "online_refetch_succeeded": true
+        },
+        {
+            "key": "news-02",
+            "reviewed_on": "2026-11-30",
+            "method": "2026-11-30重新在线读取18个具体来源，逐篇核对正文与图注，并与原保存副本比对。",
+            "sources": [
+                {
+                    "key": "news-02",
+                    "title": "世界杯 | 铜牌决赛：英格兰队胜法国队-新华网",
+                    "url": "https:\/\/www.news.cn\/sports\/20260719\/96cb97bd32b84541a70d2a510a31a2dc\/c.html",
+                    "published_date": "2026-07-19",
+                    "local_original_sha256": "d2af8ea5fe38e05cf1674b2c79c41f9741b31acb8353d6cc6fe322ea55c1f621",
+                    "local_clean_sha256": "9c53c968e1f53ea42e79175374fbfaae1b1a23cb74819ba6bed0ebd55b042fa3",
+                    "cached_on": "2026-11-30",
+                    "online_refetched_on": "2026-11-30",
+                    "online_refetch_sha256": "d2af8ea5fe38e05cf1674b2c79c41f9741b31acb8353d6cc6fe322ea55c1f621",
+                    "saved_source_prose_present_in_online_page": true
+                },
+                {
+                    "key": "news-14",
+                    "title": "世界杯｜萨卡：从替补到英雄-新华网",
+                    "url": "https:\/\/www.news.cn\/sports\/20260720\/4a6069b438c240de8a6f1161b9af36e4\/c.html",
+                    "published_date": "2026-07-20",
+                    "local_original_sha256": "fa8a8295e9f805b9f2491ed97a51bfc433bae341e47d7aceb199232b10dc943e",
+                    "local_clean_sha256": "8922dcb1e49de4d7fe275ceb7b87965033a854aee91c69f2c357a30bd79e9b58",
+                    "cached_on": "2026-11-30",
+                    "online_refetched_on": "2026-11-30",
+                    "online_refetch_sha256": "fa8a8295e9f805b9f2491ed97a51bfc433bae341e47d7aceb199232b10dc943e",
+                    "saved_source_prose_present_in_online_page": true
+                },
+                {
+                    "key": "news-03",
+                    "title": "追光丨美加墨世界杯书写了哪些新纪录？-新华网",
+                    "url": "https:\/\/www.news.cn\/sports\/20260720\/b68be55afbec439dacc21d54942244fa\/c.html",
+                    "published_date": "2026-07-20",
+                    "local_original_sha256": "34ac4a88f83ca8ed9d91d90dd0f03d46873a0bde5e9475b1541a08c56119ae89",
+                    "local_clean_sha256": "9345874eeafcdf64bc7a48bc2de7c8ffdd0deace9fe0b333c7503a251fcb49e2",
+                    "cached_on": "2026-11-30",
+                    "online_refetched_on": "2026-11-30",
+                    "online_refetch_sha256": "34ac4a88f83ca8ed9d91d90dd0f03d46873a0bde5e9475b1541a08c56119ae89",
+                    "saved_source_prose_present_in_online_page": true
+                }
+            ],
+            "online_refetch_succeeded": true
+        },
+        {
+            "key": "news-03",
+            "reviewed_on": "2026-11-30",
+            "method": "2026-11-30重新在线读取18个具体来源，逐篇核对正文与图注，并与原保存副本比对。",
+            "sources": [
+                {
+                    "key": "news-03",
+                    "title": "追光丨美加墨世界杯书写了哪些新纪录？-新华网",
+                    "url": "https:\/\/www.news.cn\/sports\/20260720\/b68be55afbec439dacc21d54942244fa\/c.html",
+                    "published_date": "2026-07-20",
+                    "local_original_sha256": "34ac4a88f83ca8ed9d91d90dd0f03d46873a0bde5e9475b1541a08c56119ae89",
+                    "local_clean_sha256": "9345874eeafcdf64bc7a48bc2de7c8ffdd0deace9fe0b333c7503a251fcb49e2",
+                    "cached_on": "2026-11-30",
+                    "online_refetched_on": "2026-11-30",
+                    "online_refetch_sha256": "34ac4a88f83ca8ed9d91d90dd0f03d46873a0bde5e9475b1541a08c56119ae89",
+                    "saved_source_prose_present_in_online_page": true
+                }
+            ],
+            "online_refetch_succeeded": true
+        },
+        {
+            "key": "news-04",
+            "reviewed_on": "2026-11-30",
+            "method": "2026-11-30重新在线读取18个具体来源，逐篇核对正文与图注，并与原保存副本比对。",
+            "sources": [
+                {
+                    "key": "news-04",
+                    "title": "美加墨世界杯各单项奖获奖名单-新华网",
+                    "url": "https:\/\/www.news.cn\/sports\/20260720\/835c14c5c83e41009b951e6517c22056\/c.html",
+                    "published_date": "2026-07-20",
+                    "local_original_sha256": "cd806598ee7681f243412258ad868a3f58c60a4c9a5148cd5333865f9c1feaad",
+                    "local_clean_sha256": "a650e8dddb72198cadc56ae3cb89e5e9a4c5ba8eb1c8e4c7097b5e2755efb893",
+                    "cached_on": "2026-11-30",
+                    "online_refetched_on": "2026-11-30",
+                    "online_refetch_sha256": "84c8d1e16166ac317095ea103198d9f14a878b16226ce3792271cb7375b69272",
+                    "saved_source_prose_present_in_online_page": true
+                }
+            ],
+            "online_refetch_succeeded": true
+        },
+        {
+            "key": "news-05",
+            "reviewed_on": "2026-11-30",
+            "method": "2026-11-30重新在线读取18个具体来源，逐篇核对正文与图注，并与原保存副本比对。",
+            "sources": [
+                {
+                    "key": "news-05",
+                    "title": "佛得角队卡布拉尔远射获评美加墨世界杯最佳进球-新华网",
+                    "url": "https:\/\/www.news.cn\/sports\/20260728\/c619e34116a84da28ce384064fab866d\/c.html",
+                    "published_date": "2026-07-28",
+                    "local_original_sha256": "4a52d72eb0b72612394f3d9c390bef0527bca2ac23b3237a7c510766c1219b1e",
+                    "local_clean_sha256": "0c9984c1c19a77c0092c256e001fd3a724b020da6e75ece94a35adb158f1e324",
+                    "cached_on": "2026-11-30",
+                    "online_refetched_on": "2026-11-30",
+                    "online_refetch_sha256": "009d6af4a59da16a2dd9201445742cb17380c8a1c5b8bb731a6944061c967e80",
+                    "saved_source_prose_present_in_online_page": true
+                }
+            ],
+            "online_refetch_succeeded": true
+        },
+        {
+            "key": "news-06",
+            "reviewed_on": "2026-11-30",
+            "method": "2026-11-30重新在线读取18个具体来源，逐篇核对正文与图注，并与原保存副本比对。",
+            "sources": [
+                {
+                    "key": "news-06",
+                    "title": "国际足联公布2026世界杯球迷票选最佳阵容-新华网",
+                    "url": "https:\/\/www.news.cn\/sports\/20260723\/a5770adfd133454181df9ae8a265a243\/c.html",
+                    "published_date": "2026-07-23",
+                    "local_original_sha256": "b0754f3fc216edfbdd28c015445f467feb43ec525130e09b8224675d596c62b8",
+                    "local_clean_sha256": "3d418877bb6b27ecce667b35ea1b861a69be6aba5227b74bc1f46551e9138696",
+                    "cached_on": "2026-11-30",
+                    "online_refetched_on": "2026-11-30",
+                    "online_refetch_sha256": "da84fdb2684234eb4990ddcc8722f0fed704fdcef6f034e0719d1639c2b7842c",
+                    "saved_source_prose_present_in_online_page": true
+                }
+            ],
+            "online_refetch_succeeded": true
+        },
+        {
+            "key": "news-07",
+            "reviewed_on": "2026-11-30",
+            "method": "2026-11-30重新在线读取18个具体来源，逐篇核对正文与图注，并与原保存副本比对。",
+            "sources": [
+                {
+                    "key": "news-07",
+                    "title": "西班牙男足重回世界排名第一 中国队居第91位-新华网",
+                    "url": "https:\/\/www.news.cn\/sports\/20260722\/6574005ff1e5441dbd9b5ed66118790c\/c.html",
+                    "published_date": "2026-07-22",
+                    "local_original_sha256": "46f89a137de7342bfd0018b609199dbda982b1f8df58ecb83139c70d880524bf",
+                    "local_clean_sha256": "010a158577feac91f8e25c86195433cf2772eed4627a707a4884739afbd960d8",
+                    "cached_on": "2026-11-30",
+                    "online_refetched_on": "2026-11-30",
+                    "online_refetch_sha256": "6f16522ca595167bd781dceb909c4f960de79351f9f377f9f17af2748022b186",
+                    "saved_source_prose_present_in_online_page": true
+                }
+            ],
+            "online_refetch_succeeded": true
+        },
+        {
+            "key": "news-08",
+            "reviewed_on": "2026-11-30",
+            "method": "2026-11-30重新在线读取18个具体来源，逐篇核对正文与图注，并与原保存副本比对。",
+            "sources": [
+                {
+                    "key": "news-08",
+                    "title": "美加墨世界杯：中国伙伴的“新呈现”-新华网",
+                    "url": "https:\/\/www.news.cn\/sports\/20260721\/da9db6df1dd04d7ebe039b2df446283a\/c.html",
+                    "published_date": "2026-07-21",
+                    "local_original_sha256": "4e889161dc194b9d10e9c5c4e70c02b83f1693e48b5f0e2352787bb463095e5b",
+                    "local_clean_sha256": "8ac7e05c096014d8132a316276a4ab1e2c60dba611dea7d5ac1402450c46feec",
+                    "cached_on": "2026-11-30",
+                    "online_refetched_on": "2026-11-30",
+                    "online_refetch_sha256": "4e889161dc194b9d10e9c5c4e70c02b83f1693e48b5f0e2352787bb463095e5b",
+                    "saved_source_prose_present_in_online_page": true
+                }
+            ],
+            "online_refetch_succeeded": true
+        },
+        {
+            "key": "news-09",
+            "reviewed_on": "2026-11-30",
+            "method": "2026-11-30重新在线读取18个具体来源，逐篇核对正文与图注，并与原保存副本比对。",
+            "sources": [
+                {
+                    "key": "news-09",
+                    "title": "世界杯丨淘汰赛：阿根廷队战胜英格兰队-新华网",
+                    "url": "https:\/\/www.news.cn\/sports\/20260716\/0d21815fcfb4402fa92a65fa87998920\/c.html",
+                    "published_date": "2026-07-16",
+                    "local_original_sha256": "e288f5a956316f0c4936f807acf7028de0bee7a212c527f58af55bea23d35627",
+                    "local_clean_sha256": "4329b818526e36b7c1450689d68af893baf43d59721873296f39acffd9e6484b",
+                    "cached_on": "2026-11-30",
+                    "online_refetched_on": "2026-11-30",
+                    "online_refetch_sha256": "e288f5a956316f0c4936f807acf7028de0bee7a212c527f58af55bea23d35627",
+                    "saved_source_prose_present_in_online_page": true
+                }
+            ],
+            "online_refetch_succeeded": true
+        },
+        {
+            "key": "news-10",
+            "reviewed_on": "2026-11-30",
+            "method": "2026-11-30重新在线读取18个具体来源，逐篇核对正文与图注，并与原保存副本比对。",
+            "sources": [
+                {
+                    "key": "news-10",
+                    "title": "世界杯丨淘汰赛：西班牙队战胜法国队-新华网",
+                    "url": "https:\/\/www.news.cn\/sports\/20260715\/bf2048e955c44285ac0dafd8beefeba3\/c.html",
+                    "published_date": "2026-07-15",
+                    "local_original_sha256": "2ce0a9492fe9f69e9986b053889efaaa91084d65f381c9013f427177696d3c4a",
+                    "local_clean_sha256": "c454791d7cb88fe3d4473ec96689e6d1c9880bd078e0381ae27942f8c5f54ce6",
+                    "cached_on": "2026-11-30",
+                    "online_refetched_on": "2026-11-30",
+                    "online_refetch_sha256": "2ce0a9492fe9f69e9986b053889efaaa91084d65f381c9013f427177696d3c4a",
+                    "saved_source_prose_present_in_online_page": true
+                },
+                {
+                    "key": "news-15",
+                    "title": "世界杯丨“00后”闪耀世界杯-新华网",
+                    "url": "https:\/\/www.news.cn\/sports\/20260719\/246f8fc88d604321ae17f2a1ee4a3425\/c.html",
+                    "published_date": "2026-07-19",
+                    "local_original_sha256": "b051f4da7df10d421a4bdb50f0a5aec179010725a27cb39adea0cf479f807555",
+                    "local_clean_sha256": "e0802f97bd5c30b006f017a5c5924c44acf9089a6513974faabce32615720c0f",
+                    "cached_on": "2026-11-30",
+                    "online_refetched_on": "2026-11-30",
+                    "online_refetch_sha256": "b051f4da7df10d421a4bdb50f0a5aec179010725a27cb39adea0cf479f807555",
+                    "saved_source_prose_present_in_online_page": true
+                }
+            ],
+            "online_refetch_succeeded": true
+        },
+        {
+            "key": "news-11",
+            "reviewed_on": "2026-11-30",
+            "method": "2026-11-30重新在线读取18个具体来源，逐篇核对正文与图注，并与原保存副本比对。",
+            "sources": [
+                {
+                    "key": "news-11",
+                    "title": "西班牙队凯旋 首相接见 全城狂欢-新华网",
+                    "url": "https:\/\/www.news.cn\/sports\/20260721\/2c36b6215cbd49c49bce5fb0d37ac6f2\/c.html",
+                    "published_date": "2026-07-21",
+                    "local_original_sha256": "654af6a56c4a6b8cddc5b1c4c1749468440f509b26c04ebbf4319446ac1a11c5",
+                    "local_clean_sha256": "bd5d05501860131f2ff90219af36fb09b3cc9fbfe3dd2243222a2b72ef67375f",
+                    "cached_on": "2026-11-30",
+                    "online_refetched_on": "2026-11-30",
+                    "online_refetch_sha256": "a5093f6e1632e5dbfb5be52eecd13812c91c8e42d018d8dfdb0572e2738e2224",
+                    "saved_source_prose_present_in_online_page": true
+                }
+            ],
+            "online_refetch_succeeded": true
+        },
+        {
+            "key": "news-12",
+            "reviewed_on": "2026-11-30",
+            "method": "2026-11-30重新在线读取18个具体来源，逐篇核对正文与图注，并与原保存副本比对。",
+            "sources": [
+                {
+                    "key": "news-12",
+                    "title": "世界杯 | 阿根廷主帅斯卡洛尼：西班牙队配得上胜利-新华网",
+                    "url": "https:\/\/www.news.cn\/sports\/20260720\/6ebc69266a9d41cda7f1fb05a05a5ebe\/c.html",
+                    "published_date": "2026-07-20",
+                    "local_original_sha256": "5daccf903b856c96c1875a612d8447a4e52c745323d387f3617511eaab910d09",
+                    "local_clean_sha256": "fbc7cfce631049cd4ecd40999ef80fd0454abdb2755c467d396db6ed2995c801",
+                    "cached_on": "2026-11-30",
+                    "online_refetched_on": "2026-11-30",
+                    "online_refetch_sha256": "180c423f0e6d1788ee257520aff836c56cd614eb213304065eaca65336505224",
+                    "saved_source_prose_present_in_online_page": true
+                }
+            ],
+            "online_refetch_succeeded": true
+        },
+        {
+            "key": "news-13",
+            "reviewed_on": "2026-11-30",
+            "method": "2026-11-30重新在线读取18个具体来源，逐篇核对正文与图注，并与原保存副本比对。",
+            "sources": [
+                {
+                    "key": "news-13",
+                    "title": "世界杯 | 西班牙门将：七场“零封” 功不在我-新华网",
+                    "url": "https:\/\/www.news.cn\/sports\/20260720\/db46cfc78264496c864386bda303c6b6\/c.html",
+                    "published_date": "2026-07-20",
+                    "local_original_sha256": "9f55454699215336817f4e61cd88edced59c6d6675226e5757eefad4ea80bbe0",
+                    "local_clean_sha256": "2acd3f2bdbce7f5eac2ec22321cff2ce73b7d7131a82d0d6c2e181ea7df893a9",
+                    "cached_on": "2026-11-30",
+                    "online_refetched_on": "2026-11-30",
+                    "online_refetch_sha256": "c6e55bd232d3e26e1ec2e89daa9cf70a1100ad26e1c1b8743798844b86f371d0",
+                    "saved_source_prose_present_in_online_page": true
+                }
+            ],
+            "online_refetch_succeeded": true
+        },
+        {
+            "key": "news-14",
+            "reviewed_on": "2026-11-30",
+            "method": "2026-11-30重新在线读取18个具体来源，逐篇核对正文与图注，并与原保存副本比对。",
+            "sources": [
+                {
+                    "key": "news-14",
+                    "title": "世界杯｜萨卡：从替补到英雄-新华网",
+                    "url": "https:\/\/www.news.cn\/sports\/20260720\/4a6069b438c240de8a6f1161b9af36e4\/c.html",
+                    "published_date": "2026-07-20",
+                    "local_original_sha256": "fa8a8295e9f805b9f2491ed97a51bfc433bae341e47d7aceb199232b10dc943e",
+                    "local_clean_sha256": "8922dcb1e49de4d7fe275ceb7b87965033a854aee91c69f2c357a30bd79e9b58",
+                    "cached_on": "2026-11-30",
+                    "online_refetched_on": "2026-11-30",
+                    "online_refetch_sha256": "fa8a8295e9f805b9f2491ed97a51bfc433bae341e47d7aceb199232b10dc943e",
+                    "saved_source_prose_present_in_online_page": true
+                }
+            ],
+            "online_refetch_succeeded": true
+        },
+        {
+            "key": "news-15",
+            "reviewed_on": "2026-11-30",
+            "method": "2026-11-30重新在线读取18个具体来源，逐篇核对正文与图注，并与原保存副本比对。",
+            "sources": [
+                {
+                    "key": "news-15",
+                    "title": "世界杯丨“00后”闪耀世界杯-新华网",
+                    "url": "https:\/\/www.news.cn\/sports\/20260719\/246f8fc88d604321ae17f2a1ee4a3425\/c.html",
+                    "published_date": "2026-07-19",
+                    "local_original_sha256": "b051f4da7df10d421a4bdb50f0a5aec179010725a27cb39adea0cf479f807555",
+                    "local_clean_sha256": "e0802f97bd5c30b006f017a5c5924c44acf9089a6513974faabce32615720c0f",
+                    "cached_on": "2026-11-30",
+                    "online_refetched_on": "2026-11-30",
+                    "online_refetch_sha256": "b051f4da7df10d421a4bdb50f0a5aec179010725a27cb39adea0cf479f807555",
+                    "saved_source_prose_present_in_online_page": true
+                }
+            ],
+            "online_refetch_succeeded": true
+        },
+        {
+            "key": "news-16",
+            "reviewed_on": "2026-11-30",
+            "method": "2026-11-30重新在线读取18个具体来源，逐篇核对正文与图注，并与原保存副本比对。",
+            "sources": [
+                {
+                    "key": "news-16",
+                    "title": "镜头之外：世界杯上的“通用语言”-新华网",
+                    "url": "https:\/\/www.news.cn\/sports\/20260719\/f2a38a86a59a4b2c8aabba98b1a81bb9\/c.html",
+                    "published_date": "2026-07-19",
+                    "local_original_sha256": "f9aaa45bb43fc45ae48fea2948aac4a1616dbb8f46606a2d913abf5afa534b58",
+                    "local_clean_sha256": "c5f848a45ed0cf0634b3cc6b822a4e2f467300126e828cf07bb51c19a5336656",
+                    "cached_on": "2026-11-30",
+                    "online_refetched_on": "2026-11-30",
+                    "online_refetch_sha256": "f9aaa45bb43fc45ae48fea2948aac4a1616dbb8f46606a2d913abf5afa534b58",
+                    "saved_source_prose_present_in_online_page": true
+                }
+            ],
+            "online_refetch_succeeded": true
+        },
+        {
+            "key": "news-17",
+            "reviewed_on": "2026-11-30",
+            "method": "2026-11-30重新在线读取18个具体来源，逐篇核对正文与图注，并与原保存副本比对。",
+            "sources": [
+                {
+                    "key": "news-17",
+                    "title": "世界杯 | 一位中国球迷的赴美世界杯账单 -新华网",
+                    "url": "https:\/\/www.news.cn\/sports\/20260719\/ff2490b4593049c2b37c1ce6b7de6044\/c.html",
+                    "published_date": "2026-07-19",
+                    "local_original_sha256": "5de383251dbb44963716b7c89484455519eecd4f0a7374998d30f5fa8dd45ae4",
+                    "local_clean_sha256": "d47284282e77b9a8882de0ddd664524e154caad5303fb50cf9817f2e9a7181f9",
+                    "cached_on": "2026-11-30",
+                    "online_refetched_on": "2026-11-30",
+                    "online_refetch_sha256": "7ba0a1cecf213fde6d1f2d5731705ac9e5a73935fa76a9b5d018eb8be6ccf88c",
+                    "saved_source_prose_present_in_online_page": true
+                }
+            ],
+            "online_refetch_succeeded": true
+        },
+        {
+            "key": "news-18",
+            "reviewed_on": "2026-11-30",
+            "method": "2026-11-30重新在线读取18个具体来源，逐篇核对正文与图注，并与原保存副本比对。",
+            "sources": [
+                {
+                    "key": "news-18",
+                    "title": "世界杯 | 盘点决赛与闭幕式的五大亮点-新华网",
+                    "url": "https:\/\/www.news.cn\/sports\/20260720\/707963ee357648e1ab2c82c757be6c10\/c.html",
+                    "published_date": "2026-07-20",
+                    "local_original_sha256": "e1e37647edb8c3b96823faf2ad03f5f3b2913f68cc53a99ad482f01fb8611d51",
+                    "local_clean_sha256": "8b517283f5047b9227da756dfa1170647c71221f4c5f8b11a1e4fcac6fc92bf2",
+                    "cached_on": "2026-11-30",
+                    "online_refetched_on": "2026-11-30",
+                    "online_refetch_sha256": "0d6498d22e1e1bd5cc038b40c9968162f61bcaa04d32a565b818606c0721ee93",
+                    "saved_source_prose_present_in_online_page": true
+                }
+            ],
+            "online_refetch_succeeded": true
+        }
+    ],
+    "model_validation_passed": 18,
+    "local_http_detail_pages_passed": 18,
+    "list_and_filters_http_200": true,
+    "install_article_insert_round_trip_matches_local_data": true,
+    "install_non_article_bytes_unchanged": true,
+    "other_local_business_tables_unchanged": true,
+    "install_sql_sha256": "56c25e1dc67eab2bb45ce81ebb15e45f05720fb83e5d9f47b5dc8bce1d165e26",
+    "records": [
+        {
+            "key": "news-01",
+            "id": "2",
+            "body_character_count": 643
+        },
+        {
+            "key": "news-02",
+            "id": "3",
+            "body_character_count": 751
+        },
+        {
+            "key": "news-03",
+            "id": "4",
+            "body_character_count": 679
+        },
+        {
+            "key": "news-04",
+            "id": "5",
+            "body_character_count": 229
+        },
+        {
+            "key": "news-05",
+            "id": "6",
+            "body_character_count": 380
+        },
+        {
+            "key": "news-06",
+            "id": "7",
+            "body_character_count": 576
+        },
+        {
+            "key": "news-07",
+            "id": "8",
+            "body_character_count": 406
+        },
+        {
+            "key": "news-08",
+            "id": "9",
+            "body_character_count": 636
+        },
+        {
+            "key": "news-09",
+            "id": "10",
+            "body_character_count": 305
+        },
+        {
+            "key": "news-10",
+            "id": "11",
+            "body_character_count": 460
+        },
+        {
+            "key": "news-11",
+            "id": "12",
+            "body_character_count": 258
+        },
+        {
+            "key": "news-12",
+            "id": "13",
+            "body_character_count": 594
+        },
+        {
+            "key": "news-13",
+            "id": "14",
+            "body_character_count": 584
+        },
+        {
+            "key": "news-14",
+            "id": "15",
+            "body_character_count": 652
+        },
+        {
+            "key": "news-15",
+            "id": "16",
+            "body_character_count": 622
+        },
+        {
+            "key": "news-16",
+            "id": "17",
+            "body_character_count": 608
+        },
+        {
+            "key": "news-17",
+            "id": "18",
+            "body_character_count": 633
+        },
+        {
+            "key": "news-18",
+            "id": "19",
+            "body_character_count": 602
+        }
+    ],
+    "validation_scope": "原文事实整理与来源入口核对；非媒体全文转载授权证明。临时表仅验证新闻INSERT语法与逐行还原，不代表重新安装全站。"
+}

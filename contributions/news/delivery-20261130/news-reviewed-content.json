@@ -1,0 +1,883 @@
+{
+    "name": "世界杯新闻纯文字精简稿",
+    "prepared_by": "陈涵（2411567）",
+    "collected_on": "2026-11-29",
+    "scope": "18篇纯文字新闻整理稿，正文229—751字符，保留3个分类、16个标签、76条关联；不附图片。",
+    "search_entry": "https:\/\/www.news.cn\/sports\/topic\/fifa2026\/index.htm",
+    "date_policy": "source_published_date为媒体日期；保留原本站published_at，更新正文不重新发布。",
+    "categories": [
+        {
+            "key": "match-reports",
+            "name": "赛事战报",
+            "sort_order": 10,
+            "status": 1
+        },
+        {
+            "key": "teams-players",
+            "name": "球队与人物",
+            "sort_order": 20,
+            "status": 1
+        },
+        {
+            "key": "tournament-insights",
+            "name": "赛事观察",
+            "sort_order": 30,
+            "status": 1
+        }
+    ],
+    "tags": [
+        {
+            "name": "2026世界杯",
+            "slug": "world-cup-2026"
+        },
+        {
+            "name": "淘汰赛",
+            "slug": "knockout-stage"
+        },
+        {
+            "name": "西班牙",
+            "slug": "spain"
+        },
+        {
+            "name": "阿根廷",
+            "slug": "argentina"
+        },
+        {
+            "name": "英格兰",
+            "slug": "england"
+        },
+        {
+            "name": "法国",
+            "slug": "france"
+        },
+        {
+            "name": "佛得角",
+            "slug": "cape-verde"
+        },
+        {
+            "name": "个人荣誉",
+            "slug": "individual-awards"
+        },
+        {
+            "name": "纪录盘点",
+            "slug": "tournament-records"
+        },
+        {
+            "name": "世界排名",
+            "slug": "fifa-ranking"
+        },
+        {
+            "name": "体育科技",
+            "slug": "sports-technology"
+        },
+        {
+            "name": "中国品牌",
+            "slug": "chinese-brands"
+        },
+        {
+            "name": "赛后动态",
+            "slug": "post-match"
+        },
+        {
+            "name": "青年球员",
+            "slug": "young-players"
+        },
+        {
+            "name": "足球文化",
+            "slug": "football-culture"
+        },
+        {
+            "name": "球迷体验",
+            "slug": "fan-experience"
+        }
+    ],
+    "articles": [
+        {
+            "key": "news-01",
+            "category_key": "match-reports",
+            "title": "西班牙加时击败阿根廷，第二次夺得世界杯冠军",
+            "summary": "西班牙在世界杯决赛中加时1比0击败阿根廷，第二次捧杯。费兰·托雷斯第106分钟破门，姆巴佩以10球获得金靴奖。",
+            "source_url": "https:\/\/www.news.cn\/sports\/20260720\/3492d84f2eb247a1aa112406a4afd02f\/c.html",
+            "tag_slugs": [
+                "world-cup-2026",
+                "knockout-stage",
+                "spain",
+                "argentina"
+            ],
+            "source_published_date": "2026-07-20",
+            "source_published_time_as_displayed": "07:42:41",
+            "original_title": "世界杯 | 西班牙队二次捧杯 姆巴佩夺“金靴”-新华网",
+            "source_name": "新华社（新华网）",
+            "status": 1,
+            "body": "据新华社报道，当地时间7月19日，2026美加墨世界杯决赛在美国新泽西进行。西班牙与阿根廷在90分钟内战成0比0，费兰·托雷斯在加时赛攻入制胜球，帮助西班牙以1比0获胜。这是球队继2010年后第二次获得世界杯冠军，也是继2024年欧锦赛夺冠后再次赢得大赛冠军。\n\n西班牙依靠反抢与控球持续组织进攻，阿根廷在上半场难以进入对方禁区。第43分钟，库库雷利亚远射稍稍偏出；随后，阿根廷后卫利桑德罗·马丁内斯受伤，被奥塔门迪换下。下半场阿根廷连续调整人员，仍未改变被动局面，门将埃米利亚诺·马丁内斯多次扑救，维持了平局。\n\n常规时间伤停补时阶段，恩佐·费尔南德斯累计两张黄牌被罚下，阿根廷只能以10人进入加时赛。按报道统计，西班牙在常规时间完成15次射门，其中10次射正，阿根廷没有射门。人数劣势进一步增加了阿根廷的防守压力。\n\n加时赛中，尼科·威廉姆斯一度破门，但因队友此前犯规被判无效。第102分钟，阿根廷用后卫塞内西换下前锋阿尔瓦雷斯，继续加强防守。第106分钟，波罗从右路传中，尼科头球回做，替补登场的托雷斯中路抢点得分，打破僵局。\n\n落后的阿根廷随后创造了几次机会，但西蒙尼在禁区内的射门高出横梁，未能扳平比分。全场比赛，西班牙射门20次，阿根廷为2次，冠军最终由西班牙获得。\n\n据报道，西班牙本届赛事仅失一球，常规时间连续不败场次增至38场。个人奖项方面，罗德里获得金球奖；法国前锋姆巴佩以10球赢得金靴奖，决赛未进球的梅西则以8球结束本届赛事。\n\n本文根据新华社、新华网报道整理。",
+            "body_character_count": 643,
+            "summary_character_count": 55,
+            "content_type": "independently_worded_news_digest",
+            "content_format": "plain_text",
+            "additional_source_urls": [],
+            "source_references": [
+                {
+                    "key": "news-01",
+                    "title": "世界杯 | 西班牙队二次捧杯 姆巴佩夺“金靴”-新华网",
+                    "url": "https:\/\/www.news.cn\/sports\/20260720\/3492d84f2eb247a1aa112406a4afd02f\/c.html",
+                    "published_date": "2026-07-20",
+                    "local_original_sha256": "7256fc08978342a386d01f5ba8728b7cbc05bd1500bc941c214b0b3face91e56",
+                    "local_clean_sha256": "6bdd62f938391680b2fcdd44ba404f6c791a4f51cc91998a04e4c38211d47823",
+                    "cached_on": "2026-11-30",
+                    "online_refetched_on": "2026-11-30",
+                    "online_refetch_sha256": "7256fc08978342a386d01f5ba8728b7cbc05bd1500bc941c214b0b3face91e56",
+                    "saved_source_prose_present_in_online_page": true
+                }
+            ],
+            "text_rights_note": "依据来源事实独立精简整理，非获授权全文转载；保留原文链接。不附媒体图片。",
+            "source_review_method": "2026-11-30重新在线读取18个具体来源，逐篇核对正文与图注，并与原保存副本比对。",
+            "length_note": "提炼关键事实，正文含整理署名共800字符以内。"
+        },
+        {
+            "key": "news-02",
+            "category_key": "match-reports",
+            "title": "英格兰6比4战胜法国，获得美加墨世界杯铜牌",
+            "summary": "英格兰在迈阿密举行的世界杯铜牌战中6比4战胜法国。萨卡上演帽子戏法，帮助球队获得季军。",
+            "source_url": "https:\/\/www.news.cn\/sports\/20260719\/96cb97bd32b84541a70d2a510a31a2dc\/c.html",
+            "tag_slugs": [
+                "world-cup-2026",
+                "knockout-stage",
+                "england",
+                "france"
+            ],
+            "source_published_date": "2026-07-19",
+            "source_published_time_as_displayed": "07:26:58",
+            "original_title": "世界杯 | 铜牌决赛：英格兰队胜法国队-新华网",
+            "source_name": "新华社（新华网）",
+            "status": 1,
+            "body": "据新华网现场报道，当地时间7月18日，2026美加墨世界杯铜牌决赛在美国迈阿密举行。英格兰以6比4击败法国，获得季军。双方一共攻入10球，使这场争夺第三名的比赛成为本届赛事进球集中的一战。新华社赛后纪录盘点指出，这一总进球数刷新了世界杯铜牌赛纪录。\n\n萨卡是英格兰获胜的关键球员。根据新华社随后刊发的人物报道，第12分钟，他曾内切射门得分，但因越位在先进球无效。第37分钟，他接拉什福德助攻完成破门；上半场补时阶段，又利用埃泽的直塞再入一球。英格兰带着4比0的优势结束上半场。\n\n法国在下半场展开追赶。姆巴佩打入两球，并助攻巴尔科拉得分，帮助球队一度将比分追至3比4。领先优势缩小后，英格兰需要重新稳定局面。第87分钟，斯彭斯突入禁区制造点球，萨卡主罚命中，完成个人本场第三个进球。最终，英格兰以6比4保住胜利。\n\n萨卡全场完成5次射门，其中4次射正，并送出3次关键传球。他本届世界杯总共只首发三场，却贡献3球、3次助攻。此前七场比赛中，他仅两次首发，半决赛也没有获得出场机会，铜牌战因此成为他展示状态的重要比赛。\n\n新华网图集还记录了贝林厄姆破门、双方门将扑救、球员赛后相互致意，以及英格兰参加颁奖仪式的场景。对两支在半决赛失利的球队而言，铜牌战既决定最终名次，也为各自的世界杯征程收尾。英格兰凭借这场胜利登上领奖台，法国则以第四名结束本届赛事。\n\n本文根据新华社、新华网报道整理。\n\n补充来源：\nhttps:\/\/www.news.cn\/sports\/20260720\/4a6069b438c240de8a6f1161b9af36e4\/c.html\nhttps:\/\/www.news.cn\/sports\/20260720\/b68be55afbec439dacc21d54942244fa\/c.html",
+            "body_character_count": 751,
+            "summary_character_count": 43,
+            "content_type": "independently_worded_news_digest",
+            "content_format": "plain_text",
+            "additional_source_urls": [
+                "https:\/\/www.news.cn\/sports\/20260720\/4a6069b438c240de8a6f1161b9af36e4\/c.html",
+                "https:\/\/www.news.cn\/sports\/20260720\/b68be55afbec439dacc21d54942244fa\/c.html"
+            ],
+            "source_references": [
+                {
+                    "key": "news-02",
+                    "title": "世界杯 | 铜牌决赛：英格兰队胜法国队-新华网",
+                    "url": "https:\/\/www.news.cn\/sports\/20260719\/96cb97bd32b84541a70d2a510a31a2dc\/c.html",
+                    "published_date": "2026-07-19",
+                    "local_original_sha256": "d2af8ea5fe38e05cf1674b2c79c41f9741b31acb8353d6cc6fe322ea55c1f621",
+                    "local_clean_sha256": "9c53c968e1f53ea42e79175374fbfaae1b1a23cb74819ba6bed0ebd55b042fa3",
+                    "cached_on": "2026-11-30",
+                    "online_refetched_on": "2026-11-30",
+                    "online_refetch_sha256": "d2af8ea5fe38e05cf1674b2c79c41f9741b31acb8353d6cc6fe322ea55c1f621",
+                    "saved_source_prose_present_in_online_page": true
+                },
+                {
+                    "key": "news-14",
+                    "title": "世界杯｜萨卡：从替补到英雄-新华网",
+                    "url": "https:\/\/www.news.cn\/sports\/20260720\/4a6069b438c240de8a6f1161b9af36e4\/c.html",
+                    "published_date": "2026-07-20",
+                    "local_original_sha256": "fa8a8295e9f805b9f2491ed97a51bfc433bae341e47d7aceb199232b10dc943e",
+                    "local_clean_sha256": "8922dcb1e49de4d7fe275ceb7b87965033a854aee91c69f2c357a30bd79e9b58",
+                    "cached_on": "2026-11-30",
+                    "online_refetched_on": "2026-11-30",
+                    "online_refetch_sha256": "fa8a8295e9f805b9f2491ed97a51bfc433bae341e47d7aceb199232b10dc943e",
+                    "saved_source_prose_present_in_online_page": true
+                },
+                {
+                    "key": "news-03",
+                    "title": "追光丨美加墨世界杯书写了哪些新纪录？-新华网",
+                    "url": "https:\/\/www.news.cn\/sports\/20260720\/b68be55afbec439dacc21d54942244fa\/c.html",
+                    "published_date": "2026-07-20",
+                    "local_original_sha256": "34ac4a88f83ca8ed9d91d90dd0f03d46873a0bde5e9475b1541a08c56119ae89",
+                    "local_clean_sha256": "9345874eeafcdf64bc7a48bc2de7c8ffdd0deace9fe0b333c7503a251fcb49e2",
+                    "cached_on": "2026-11-30",
+                    "online_refetched_on": "2026-11-30",
+                    "online_refetch_sha256": "34ac4a88f83ca8ed9d91d90dd0f03d46873a0bde5e9475b1541a08c56119ae89",
+                    "saved_source_prose_present_in_online_page": true
+                }
+            ],
+            "text_rights_note": "依据来源事实独立精简整理，非获授权全文转载；保留原文链接。不附媒体图片。",
+            "source_review_method": "2026-11-30重新在线读取18个具体来源，逐篇核对正文与图注，并与原保存副本比对。",
+            "length_note": "提炼关键事实，正文含整理署名共800字符以内。"
+        },
+        {
+            "key": "news-03",
+            "category_key": "tournament-insights",
+            "title": "104场比赛308粒进球，美加墨世界杯刷新多项纪录",
+            "summary": "首届48队世界杯历时39天，共进行104场比赛、产生308粒进球。射手、门将与多支首次晋级球队留下新的纪录。",
+            "source_url": "https:\/\/www.news.cn\/sports\/20260720\/b68be55afbec439dacc21d54942244fa\/c.html",
+            "tag_slugs": [
+                "world-cup-2026",
+                "tournament-records",
+                "spain",
+                "france",
+                "cape-verde"
+            ],
+            "source_published_date": "2026-07-20",
+            "source_published_time_as_displayed": "15:09:44",
+            "original_title": "追光丨美加墨世界杯书写了哪些新纪录？-新华网",
+            "source_name": "新华社（新华网）",
+            "status": 1,
+            "body": "新华社赛后盘点显示，2026美加墨世界杯历时39天，48支球队参加104场比赛，共打入308球。这是世界杯首次扩军至48队。与2022年的64场、172球相比，比赛场次和进球总量均明显增加，本届场均进球约2.96个。\n\n法国前锋姆巴佩本届攻入10球并获得金靴奖，个人世界杯累计进球达到22个。报道指出，他成为1970年盖德·穆勒之后，首位单届进球达到两位数的球员。队友奥利塞以7次助攻刷新有统计以来的单届助攻纪录。英格兰6比4击败法国的铜牌战，则以单场10球改写这一阶段比赛的进球纪录。\n\n门将同样成为纪录主角。西班牙的乌奈·西蒙将世界杯连续不失球时间延长至650分钟，并在决赛再次零封对手，帮助球队以整届仅失一球的成绩夺冠。库拉索门将鲁姆在对厄瓜多尔一役完成15次扑救，创下报道所列的常规时间单场扑救纪录。\n\n更多球队在扩军后的赛事中取得突破。首次参赛的佛得角成功小组出线，并在对阵本届冠军西班牙、亚军阿根廷时，均在常规时间保持不败。埃及迎来世界杯首胜，并与南非、加拿大、波黑、科特迪瓦和刚果（金）等队首次晋级淘汰赛。\n\n个人参赛跨度也受到关注。C罗、梅西和奥乔亚均参加第六届世界杯，分别在进球、出场与助攻、门将参赛届数等方面留下纪录。本届还出现14粒乌龙球，超过2018年的12粒。\n\n观众数据体现了赛事规模。按报道引用的国际足联7月18日统计，现场观赛累计达到666万余人次；这一数字对应公布时点。中国裁判马宁、周飞和傅明也在同一场比赛中分别担任主裁判、助理裁判和视频助理裁判，为本届赛事留下中国裁判共同执法的记录。\n\n本文根据新华社、新华网报道整理。",
+            "body_character_count": 679,
+            "summary_character_count": 54,
+            "content_type": "independently_worded_news_digest",
+            "content_format": "plain_text",
+            "additional_source_urls": [],
+            "source_references": [
+                {
+                    "key": "news-03",
+                    "title": "追光丨美加墨世界杯书写了哪些新纪录？-新华网",
+                    "url": "https:\/\/www.news.cn\/sports\/20260720\/b68be55afbec439dacc21d54942244fa\/c.html",
+                    "published_date": "2026-07-20",
+                    "local_original_sha256": "34ac4a88f83ca8ed9d91d90dd0f03d46873a0bde5e9475b1541a08c56119ae89",
+                    "local_clean_sha256": "9345874eeafcdf64bc7a48bc2de7c8ffdd0deace9fe0b333c7503a251fcb49e2",
+                    "cached_on": "2026-11-30",
+                    "online_refetched_on": "2026-11-30",
+                    "online_refetch_sha256": "34ac4a88f83ca8ed9d91d90dd0f03d46873a0bde5e9475b1541a08c56119ae89",
+                    "saved_source_prose_present_in_online_page": true
+                }
+            ],
+            "text_rights_note": "依据来源事实独立精简整理，非获授权全文转载；保留原文链接。不附媒体图片。",
+            "source_review_method": "2026-11-30重新在线读取18个具体来源，逐篇核对正文与图注，并与原保存副本比对。",
+            "length_note": "提炼关键事实，正文含整理署名共800字符以内。"
+        },
+        {
+            "key": "news-04",
+            "category_key": "teams-players",
+            "title": "世界杯单项奖揭晓：罗德里获金球，姆巴佩获金靴",
+            "summary": "世界杯主要个人奖项揭晓：罗德里获金球奖，姆巴佩以10球获金靴奖，乌奈·西蒙获金手套奖，库巴西获最佳年轻球员奖。",
+            "source_url": "https:\/\/www.news.cn\/sports\/20260720\/835c14c5c83e41009b951e6517c22056\/c.html",
+            "tag_slugs": [
+                "world-cup-2026",
+                "individual-awards",
+                "spain",
+                "france"
+            ],
+            "source_published_date": "2026-07-20",
+            "source_published_time_as_displayed": "08:23:38",
+            "original_title": "美加墨世界杯各单项奖获奖名单-新华网",
+            "source_name": "新华社（新华网）",
+            "status": 1,
+            "body": "据新华社公布的名单，当地时间7月19日，2026美加墨世界杯在美国新泽西落幕。西班牙在决赛中1比0战胜阿根廷，第二次夺得冠军，赛事主要个人奖项也随之揭晓。\n\n西班牙中场罗德里获得金球奖。法国前锋姆巴佩凭借本届10粒进球获得金靴奖。西班牙门将乌奈·西蒙获得金手套奖，西班牙后卫库巴西获得最佳年轻球员奖。\n\n四项主要个人荣誉中，西班牙球员获得三项，法国球员获得一项。球队夺冠与多名球员获奖，共同构成西班牙本届世界杯的收官成绩。\n\n本文根据新华社、新华网报道整理。",
+            "body_character_count": 229,
+            "summary_character_count": 55,
+            "content_type": "independently_worded_news_digest",
+            "content_format": "plain_text",
+            "additional_source_urls": [],
+            "source_references": [
+                {
+                    "key": "news-04",
+                    "title": "美加墨世界杯各单项奖获奖名单-新华网",
+                    "url": "https:\/\/www.news.cn\/sports\/20260720\/835c14c5c83e41009b951e6517c22056\/c.html",
+                    "published_date": "2026-07-20",
+                    "local_original_sha256": "cd806598ee7681f243412258ad868a3f58c60a4c9a5148cd5333865f9c1feaad",
+                    "local_clean_sha256": "a650e8dddb72198cadc56ae3cb89e5e9a4c5ba8eb1c8e4c7097b5e2755efb893",
+                    "cached_on": "2026-11-30",
+                    "online_refetched_on": "2026-11-30",
+                    "online_refetch_sha256": "84c8d1e16166ac317095ea103198d9f14a878b16226ce3792271cb7375b69272",
+                    "saved_source_prose_present_in_online_page": true
+                }
+            ],
+            "text_rights_note": "依据来源事实独立精简整理，非获授权全文转载；保留原文链接。不附媒体图片。",
+            "source_review_method": "2026-11-30重新在线读取18个具体来源，逐篇核对正文与图注，并与原保存副本比对。",
+            "length_note": "依据来源实际信息量保留短篇，不补写未经来源支持的细节。"
+        },
+        {
+            "key": "news-05",
+            "category_key": "teams-players",
+            "title": "卡布拉尔对阿根廷的远射获评世界杯最佳进球",
+            "summary": "卡布拉尔在对阿根廷的32强赛中打入的远射，获评本届世界杯最佳进球。这粒加时赛进球曾帮助佛得角扳平比分。",
+            "source_url": "https:\/\/www.news.cn\/sports\/20260728\/c619e34116a84da28ce384064fab866d\/c.html",
+            "tag_slugs": [
+                "world-cup-2026",
+                "individual-awards",
+                "cape-verde",
+                "argentina",
+                "knockout-stage"
+            ],
+            "source_published_date": "2026-07-28",
+            "source_published_time_as_displayed": "11:39:47",
+            "original_title": "佛得角队卡布拉尔远射获评美加墨世界杯最佳进球-新华网",
+            "source_name": "新华社（新华网）",
+            "status": 1,
+            "body": "据新华社7月28日报道，国际足联于27日宣布，佛得角边后卫西德尼·洛佩斯·卡布拉尔在2026美加墨世界杯32强赛中，对阿根廷打入的一记远射，获评本届世界杯最佳进球。\n\n这粒进球发生在当地时间7月3日。比赛进入加时赛后，佛得角以1比2落后。第103分钟，卡布拉尔在禁区边缘摆脱麦卡利斯特的防守，随后用右脚射出弧线球，将比分追为2比2。来自后卫的一次前插与射门，使比赛重新回到同一起点。\n\n卡布拉尔回忆，当时摆脱防守后看到了射门空间，因此决定尝试远角。皮球飞向目标位置时，他与队友都十分兴奋。报道通过这一回忆，呈现了球员在关键时刻作出进攻选择的过程。\n\n佛得角最终以2比3告负，没有晋级下一轮，但这次射门为球队留下了一项个人荣誉。报道还将其与2018年的帕瓦尔联系起来：卡布拉尔成为又一位以边后卫身份获得世界杯最佳进球奖的球员。\n\n本文根据新华社、新华网报道整理。",
+            "body_character_count": 380,
+            "summary_character_count": 51,
+            "content_type": "independently_worded_news_digest",
+            "content_format": "plain_text",
+            "additional_source_urls": [],
+            "source_references": [
+                {
+                    "key": "news-05",
+                    "title": "佛得角队卡布拉尔远射获评美加墨世界杯最佳进球-新华网",
+                    "url": "https:\/\/www.news.cn\/sports\/20260728\/c619e34116a84da28ce384064fab866d\/c.html",
+                    "published_date": "2026-07-28",
+                    "local_original_sha256": "4a52d72eb0b72612394f3d9c390bef0527bca2ac23b3237a7c510766c1219b1e",
+                    "local_clean_sha256": "0c9984c1c19a77c0092c256e001fd3a724b020da6e75ece94a35adb158f1e324",
+                    "cached_on": "2026-11-30",
+                    "online_refetched_on": "2026-11-30",
+                    "online_refetch_sha256": "009d6af4a59da16a2dd9201445742cb17380c8a1c5b8bb731a6944061c967e80",
+                    "saved_source_prose_present_in_online_page": true
+                }
+            ],
+            "text_rights_note": "依据来源事实独立精简整理，非获授权全文转载；保留原文链接。不附媒体图片。",
+            "source_review_method": "2026-11-30重新在线读取18个具体来源，逐篇核对正文与图注，并与原保存副本比对。",
+            "length_note": "依据来源实际信息量保留短篇，不补写未经来源支持的细节。"
+        },
+        {
+            "key": "news-06",
+            "category_key": "teams-players",
+            "title": "世界杯球迷票选最佳阵容公布，沃津尼亚入选门将位置",
+            "summary": "国际足联公布世界杯球迷票选“梦幻十一人”。沃津尼亚担任门将，罗德里、贝林厄姆、梅西、哈兰德和姆巴佩等入选。",
+            "source_url": "https:\/\/www.news.cn\/sports\/20260723\/a5770adfd133454181df9ae8a265a243\/c.html",
+            "tag_slugs": [
+                "world-cup-2026",
+                "individual-awards",
+                "cape-verde",
+                "spain",
+                "france",
+                "argentina",
+                "england"
+            ],
+            "source_published_date": "2026-07-23",
+            "source_published_time_as_displayed": "10:27:52",
+            "original_title": "国际足联公布2026世界杯球迷票选最佳阵容-新华网",
+            "source_name": "新华社（新华网）",
+            "status": 1,
+            "body": "据新华社报道，北京时间7月22日，国际足联公布2026美加墨世界杯“梦幻十一人”球迷票选最佳阵容。名单由全球球迷通过FIFA官网投票产生，涵盖门将、后卫、中场和前锋四个位置。\n\n门将位置由佛得角的沃津尼亚获得，其得票率为39.6%。四名后卫分别是西班牙的波罗和库库雷利亚、法国的于帕梅卡诺，以及阿根廷的利桑德罗·马丁内斯。中场三人为西班牙的罗德里、法国的奥利塞和英格兰的贝林厄姆。前锋则由阿根廷的梅西、挪威的哈兰德和法国的姆巴佩组成。\n\n报道列出的得票率显示，贝林厄姆在中场位置获得29.02%的支持；前锋位置中，姆巴佩为29.8%，哈兰德为27.46%，梅西为22.17%。不同位置分别组织选择，这些比例对应各自的票选范围。\n\n本次票选分轮次开展。每轮小组赛及淘汰赛最后一场比赛结束后，投票窗口开放48小时；最终阵容的投票也在决赛结束后持续48小时。候选球员包括此前各轮票选获胜者，以及FIFA额外提名的球员，球迷从中选择自己的十一人阵容。投票无需注册，追踪个人投票记录则需登录账户。\n\n球迷票选与赛事个人奖项的结果并不相同。原报道提到，金手套奖获得者乌奈·西蒙未进入这份最佳阵容，最佳年轻球员库巴西也未进入候选名单。因此，这份名单应以“球迷票选最佳阵容”的完整名称理解，不能与金球奖、金手套奖等单项荣誉混为一谈。\n\n本文根据新华社、新华网报道整理。",
+            "body_character_count": 576,
+            "summary_character_count": 53,
+            "content_type": "independently_worded_news_digest",
+            "content_format": "plain_text",
+            "additional_source_urls": [],
+            "source_references": [
+                {
+                    "key": "news-06",
+                    "title": "国际足联公布2026世界杯球迷票选最佳阵容-新华网",
+                    "url": "https:\/\/www.news.cn\/sports\/20260723\/a5770adfd133454181df9ae8a265a243\/c.html",
+                    "published_date": "2026-07-23",
+                    "local_original_sha256": "b0754f3fc216edfbdd28c015445f467feb43ec525130e09b8224675d596c62b8",
+                    "local_clean_sha256": "3d418877bb6b27ecce667b35ea1b861a69be6aba5227b74bc1f46551e9138696",
+                    "cached_on": "2026-11-30",
+                    "online_refetched_on": "2026-11-30",
+                    "online_refetch_sha256": "da84fdb2684234eb4990ddcc8722f0fed704fdcef6f034e0719d1639c2b7842c",
+                    "saved_source_prose_present_in_online_page": true
+                }
+            ],
+            "text_rights_note": "依据来源事实独立精简整理，非获授权全文转载；保留原文链接。不附媒体图片。",
+            "source_review_method": "2026-11-30重新在线读取18个具体来源，逐篇核对正文与图注，并与原保存副本比对。",
+            "length_note": "提炼关键事实，正文含整理署名共800字符以内。"
+        },
+        {
+            "key": "news-07",
+            "category_key": "teams-players",
+            "title": "世界杯后FIFA男足排名更新：西班牙第一，中国第91",
+            "summary": "国际足联7月20日更新男足排名，西班牙重返第一，阿根廷第二，中国保持第91位。墨西哥进入前十，挪威升至第19位。",
+            "source_url": "https:\/\/www.news.cn\/sports\/20260722\/6574005ff1e5441dbd9b5ed66118790c\/c.html",
+            "tag_slugs": [
+                "world-cup-2026",
+                "fifa-ranking",
+                "spain",
+                "argentina",
+                "france",
+                "england"
+            ],
+            "source_published_date": "2026-07-22",
+            "source_published_time_as_displayed": "08:34:19",
+            "original_title": "西班牙男足重回世界排名第一 中国队居第91位-新华网",
+            "source_name": "新华社（新华网）",
+            "status": 1,
+            "body": "据新华社7月22日报道，国际足联于20日更新男足世界排名。刚刚夺得美加墨世界杯冠军的西班牙以1995.88分重回第一，阿根廷以1970.37分排名第二。法国和英格兰仍分列第三、第四，中国队排名没有变化，位居第91。\n\n世界杯开赛前，阿根廷、西班牙和法国位列前三。随着104场比赛结束，球队积分和名次发生调整。西班牙在决赛中1比0击败阿根廷，冠军与亚军在本期榜单中交换了前两名的位置。\n\n前十名中的其他变化包括：巴西和摩洛哥均上升一位，分别排第五和第六，摩洛哥达到队史排名新高；葡萄牙下降两位至第七，比利时升至第八，荷兰降至第九。东道主之一的墨西哥上升四位，进入第十。\n\n前十之外，哥伦比亚上升两位至第11，德国跌至第12。哈兰德领衔的挪威上升12位，来到第19；突尼斯则下降12位，排名第57。上述名次均对应2026年7月20日这一期榜单，反映的是当时世界杯结束后的排名情况。\n\n本文根据新华社、新华网报道整理。",
+            "body_character_count": 406,
+            "summary_character_count": 56,
+            "content_type": "independently_worded_news_digest",
+            "content_format": "plain_text",
+            "additional_source_urls": [],
+            "source_references": [
+                {
+                    "key": "news-07",
+                    "title": "西班牙男足重回世界排名第一 中国队居第91位-新华网",
+                    "url": "https:\/\/www.news.cn\/sports\/20260722\/6574005ff1e5441dbd9b5ed66118790c\/c.html",
+                    "published_date": "2026-07-22",
+                    "local_original_sha256": "46f89a137de7342bfd0018b609199dbda982b1f8df58ecb83139c70d880524bf",
+                    "local_clean_sha256": "010a158577feac91f8e25c86195433cf2772eed4627a707a4884739afbd960d8",
+                    "cached_on": "2026-11-30",
+                    "online_refetched_on": "2026-11-30",
+                    "online_refetch_sha256": "6f16522ca595167bd781dceb909c4f960de79351f9f377f9f17af2748022b186",
+                    "saved_source_prose_present_in_online_page": true
+                }
+            ],
+            "text_rights_note": "依据来源事实独立精简整理，非获授权全文转载；保留原文链接。不附媒体图片。",
+            "source_review_method": "2026-11-30重新在线读取18个具体来源，逐篇核对正文与图注，并与原保存副本比对。",
+            "length_note": "依据来源实际信息量保留短篇，不补写未经来源支持的细节。"
+        },
+        {
+            "key": "news-08",
+            "category_key": "tournament-insights",
+            "title": "从场边广告到技术合作，中国企业参与世界杯赛事服务",
+            "summary": "中国企业在世界杯中的角色从广告展示延伸到技术合作。3D越位回放、VAR显示设备和比赛分析工具成为报道关注的应用。",
+            "source_url": "https:\/\/www.news.cn\/sports\/20260721\/da9db6df1dd04d7ebe039b2df446283a\/c.html",
+            "tag_slugs": [
+                "world-cup-2026",
+                "sports-technology",
+                "chinese-brands"
+            ],
+            "source_published_date": "2026-07-21",
+            "source_published_time_as_displayed": "21:13:39",
+            "original_title": "美加墨世界杯：中国伙伴的“新呈现”-新华网",
+            "source_name": "新华社（新华网）",
+            "status": 1,
+            "body": "新华社7月21日报道，美加墨世界杯上的中国企业合作已从场边广告延伸到判罚支持、比赛分析和赛事运营。本届16家全球赞助商中，中国企业占三席，分别是联想、蒙牛和海信。报道重点讨论了品牌参与方式从赞助展示向技术服务的变化。\n\n越位回放中的3D数字人是其中一项应用。按项目团队介绍，研发历时一年半，团队走访48支球队驻地，为1263名运动员完成建模。系统通过还原越位瞬间，为裁判和观众提供可视化参考，使关键判罚过程更易理解。\n\n海信的参与则从广告延伸到VAR裁判室。报道介绍，视频助理裁判使用的显示终端需要满足色彩还原、动态响应与稳定性要求，相关设备已成为判罚支持设施的一部分。中国裁判傅明也在采访中谈到顶级赛事对这些技术设备的使用。\n\n联想还参与裁判视角AI视频增强，通过改善回放画面的清晰度与稳定性，帮助观众从裁判视角观看比赛。面向球队的足球AI分析工具，可以查询和分析官方比赛数据、视频及三维视频。报道介绍，48支球队均使用了这一工具，为不同规模的分析团队提供相同的技术入口。\n\n赛事运营方面，相关系统还用于智能指挥、跨赛区导览，以及广播、运营和技术中心的协同。技术服务覆盖赛场判罚、球队备战与观众体验，合作内容因此超出单纯的品牌露出。\n\n受访企业认为，参与顶级赛事的目标正从证明设备可靠，转向与赛事组织者共同改进流程和体验。报道以这些应用为例，呈现中国企业在系统集成和体育科技服务中的参与。项目规模与应用情况均按原报道及受访方介绍整理。\n\n本文根据新华社、新华网报道整理。",
+            "body_character_count": 636,
+            "summary_character_count": 56,
+            "content_type": "independently_worded_news_digest",
+            "content_format": "plain_text",
+            "additional_source_urls": [],
+            "source_references": [
+                {
+                    "key": "news-08",
+                    "title": "美加墨世界杯：中国伙伴的“新呈现”-新华网",
+                    "url": "https:\/\/www.news.cn\/sports\/20260721\/da9db6df1dd04d7ebe039b2df446283a\/c.html",
+                    "published_date": "2026-07-21",
+                    "local_original_sha256": "4e889161dc194b9d10e9c5c4e70c02b83f1693e48b5f0e2352787bb463095e5b",
+                    "local_clean_sha256": "8ac7e05c096014d8132a316276a4ab1e2c60dba611dea7d5ac1402450c46feec",
+                    "cached_on": "2026-11-30",
+                    "online_refetched_on": "2026-11-30",
+                    "online_refetch_sha256": "4e889161dc194b9d10e9c5c4e70c02b83f1693e48b5f0e2352787bb463095e5b",
+                    "saved_source_prose_present_in_online_page": true
+                }
+            ],
+            "text_rights_note": "依据来源事实独立精简整理，非获授权全文转载；保留原文链接。不附媒体图片。",
+            "source_review_method": "2026-11-30重新在线读取18个具体来源，逐篇核对正文与图注，并与原保存副本比对。",
+            "length_note": "提炼关键事实，正文含整理署名共800字符以内。"
+        },
+        {
+            "key": "news-09",
+            "category_key": "match-reports",
+            "title": "阿根廷2比1击败英格兰，晋级世界杯决赛",
+            "summary": "阿根廷在亚特兰大举行的世界杯半决赛中2比1战胜英格兰。恩佐与劳塔罗取得进球，帮助球队进入决赛。",
+            "source_url": "https:\/\/www.news.cn\/sports\/20260716\/0d21815fcfb4402fa92a65fa87998920\/c.html",
+            "tag_slugs": [
+                "world-cup-2026",
+                "knockout-stage",
+                "argentina",
+                "england"
+            ],
+            "source_published_date": "2026-07-16",
+            "source_published_time_as_displayed": "05:30:41",
+            "original_title": "世界杯丨淘汰赛：阿根廷队战胜英格兰队-新华网",
+            "source_name": "新华社（新华网）",
+            "status": 1,
+            "body": "据新华网现场图片报道，当地时间7月15日，2026美加墨世界杯半决赛在美国亚特兰大体育场进行。阿根廷以2比1击败英格兰，获得决赛资格；英格兰则转入铜牌争夺。\n\n报道图注记录了双方的三个进球。阿根廷方面，恩佐·费尔南德斯射门得分，劳塔罗·马丁内斯通过头球破门；英格兰方面，安东尼·戈登取得进球。图集中还包括梅西参与进攻、双方球员争抢，以及两队门将扑救的场景。\n\n比赛结束后，阿根廷球员庆祝晋级，主教练斯卡洛尼与梅西拥抱。英格兰球员则在失利后离场，双方球员相互致意。对于阿根廷而言，这场胜利保留了争夺冠军的机会；对英格兰而言，半决赛结束了其争冠征程，最终名次仍需通过铜牌赛决定。\n\n本文根据新华社、新华网报道整理。",
+            "body_character_count": 305,
+            "summary_character_count": 47,
+            "content_type": "independently_worded_news_digest",
+            "content_format": "plain_text",
+            "additional_source_urls": [],
+            "source_references": [
+                {
+                    "key": "news-09",
+                    "title": "世界杯丨淘汰赛：阿根廷队战胜英格兰队-新华网",
+                    "url": "https:\/\/www.news.cn\/sports\/20260716\/0d21815fcfb4402fa92a65fa87998920\/c.html",
+                    "published_date": "2026-07-16",
+                    "local_original_sha256": "e288f5a956316f0c4936f807acf7028de0bee7a212c527f58af55bea23d35627",
+                    "local_clean_sha256": "4329b818526e36b7c1450689d68af893baf43d59721873296f39acffd9e6484b",
+                    "cached_on": "2026-11-30",
+                    "online_refetched_on": "2026-11-30",
+                    "online_refetch_sha256": "e288f5a956316f0c4936f807acf7028de0bee7a212c527f58af55bea23d35627",
+                    "saved_source_prose_present_in_online_page": true
+                }
+            ],
+            "text_rights_note": "依据来源事实独立精简整理，非获授权全文转载；保留原文链接。不附媒体图片。",
+            "source_review_method": "2026-11-30重新在线读取18个具体来源，逐篇核对正文与图注，并与原保存副本比对。",
+            "length_note": "依据来源实际信息量保留短篇，不补写未经来源支持的细节。"
+        },
+        {
+            "key": "news-10",
+            "category_key": "match-reports",
+            "title": "西班牙半决赛2比0法国，挺进世界杯决赛",
+            "summary": "西班牙在达拉斯举行的世界杯半决赛中2比0击败法国。波罗与奥亚萨瓦尔取得进球，球队晋级决赛。",
+            "source_url": "https:\/\/www.news.cn\/sports\/20260715\/bf2048e955c44285ac0dafd8beefeba3\/c.html",
+            "tag_slugs": [
+                "world-cup-2026",
+                "knockout-stage",
+                "spain",
+                "france"
+            ],
+            "source_published_date": "2026-07-15",
+            "source_published_time_as_displayed": "05:21:37",
+            "original_title": "世界杯丨淘汰赛：西班牙队战胜法国队-新华网",
+            "source_name": "新华社（新华网）",
+            "status": 1,
+            "body": "据新华网现场图片报道，当地时间7月14日，2026美加墨世界杯一场半决赛在美国达拉斯体育场举行。西班牙以2比0战胜法国，晋级决赛；法国失利后将参加铜牌争夺。\n\n报道图注记录了波罗进球后与队友庆祝的场景，以及奥亚萨瓦尔主罚点球得分的瞬间。这两个进球帮助西班牙取得胜利。法国的姆巴佩、奥利塞等球员也出现在现场图集中，但球队未能攻破西班牙球门。\n\n新华社随后关于年轻球员的观察报道补充，刚满19岁的亚马尔是西班牙本场的重要进攻点。他通过速度与技术冲击法国防线，并制造了关键点球。年轻球员在高强度淘汰赛中的发挥，成为西班牙晋级过程中的一个看点。\n\n终场后，西班牙球员庆祝胜利，法国主教练德尚与姆巴佩等球员在场上交流，双方球员相互致意。这场比赛决定了两队的后续赛程：西班牙继续争夺冠军，法国则需要为本届世界杯的最终名次再战一场。\n\n本文根据新华社、新华网报道整理。\n\n补充来源：\nhttps:\/\/www.news.cn\/sports\/20260719\/246f8fc88d604321ae17f2a1ee4a3425\/c.html",
+            "body_character_count": 460,
+            "summary_character_count": 45,
+            "content_type": "independently_worded_news_digest",
+            "content_format": "plain_text",
+            "additional_source_urls": [
+                "https:\/\/www.news.cn\/sports\/20260719\/246f8fc88d604321ae17f2a1ee4a3425\/c.html"
+            ],
+            "source_references": [
+                {
+                    "key": "news-10",
+                    "title": "世界杯丨淘汰赛：西班牙队战胜法国队-新华网",
+                    "url": "https:\/\/www.news.cn\/sports\/20260715\/bf2048e955c44285ac0dafd8beefeba3\/c.html",
+                    "published_date": "2026-07-15",
+                    "local_original_sha256": "2ce0a9492fe9f69e9986b053889efaaa91084d65f381c9013f427177696d3c4a",
+                    "local_clean_sha256": "c454791d7cb88fe3d4473ec96689e6d1c9880bd078e0381ae27942f8c5f54ce6",
+                    "cached_on": "2026-11-30",
+                    "online_refetched_on": "2026-11-30",
+                    "online_refetch_sha256": "2ce0a9492fe9f69e9986b053889efaaa91084d65f381c9013f427177696d3c4a",
+                    "saved_source_prose_present_in_online_page": true
+                },
+                {
+                    "key": "news-15",
+                    "title": "世界杯丨“00后”闪耀世界杯-新华网",
+                    "url": "https:\/\/www.news.cn\/sports\/20260719\/246f8fc88d604321ae17f2a1ee4a3425\/c.html",
+                    "published_date": "2026-07-19",
+                    "local_original_sha256": "b051f4da7df10d421a4bdb50f0a5aec179010725a27cb39adea0cf479f807555",
+                    "local_clean_sha256": "e0802f97bd5c30b006f017a5c5924c44acf9089a6513974faabce32615720c0f",
+                    "cached_on": "2026-11-30",
+                    "online_refetched_on": "2026-11-30",
+                    "online_refetch_sha256": "b051f4da7df10d421a4bdb50f0a5aec179010725a27cb39adea0cf479f807555",
+                    "saved_source_prose_present_in_online_page": true
+                }
+            ],
+            "text_rights_note": "依据来源事实独立精简整理，非获授权全文转载；保留原文链接。不附媒体图片。",
+            "source_review_method": "2026-11-30重新在线读取18个具体来源，逐篇核对正文与图注，并与原保存副本比对。",
+            "length_note": "提炼关键事实，正文含整理署名共800字符以内。"
+        },
+        {
+            "key": "news-11",
+            "category_key": "match-reports",
+            "title": "西班牙队回国举行夺冠巡游，马德里球迷共同庆祝",
+            "summary": "西班牙队夺冠后返回马德里举行巡游。据原报道转述，约200万人参与街头庆祝，首相桑切斯接见了球队。",
+            "source_url": "https:\/\/www.news.cn\/sports\/20260721\/2c36b6215cbd49c49bce5fb0d37ac6f2\/c.html",
+            "tag_slugs": [
+                "world-cup-2026",
+                "spain",
+                "post-match"
+            ],
+            "source_published_date": "2026-07-21",
+            "source_published_time_as_displayed": "13:27:42",
+            "original_title": "西班牙队凯旋 首相接见 全城狂欢-新华网",
+            "source_name": "新华社（新华网）",
+            "status": 1,
+            "body": "据新华社7月21日发布的消息，当地时间7月20日，西班牙队结束美加墨世界杯征程回国，在首都马德里举行夺冠巡游，与国内球迷共同庆祝。原报道援引媒体消息称，当天约有200万人走上马德里街头。\n\n此前一天，西班牙在美国新泽西进行的世界杯决赛中，经过加时赛以1比0战胜阿根廷，时隔16年再次夺得世界杯冠军。球队回国后的庆祝活动，将赛场上的胜利延续到支持者身边。\n\n西班牙首相桑切斯在蒙克洛亚宫接见了夺冠队伍。他肯定教练团队和球员展现出的足球水平，感谢全队为赛事付出的努力及最终取得的胜利。\n\n本文根据新华社、新华网报道整理。",
+            "body_character_count": 258,
+            "summary_character_count": 48,
+            "content_type": "independently_worded_news_digest",
+            "content_format": "plain_text",
+            "additional_source_urls": [],
+            "source_references": [
+                {
+                    "key": "news-11",
+                    "title": "西班牙队凯旋 首相接见 全城狂欢-新华网",
+                    "url": "https:\/\/www.news.cn\/sports\/20260721\/2c36b6215cbd49c49bce5fb0d37ac6f2\/c.html",
+                    "published_date": "2026-07-21",
+                    "local_original_sha256": "654af6a56c4a6b8cddc5b1c4c1749468440f509b26c04ebbf4319446ac1a11c5",
+                    "local_clean_sha256": "bd5d05501860131f2ff90219af36fb09b3cc9fbfe3dd2243222a2b72ef67375f",
+                    "cached_on": "2026-11-30",
+                    "online_refetched_on": "2026-11-30",
+                    "online_refetch_sha256": "a5093f6e1632e5dbfb5be52eecd13812c91c8e42d018d8dfdb0572e2738e2224",
+                    "saved_source_prose_present_in_online_page": true
+                }
+            ],
+            "text_rights_note": "依据来源事实独立精简整理，非获授权全文转载；保留原文链接。不附媒体图片。",
+            "source_review_method": "2026-11-30重新在线读取18个具体来源，逐篇核对正文与图注，并与原保存副本比对。",
+            "length_note": "依据来源实际信息量保留短篇，不补写未经来源支持的细节。"
+        },
+        {
+            "key": "news-12",
+            "category_key": "teams-players",
+            "title": "斯卡洛尼赛后肯定西班牙表现，感谢阿根廷球员坚持到底",
+            "summary": "阿根廷决赛失利后，斯卡洛尼肯定西班牙表现，并感谢球员坚持到最后。对于梅西及自己的未来，他未给出确定决定。",
+            "source_url": "https:\/\/www.news.cn\/sports\/20260720\/6ebc69266a9d41cda7f1fb05a05a5ebe\/c.html",
+            "tag_slugs": [
+                "world-cup-2026",
+                "argentina",
+                "spain",
+                "post-match"
+            ],
+            "source_published_date": "2026-07-20",
+            "source_published_time_as_displayed": "09:45:59",
+            "original_title": "世界杯 | 阿根廷主帅斯卡洛尼：西班牙队配得上胜利-新华网",
+            "source_name": "新华社（新华网）",
+            "status": 1,
+            "body": "据新华社报道，当地时间7月19日，阿根廷在美加墨世界杯决赛中与西班牙鏖战120分钟，最终0比1失利，未能完成卫冕。主教练斯卡洛尼在赛后发布会上承认，对手发挥更好，配得上胜利，并表达了未能把奖杯带回阿根廷的遗憾。\n\n本场阿根廷在常规时间没有射门，加时赛被费兰·托雷斯攻入制胜球。此后球队发起几次有威胁的进攻，却未能扳平。斯卡洛尼认为，比赛中的困难既来自西班牙的表现，也来自己方伤病。他解释，多次换人由球员身体状况所迫，并非原计划中的战术调整。\n\n恩佐·费尔南德斯在下半场补时阶段累计两张黄牌被罚下，使阿根廷在加时赛中少一人。对此，斯卡洛尼表示，第一张黄牌原本可以避免，但并不打算因此责怪球员。谈到如果保持11人是否会改变结果，他没有作出确定判断。\n\n虽然未能夺冠，现场阿根廷球迷赛后仍向球队送上支持。斯卡洛尼表示，失去冠军机会令人痛苦，但自己为所有球员坚持到最后感到骄傲。他感谢球队的投入，认为队员完成了战斗到终场的要求。\n\n关于梅西的未来，斯卡洛尼说，双方尚未讨论后续计划；只要梅西愿意继续比赛，球队和队友都会支持。对于自己的去向，他表示年底合同到期后需要时间思考。继续执教意味着重新调整状态并建设团队，而现有团队的经历难以轻易复制。\n\n这次发布会同时呈现了失冠后的遗憾和对球员的肯定。梅西是否继续参赛、斯卡洛尼是否续约，在原报道发布时均未有确定结论。\n\n本文根据新华社、新华网报道整理。",
+            "body_character_count": 594,
+            "summary_character_count": 52,
+            "content_type": "independently_worded_news_digest",
+            "content_format": "plain_text",
+            "additional_source_urls": [],
+            "source_references": [
+                {
+                    "key": "news-12",
+                    "title": "世界杯 | 阿根廷主帅斯卡洛尼：西班牙队配得上胜利-新华网",
+                    "url": "https:\/\/www.news.cn\/sports\/20260720\/6ebc69266a9d41cda7f1fb05a05a5ebe\/c.html",
+                    "published_date": "2026-07-20",
+                    "local_original_sha256": "5daccf903b856c96c1875a612d8447a4e52c745323d387f3617511eaab910d09",
+                    "local_clean_sha256": "fbc7cfce631049cd4ecd40999ef80fd0454abdb2755c467d396db6ed2995c801",
+                    "cached_on": "2026-11-30",
+                    "online_refetched_on": "2026-11-30",
+                    "online_refetch_sha256": "180c423f0e6d1788ee257520aff836c56cd614eb213304065eaca65336505224",
+                    "saved_source_prose_present_in_online_page": true
+                }
+            ],
+            "text_rights_note": "依据来源事实独立精简整理，非获授权全文转载；保留原文链接。不附媒体图片。",
+            "source_review_method": "2026-11-30重新在线读取18个具体来源，逐篇核对正文与图注，并与原保存副本比对。",
+            "length_note": "提炼关键事实，正文含整理署名共800字符以内。"
+        },
+        {
+            "key": "news-13",
+            "category_key": "teams-players",
+            "title": "乌奈·西蒙七场零封获金手套，将防守成绩归功于全队",
+            "summary": "西班牙门将乌奈·西蒙以八场比赛七次零封的表现获得金手套奖。他将成绩归于全队防守，并感谢球迷支持。",
+            "source_url": "https:\/\/www.news.cn\/sports\/20260720\/db46cfc78264496c864386bda303c6b6\/c.html",
+            "tag_slugs": [
+                "world-cup-2026",
+                "spain",
+                "individual-awards",
+                "post-match"
+            ],
+            "source_published_date": "2026-07-20",
+            "source_published_time_as_displayed": "11:22:00",
+            "original_title": "世界杯 | 西班牙门将：七场“零封” 功不在我-新华网",
+            "source_name": "新华社（新华网）",
+            "status": 1,
+            "body": "据新华社赛后采访，西班牙门将乌奈·西蒙在球队夺得2026美加墨世界杯冠军后获得金手套奖。西班牙八场比赛仅失一球，西蒙完成七场零封。面对这一成绩，他将功劳归于队友，认为防守纪录首先来自全队持续稳定的表现。\n\n西蒙表示，自己并不像一些门将那样每场都需要完成大量扑救，但七场零封仍是难得的结果。队友保持高水平防守，使门前风险得到控制。即使个人获得奖项，八场只失一球也应由整个团队共同分享。\n\n他回顾了首战对佛得角后的经历。当时，他曾提醒外界保持耐心，因为球队的征程刚刚开始。八场比赛结束后，他认为西班牙最重要的特点，是在顺境和逆境中坚持相同的比赛方式，进攻、防守都保持自己的风格与专注度。\n\n谈到决赛，西蒙解释，面对阿根廷必须谨慎，因为一次失误就可能带来失球。对方的逼抢迫使西班牙更多采用长传，第二落点争夺因此十分重要。限制梅西拿球组织，也是球队需要面对的任务。西班牙最终通过加时赛1比0获胜，并再次零封对手。\n\n在世界杯之前，西班牙已赢得2023年欧国联和2024年欧锦赛冠军。西蒙认为，世界杯仍具有独特意义，球队等待16年才再度捧杯，当下首先应当享受冠军。他也表达了希望下一次夺冠无需再等待如此之久的愿望。\n\n得知西班牙国内球迷在凌晨仍聚集庆祝后，西蒙向支持者致谢。他表示，球员感受到了球迷给予的力量，这次胜利也属于所有支持球队的人。\n\n本文根据新华社、新华网报道整理。",
+            "body_character_count": 584,
+            "summary_character_count": 48,
+            "content_type": "independently_worded_news_digest",
+            "content_format": "plain_text",
+            "additional_source_urls": [],
+            "source_references": [
+                {
+                    "key": "news-13",
+                    "title": "世界杯 | 西班牙门将：七场“零封” 功不在我-新华网",
+                    "url": "https:\/\/www.news.cn\/sports\/20260720\/db46cfc78264496c864386bda303c6b6\/c.html",
+                    "published_date": "2026-07-20",
+                    "local_original_sha256": "9f55454699215336817f4e61cd88edced59c6d6675226e5757eefad4ea80bbe0",
+                    "local_clean_sha256": "2acd3f2bdbce7f5eac2ec22321cff2ce73b7d7131a82d0d6c2e181ea7df893a9",
+                    "cached_on": "2026-11-30",
+                    "online_refetched_on": "2026-11-30",
+                    "online_refetch_sha256": "c6e55bd232d3e26e1ec2e89daa9cf70a1100ad26e1c1b8743798844b86f371d0",
+                    "saved_source_prose_present_in_online_page": true
+                }
+            ],
+            "text_rights_note": "依据来源事实独立精简整理，非获授权全文转载；保留原文链接。不附媒体图片。",
+            "source_review_method": "2026-11-30重新在线读取18个具体来源，逐篇核对正文与图注，并与原保存副本比对。",
+            "length_note": "提炼关键事实，正文含整理署名共800字符以内。"
+        },
+        {
+            "key": "news-14",
+            "category_key": "teams-players",
+            "title": "萨卡在铜牌赛上演帽子戏法，以表现回应出场争议",
+            "summary": "萨卡在英格兰6比4击败法国的铜牌战中打入三球。此前出场机会有限的他，以帽子戏法完成本届世界杯收官。",
+            "source_url": "https:\/\/www.news.cn\/sports\/20260720\/4a6069b438c240de8a6f1161b9af36e4\/c.html",
+            "tag_slugs": [
+                "world-cup-2026",
+                "england",
+                "france",
+                "young-players"
+            ],
+            "source_published_date": "2026-07-20",
+            "source_published_time_as_displayed": "00:44:44",
+            "original_title": "世界杯｜萨卡：从替补到英雄-新华网",
+            "source_name": "新华社（新华网）",
+            "status": 1,
+            "body": "新华社的人物报道回顾了萨卡在美加墨世界杯铜牌战中的表现。当地时间7月18日，英格兰在迈阿密以6比4战胜法国，获得季军。萨卡上演帽子戏法，成为球队登上领奖台的关键球员，而此前七场比赛中，他仅两次首发，半决赛也没有出场。\n\n第12分钟，萨卡内切射门得分，但因越位被判无效。他随后继续寻找机会，第37分钟接拉什福德助攻破门，又在上半场补时阶段利用埃泽的直塞再下一城。英格兰半场以4比0领先，法国下半场则连续追赶，一度将比分迫近至3比4。\n\n第87分钟，斯彭斯突入禁区制造点球，萨卡主罚命中，完成第三个进球。他全场5次射门、4次射正，送出3次关键传球。整届赛事，他三次首发，交出3球、3次助攻的成绩单，直接参与进球数在队内仅次于凯恩和贝林厄姆。\n\n对于半决赛未登场，萨卡表示自己身体状况可以比赛，主教练图赫尔此前则解释与跟腱伤势有关。面对出场讨论，萨卡更强调如何回应外界议论，并将压力转化为动力。铜牌战中的三个进球，成为他本届赛事最突出的表现。\n\n报道还梳理了他的成长经历。萨卡幼时在伦敦伊灵区的家庭花园与父亲、哥哥踢球，之后加入当地球队，八岁进入阿森纳青训。2018年，他在17岁时完成一线队首秀，逐渐成长为俱乐部的重要球员。\n\n从随队赢得足总杯，到连续当选阿森纳赛季最佳，再到2023年获得英格兰职业足球运动员协会最佳年轻球员奖，这些经历构成了他的成长路径。报道也提到他在2025—2026赛季随阿森纳获得英超冠军。世界杯铜牌战，则为这段经历增加了国家队大赛中的重要一页。\n\n本文根据新华社、新华网报道整理。",
+            "body_character_count": 652,
+            "summary_character_count": 49,
+            "content_type": "independently_worded_news_digest",
+            "content_format": "plain_text",
+            "additional_source_urls": [],
+            "source_references": [
+                {
+                    "key": "news-14",
+                    "title": "世界杯｜萨卡：从替补到英雄-新华网",
+                    "url": "https:\/\/www.news.cn\/sports\/20260720\/4a6069b438c240de8a6f1161b9af36e4\/c.html",
+                    "published_date": "2026-07-20",
+                    "local_original_sha256": "fa8a8295e9f805b9f2491ed97a51bfc433bae341e47d7aceb199232b10dc943e",
+                    "local_clean_sha256": "8922dcb1e49de4d7fe275ceb7b87965033a854aee91c69f2c357a30bd79e9b58",
+                    "cached_on": "2026-11-30",
+                    "online_refetched_on": "2026-11-30",
+                    "online_refetch_sha256": "fa8a8295e9f805b9f2491ed97a51bfc433bae341e47d7aceb199232b10dc943e",
+                    "saved_source_prose_present_in_online_page": true
+                }
+            ],
+            "text_rights_note": "依据来源事实独立精简整理，非获授权全文转载；保留原文链接。不附媒体图片。",
+            "source_review_method": "2026-11-30重新在线读取18个具体来源，逐篇核对正文与图注，并与原保存副本比对。",
+            "length_note": "提炼关键事实，正文含整理署名共800字符以内。"
+        },
+        {
+            "key": "news-15",
+            "category_key": "teams-players",
+            "title": "从亚马尔到贝林厄姆，00后球员成为世界杯重要力量",
+            "summary": "新华社观察指出，“00后”约占本届世界杯参赛球员四成。亚马尔、贝林厄姆和哈兰德等已在球队中承担重要角色。",
+            "source_url": "https:\/\/www.news.cn\/sports\/20260719\/246f8fc88d604321ae17f2a1ee4a3425\/c.html",
+            "tag_slugs": [
+                "world-cup-2026",
+                "young-players",
+                "spain",
+                "england"
+            ],
+            "source_published_date": "2026-07-19",
+            "source_published_time_as_displayed": "14:07:15",
+            "original_title": "世界杯丨“00后”闪耀世界杯-新华网",
+            "source_name": "新华社（新华网）",
+            "status": 1,
+            "body": "新华社关于美加墨世界杯的观察指出，出生于2000年及以后的球员约占参赛球员四成。他们在多支球队中承担组织、突破与防守职责。厄瓜多尔、科特迪瓦的年轻球员比例超过半数，西班牙、英格兰和德国等传统强队也拥有一批“00后”主力。\n\n西班牙阵中有12名“00后”。亚马尔在对法国的半决赛中利用速度和技术冲击防线，制造关键点球，帮助球队2比0晋级。佩德里承担中场节奏组织，库巴西则在后防线展现出球和防守能力。年轻球员的作用覆盖不同位置，并不局限于前锋。\n\n英格兰拥有13名“00后”，贝林厄姆成为中场核心，戈登、马杜埃凯、萨卡等组成攻击力量，并与凯恩等老将配合。球队最终获得季军，体现了年轻球员与经验球员共同承担比赛任务的阵容结构。\n\n德国虽然止步淘汰赛首轮，穆夏拉和维尔茨仍是球队的重要进攻球员，分别以突破、组织和传球见长。挪威由哈兰德领衔，他本届攻入7球，并在对巴西的16强赛中帮助球队取胜，创造队史最佳世界杯成绩。\n\n其他地区也在推进新老交替。阿根廷的阿尔瓦雷斯和恩佐分别在锋线、中场承担职责；巴西有维尼修斯，厄瓜多尔依靠年轻阵容展示活力，美国则拥有一批在欧洲联赛效力的年轻球员。\n\n报道认为，这一变化与培养方式和比赛要求有关。顶级俱乐部更早给予年轻球员训练与出场机会，不少人十七八岁便进入职业赛场；现代足球强调速度、强度和快速转换，也为年轻球员的特点提供空间。世界杯上的这些表现，成为观察足球代际变化的具体案例。\n\n本文根据新华社、新华网报道整理。",
+            "body_character_count": 622,
+            "summary_character_count": 52,
+            "content_type": "independently_worded_news_digest",
+            "content_format": "plain_text",
+            "additional_source_urls": [],
+            "source_references": [
+                {
+                    "key": "news-15",
+                    "title": "世界杯丨“00后”闪耀世界杯-新华网",
+                    "url": "https:\/\/www.news.cn\/sports\/20260719\/246f8fc88d604321ae17f2a1ee4a3425\/c.html",
+                    "published_date": "2026-07-19",
+                    "local_original_sha256": "b051f4da7df10d421a4bdb50f0a5aec179010725a27cb39adea0cf479f807555",
+                    "local_clean_sha256": "e0802f97bd5c30b006f017a5c5924c44acf9089a6513974faabce32615720c0f",
+                    "cached_on": "2026-11-30",
+                    "online_refetched_on": "2026-11-30",
+                    "online_refetch_sha256": "b051f4da7df10d421a4bdb50f0a5aec179010725a27cb39adea0cf479f807555",
+                    "saved_source_prose_present_in_online_page": true
+                }
+            ],
+            "text_rights_note": "依据来源事实独立精简整理，非获授权全文转载；保留原文链接。不附媒体图片。",
+            "source_review_method": "2026-11-30重新在线读取18个具体来源，逐篇核对正文与图注，并与原保存副本比对。",
+            "length_note": "提炼关键事实，正文含整理署名共800字符以内。"
+        },
+        {
+            "key": "news-16",
+            "category_key": "tournament-insights",
+            "title": "世界杯发布会增加西班牙语传译，赛场交流展现语言影响力",
+            "summary": "世界杯新闻发布会增加西班牙语传译。球员跨国效力的经历与媒体采访需求，推动赛事语言服务作出调整。",
+            "source_url": "https:\/\/www.news.cn\/sports\/20260719\/f2a38a86a59a4b2c8aabba98b1a81bb9\/c.html",
+            "tag_slugs": [
+                "world-cup-2026",
+                "football-culture",
+                "spain",
+                "argentina"
+            ],
+            "source_published_date": "2026-07-19",
+            "source_published_time_as_displayed": "00:25:03",
+            "original_title": "镜头之外：世界杯上的“通用语言”-新华网",
+            "source_name": "新华社（新华网）",
+            "status": 1,
+            "body": "据新华社现场观察，2026美加墨世界杯期间，新闻发布会的语言安排因实际采访需求作出调整。最初，同声传译主要围绕当场球队相关语言和英语提供，西班牙语未覆盖所有场次。争议出现后，国际足联允许在所有世界杯发布会上使用西班牙语提问，并将其纳入传译系统。\n\n巴西对摩洛哥的赛前发布会上，有记者尝试用西班牙语向阿什拉夫提问，被工作人员制止。尽管阿什拉夫表示自己能够用西班牙语交流，提问仍未获允许。荷兰对日本的发布会也出现类似情况，长期效力巴塞罗那的德容最终改用英语回答。\n\n两起事件引发西班牙语媒体讨论。主办国之一墨西哥本身使用西班牙语，拉美记者也有大量采访需求。球队国别与球员实际掌握的语言并不完全对应，统一的语言安排需要考虑球员、记者及当地环境。\n\n俱乐部经历是这种交流能力的来源。阿什拉夫出自皇家马德里青训，维尼修斯早年加盟皇马，德容长期在巴塞罗那效力。不同国籍球员在训练、比赛与生活中使用共同语言，逐渐减少了跨国沟通的障碍。\n\n报道还提到，西甲的外籍球员构成及美国职业足球大联盟的拉美球员，为西班牙语在足球中的传播提供了日常环境。共同语言也便利了西班牙与拉美之间的青训合作、俱乐部交流和球员流动。\n\n赛场之外，墨西哥宽边帽、阿根廷助威歌曲，以及拉美球迷的歌舞和庆祝方式，都把地方文化带入世界杯。发布会传译的变化表明，国际赛事的交流服务既要遵循组织规则，也需要回应参与者真实的语言习惯。\n\n本文根据新华社、新华网报道整理。",
+            "body_character_count": 608,
+            "summary_character_count": 47,
+            "content_type": "independently_worded_news_digest",
+            "content_format": "plain_text",
+            "additional_source_urls": [],
+            "source_references": [
+                {
+                    "key": "news-16",
+                    "title": "镜头之外：世界杯上的“通用语言”-新华网",
+                    "url": "https:\/\/www.news.cn\/sports\/20260719\/f2a38a86a59a4b2c8aabba98b1a81bb9\/c.html",
+                    "published_date": "2026-07-19",
+                    "local_original_sha256": "f9aaa45bb43fc45ae48fea2948aac4a1616dbb8f46606a2d913abf5afa534b58",
+                    "local_clean_sha256": "c5f848a45ed0cf0634b3cc6b822a4e2f467300126e828cf07bb51c19a5336656",
+                    "cached_on": "2026-11-30",
+                    "online_refetched_on": "2026-11-30",
+                    "online_refetch_sha256": "f9aaa45bb43fc45ae48fea2948aac4a1616dbb8f46606a2d913abf5afa534b58",
+                    "saved_source_prose_present_in_online_page": true
+                }
+            ],
+            "text_rights_note": "依据来源事实独立精简整理，非获授权全文转载；保留原文链接。不附媒体图片。",
+            "source_review_method": "2026-11-30重新在线读取18个具体来源，逐篇核对正文与图注，并与原保存副本比对。",
+            "length_note": "提炼关键事实，正文含整理署名共800字符以内。"
+        },
+        {
+            "key": "news-17",
+            "category_key": "tournament-insights",
+            "title": "一位中国球迷的世界杯观赛账单：门票之外还有哪些支出",
+            "summary": "一位成都球迷估算，赴美观看世界杯的硬支出约六七万元人民币。除门票外，签证、机票、住宿和交通也是主要开销。",
+            "source_url": "https:\/\/www.news.cn\/sports\/20260719\/ff2490b4593049c2b37c1ce6b7de6044\/c.html",
+            "tag_slugs": [
+                "world-cup-2026",
+                "fan-experience",
+                "argentina"
+            ],
+            "source_published_date": "2026-07-19",
+            "source_published_time_as_displayed": "00:24:47",
+            "original_title": "世界杯 | 一位中国球迷的赴美世界杯账单 -新华网",
+            "source_name": "新华社（新华网）",
+            "status": 1,
+            "body": "新华社记者在美国堪萨斯城遇到来自成都的球迷苏横（化名）。他请两周假赴美追随阿根廷队，围绕四分之一决赛和半决赛安排路线。根据他的个人估算，国际往返、美国境内交通、签证、门票、食宿和纪念品等硬支出，合计约六七万元人民币。\n\n球票是主要开销之一。他在官方平台首轮放票时购买两场比赛门票，价格分别为1520美元和2720美元，场次最终对应阿根廷对瑞士的四分之一决赛，以及阿根廷对英格兰的半决赛。原定同行的朋友无法出行，他还经历了多余球票转售，发现买卖双方均需承担服务费，最终成交价格也受比赛热度影响。\n\n签证方面，苏横自行准备材料并赴广州办理。由于恰逢广交会，往返机票和住宿费用上涨，加上签证相关收费，这部分支出超过5500元人民币。该金额是他办理签证的综合花费，并非签证申请费本身。\n\n赴美后的食宿需要结合行程比价。他在堪萨斯城订到约每晚150美元的酒店，而同期其他平台报价更高。酒店通常包含早餐，其余用餐以快餐为主，每天控制在50美元以内。酒店位置和城市交通，也会改变整体出行成本。\n\n他在洛杉矶、堪萨斯城更多依赖打车，在亚特兰大、纽约则更多乘坐地铁。为了兼顾机场、酒店和球场，还需要安排多段城际交通。纪念品方面，他主要购买每条60美元、印有球队及比赛日期的对阵围巾，并购买部分徽章挂件。\n\n这份账单呈现的是一位球迷在特定赛程下的实际选择。六七万元并非世界杯观赛平均费用，不同城市、购票时间、住宿标准和停留天数，都会使总预算发生变化。\n\n本文根据新华社、新华网报道整理。",
+            "body_character_count": 633,
+            "summary_character_count": 52,
+            "content_type": "independently_worded_news_digest",
+            "content_format": "plain_text",
+            "additional_source_urls": [],
+            "source_references": [
+                {
+                    "key": "news-17",
+                    "title": "世界杯 | 一位中国球迷的赴美世界杯账单 -新华网",
+                    "url": "https:\/\/www.news.cn\/sports\/20260719\/ff2490b4593049c2b37c1ce6b7de6044\/c.html",
+                    "published_date": "2026-07-19",
+                    "local_original_sha256": "5de383251dbb44963716b7c89484455519eecd4f0a7374998d30f5fa8dd45ae4",
+                    "local_clean_sha256": "d47284282e77b9a8882de0ddd664524e154caad5303fb50cf9817f2e9a7181f9",
+                    "cached_on": "2026-11-30",
+                    "online_refetched_on": "2026-11-30",
+                    "online_refetch_sha256": "7ba0a1cecf213fde6d1f2d5731705ac9e5a73935fa76a9b5d018eb8be6ccf88c",
+                    "saved_source_prose_present_in_online_page": true
+                }
+            ],
+            "text_rights_note": "依据来源事实独立精简整理，非获授权全文转载；保留原文链接。不附媒体图片。",
+            "source_review_method": "2026-11-30重新在线读取18个具体来源，逐篇核对正文与图注，并与原保存副本比对。",
+            "length_note": "提炼关键事实，正文含整理署名共800字符以内。"
+        },
+        {
+            "key": "news-18",
+            "category_key": "tournament-insights",
+            "title": "世界杯决赛日的赛场之外：团结主题、音乐表演与文化展示",
+            "summary": "世界杯决赛日除冠军争夺和颁奖外，还安排了团结主题闭幕式与中场秀。48队旗帜、音乐表演和文化符号共同完成收官。",
+            "source_url": "https:\/\/www.news.cn\/sports\/20260720\/707963ee357648e1ab2c82c757be6c10\/c.html",
+            "tag_slugs": [
+                "world-cup-2026",
+                "football-culture",
+                "chinese-brands",
+                "post-match"
+            ],
+            "source_published_date": "2026-07-20",
+            "source_published_time_as_displayed": "15:53:39",
+            "original_title": "世界杯 | 盘点决赛与闭幕式的五大亮点-新华网",
+            "source_name": "新华社（新华网）",
+            "status": 1,
+            "body": "据新华社决赛日盘点，当地时间7月19日，美加墨世界杯在纽约新泽西体育场迎来收官。西班牙经过加时赛1比0战胜阿根廷，夺得冠军。比赛结果、个人奖项、闭幕式与中场表演，共同构成决赛日的主要看点。\n\n竞技方面，费兰·托雷斯在加时赛攻入制胜球，阿根廷在少一人的情况下未能扳平。西班牙第二次获得世界杯冠军，本届赛事仅失一球，常规时间连续不败场次增至38场。继2024年欧锦赛之后，球队再次赢得大赛冠军。\n\n赛后个人奖项同时揭晓。西班牙的罗德里获得金球奖，乌奈·西蒙获得金手套奖，库巴西获得最佳年轻球员奖；法国前锋姆巴佩以10粒进球获得金靴奖。球队荣誉与球员奖项，为整届赛事留下最终成绩记录。\n\n赛前闭幕式围绕团结展开，48支参赛队旗帜进入场地，呼应首次扩军至48队的赛事规模。汤姆·克鲁斯在致辞中谈到，足球能够跨越国界与文化，连接不同地区的人。旗帜展示和表演将这一主题转化为现场仪式。\n\n决赛还首次安排了类似超级碗形式的中场秀。麦当娜率先登场，两位巴西足坛名宿罗纳尔多、罗纳尔迪尼奥伴其入场；贾斯汀·比伯等艺人随后献唱。夏奇拉与博纳·博伊合作演唱本届赛事主题曲《Dai Dai》，为表演收尾。\n\n两只曾在开幕式亮相的拉布布也在闭幕式再次登场，使开幕与收官形成呼应。从赛场比赛到音乐与文化展示，决赛日既决定了冠军归属，也通过集体仪式为来自三个主办国和各地的观众结束了这段世界杯旅程。\n\n本文根据新华社、新华网报道整理。",
+            "body_character_count": 602,
+            "summary_character_count": 54,
+            "content_type": "independently_worded_news_digest",
+            "content_format": "plain_text",
+            "additional_source_urls": [],
+            "source_references": [
+                {
+                    "key": "news-18",
+                    "title": "世界杯 | 盘点决赛与闭幕式的五大亮点-新华网",
+                    "url": "https:\/\/www.news.cn\/sports\/20260720\/707963ee357648e1ab2c82c757be6c10\/c.html",
+                    "published_date": "2026-07-20",
+                    "local_original_sha256": "e1e37647edb8c3b96823faf2ad03f5f3b2913f68cc53a99ad482f01fb8611d51",
+                    "local_clean_sha256": "8b517283f5047b9227da756dfa1170647c71221f4c5f8b11a1e4fcac6fc92bf2",
+                    "cached_on": "2026-11-30",
+                    "online_refetched_on": "2026-11-30",
+                    "online_refetch_sha256": "0d6498d22e1e1bd5cc038b40c9968162f61bcaa04d32a565b818606c0721ee93",
+                    "saved_source_prose_present_in_online_page": true
+                }
+            ],
+            "text_rights_note": "依据来源事实独立精简整理，非获授权全文转载；保留原文链接。不附媒体图片。",
+            "source_review_method": "2026-11-30重新在线读取18个具体来源，逐篇核对正文与图注，并与原保存副本比对。",
+            "length_note": "提炼关键事实，正文含整理署名共800字符以内。"
+        }
+    ],
+    "prepared_on": "2026-11-30",
+    "version": "text-digest-review-1",
+    "database_status": "已在本地集成库更新并核对；同版文字同步到data\/install.sql，作为新环境统一安装数据。",
+    "source_review": "2026-11-30重新在线读取18个具体来源，逐篇核对正文与图注，并与原保存副本比对。"
+}
