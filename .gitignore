@@ -76,3 +76,5 @@ phpunit.phar
 /backend/web/index.php
 /backend/web/index-test.php
 /backend/web/robots.txt
+# 大体积项目录屏，最终交付时手动补充
+/data/team/*.mp4
