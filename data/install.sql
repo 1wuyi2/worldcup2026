@@ -627,6 +627,6 @@ UNLOCK TABLES;
 
 -- Dump completed on 2026-11-30  6:35:31
 
-INSERT INTO `wc_portal_assignment` (`id`, `title`, `category`, `member_id`, `owner_label`, `relative_path`, `description`, `status`, `created_at`, `updated_at`) VALUES (17,'404队_项目展示(2413576_2412771_2411567)','team',NULL,'团队','data/team/404队_项目展示(2413576_2412771_2411567).pdf','',1,1796041853,1796041853);
+
 
 INSERT INTO `wc_portal_assignment` (`id`, `title`, `category`, `member_id`, `owner_label`, `relative_path`, `description`, `status`, `created_at`, `updated_at`) VALUES (17,'404队_项目展示(2413576_2412771_2411567)','team',NULL,'团队','data/team/404队_项目展示(2413576_2412771_2411567).pdf','',1,1796041853,1796041853),(18,'404队_项目录屏讲解(2413576_2412771_2411567)','team',NULL,'团队','data/team/404队_项目录屏讲解(2413576_2412771_2411567).mp4','',1,1796049044,1796049044);
