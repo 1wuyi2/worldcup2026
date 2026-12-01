@@ -10,6 +10,8 @@ WorldCup2026 是南开大学《互联网数据库开发》课程的三人团队�
 
 项目已部署上线，欢迎访问 [WorldCup2026 网站](https://47.95.254.192/)！
 
+![WorldCup2026 网站首页截图](docs/images/homepage-screenshot.jpg)
+
 | 项目 | 说明 |
 | --- | --- |
 | 项目名称 | WorldCup2026 |
